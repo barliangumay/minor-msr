@@ -1,0 +1,21 @@
+# MSRE natural circulation test: start state. validation/msre_convection/run.py drives the
+# inlet temperature through the measured history.
+reactor = "msre_u233"
+
+[modules]
+neutronics = "point_kinetics_1d"
+thermal = "loop_1d"
+
+[neutronics.point_kinetics_1d]
+power = 4100.0
+max_substep = 0.5  # the test takes hours, nothing is faster than the salt transport
+
+[thermal.loop_1d]
+inlet = "prescribed"
+flow = "momentum"
+inlet_temperature = 898.71  # 1158 F, the first measured value
+pump_fraction = 0.0
+
+[coupling]
+method = "picard"
+tolerance = 1e-8

@@ -1,0 +1,8 @@
+# Written by point_kinetics.py. Point model against the spatial solution of step 2.1.
+generation_time_s = 1.008e-06
+feedback_reactivity = 0.011424
+frequency_Hz = [0.0125, 0.025, 0.05, 0.1, 0.2, 0.4, 0.8]
+gain = [0.8771, 0.8411, 0.7240, 0.4609, 0.2335, 0.1123, 0.0546]
+phase_shift = [-13.09, -22.66, -42.20, -66.02, -81.02, -87.38, -89.41]
+gain_minus_spatial = [+0.0217, +0.0126, -0.0174, -0.0521, -0.0474, -0.0228, -0.0107]
+phase_minus_spatial = [-1.85, -3.08, -5.49, -7.46, -4.04, -1.58, -0.65]

@@ -1,0 +1,10 @@
+# MSRE at design power, level L0, steady state.
+reactor = "msre"
+
+[modules]
+neutronics = "point_kinetics_drift"
+thermal = "lumped_loop"
+
+[coupling]
+method = "picard"
+tolerance = 1e-8

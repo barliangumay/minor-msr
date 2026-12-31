@@ -1,0 +1,9 @@
+# Written by compare_flow.py. Velocities in m/s, reactivity in pcm, temperature in K.
+step_0_1_ux_BB = [6.460e-04, 1.234e-03]  # OpenFOAM, codes
+step_0_1_uy_AA = [1.748e-03, 6.051e-03]  # OpenFOAM, codes
+corner_difference_128 = 0.0129
+inner_difference_32_64_128 = [3.507e-03, 1.035e-03, 2.799e-04]
+step_1_3_k = [0.992742, 0.992741]  # internal, OpenFOAM
+step_1_3_reactivity_difference = -0.11
+step_1_3_max_temperature = [1322.52, 1322.74]
+step_1_3_max_velocity = [0.21100, 0.21056]

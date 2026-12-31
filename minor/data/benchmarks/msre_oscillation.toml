@@ -1,0 +1,6 @@
+# MSRE natural period of oscillation against power, U-235 fuel, pumps at full flow.
+# Source: ORNL-TM-1647, figure 29 (measured points and predicted curve),
+# https://moltensalt.org/references/static/downloads/pdf/ORNL-TM-1647.pdf
+# Digitised from the scanned figure, which has logarithmic axes. SI units: W, s.
+power = [0.075e6, 0.465e6, 1.0e6, 2.5e6, 5.0e6, 6.8e6, 7.5e6]
+period = [1728.0, 642.0, 418.0, 254.0, 143.0, 110.0, 102.0]

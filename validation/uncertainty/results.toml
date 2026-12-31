@@ -1,0 +1,27 @@
+# Written by run.py. interval_95: 2.5 and 97.5 % points. src: standardised regression
+# coefficients, listed from the largest down to 0.1.
+samples = 200
+
+[keff]
+mean = 1.02277
+interval_95 = [1.01501, 1.03071]
+r2 = 1.000
+src = {production = 0.73, absorption = -0.72}
+
+[circulation_loss_pcm]
+mean = 236.298
+interval_95 = [222.929, 248.423]
+r2 = 1.000
+src = {delayed_fraction = 0.95, flow = 0.23}
+
+[outlet_temperature_K]
+mean = 938.122
+interval_95 = [936.387, 940.075]
+r2 = 0.999
+src = {heat_capacity = -0.86, flow = -0.51}
+
+[max_graphite_temperature_K]
+mean = 978.065
+interval_95 = [972.004, 984.666]
+r2 = 0.988
+src = {conductance = -0.93, heat_capacity = -0.32, flow = -0.20}

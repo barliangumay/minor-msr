@@ -1,0 +1,147 @@
+# Written by run.py. Values at the measured times (every 10 min).
+mean_power_error_kW = 35.6
+mean_outlet_error_K = 3.32
+peak_power_kW = 417.4
+final_power_kW = 381.4
+largest_power_change_with_half_time_step_kW = 0.64
+power_kW = [4.1, 4.1, 4.4, 5.2, 8.5, 44.4, 100.5, 129.8, 131.3, 140.1, 177.4, 212.9, 229.0, 229.1, 222.5, 226.8, 244.4, 259.5, 269.6, 271.8, 275.8, 304.1, 361.8, 401.2, 415.3, 417.4, 412.1, 398.5, 388.6, 381.7, 373.3, 371.7, 371.5, 376.6, 385.0, 381.4]
+outlet_temperature_K = [901.65, 901.65, 901.64, 901.60, 901.44, 901.26, 903.61, 908.09, 910.27, 910.50, 910.69, 912.48, 914.14, 914.86, 914.88, 914.59, 914.76, 915.47, 916.08, 916.46, 916.54, 916.68, 918.00, 920.04, 921.23, 921.60, 921.67, 921.43, 920.96, 920.71, 920.42, 920.18, 920.14, 920.12, 920.37, 920.60]
+mass_flow_kg_s = [0.71, 0.78, 0.92, 1.36, 2.16, 2.37, 2.76, 3.00, 3.10, 3.37, 3.57, 3.73, 3.81, 3.79, 3.79, 3.87, 3.93, 4.02, 4.05, 4.07, 4.11, 4.35, 4.56, 4.69, 4.74, 4.75, 4.72, 4.66, 4.64, 4.59, 4.57, 4.56, 4.56, 4.60, 4.61, 4.58]
+
+[causes."none"]  # power in kW, temperatures in K
+peak_fission = 417.4
+peak_total = 417.4
+mean_error_fission = 35.6
+mean_error_after_2h = 43.7
+first_outlet = 901.65
+mean_outlet_error = 3.32
+mean_temperature_fall = 0.86
+
+[causes."afterheat_31kW"]  # power in kW, temperatures in K
+peak_fission = 501.5
+peak_total = 532.5
+mean_error_fission = 92.3
+mean_error_after_2h = 119.1
+first_outlet = 908.33
+mean_outlet_error = 5.13
+mean_temperature_fall = 0.54
+
+[causes."afterheat_56kW"]  # power in kW, temperatures in K
+peak_fission = 538.5
+peak_total = 594.5
+mean_error_fission = 117.7
+mean_error_after_2h = 151.8
+first_outlet = 911.81
+mean_outlet_error = 7.80
+mean_temperature_fall = 0.45
+
+[causes."xenon_0.1MW"]  # power in kW, temperatures in K
+peak_fission = 405.6
+peak_total = 405.6
+mean_error_fission = 28.5
+mean_error_after_2h = 33.0
+first_outlet = 901.65
+mean_outlet_error = 3.81
+mean_temperature_fall = 1.24
+
+[causes."xenon_5MW"]  # power in kW, temperatures in K
+peak_fission = 100.2
+peak_total = 100.2
+mean_error_fission = 200.9
+mean_error_after_2h = 262.0
+first_outlet = 901.65
+mean_outlet_error = 23.88
+mean_temperature_fall = 6.64
+
+[causes."xenon_8MW"]  # power in kW, temperatures in K
+peak_fission = 4.1
+peak_total = 4.1
+mean_error_fission = 223.6
+mean_error_after_2h = 288.3
+first_outlet = 901.65
+mean_outlet_error = 27.69
+mean_temperature_fall = 0.00
+
+[causes."xenon_5MW_rest_6h"]  # power in kW, temperatures in K
+peak_fission = 279.0
+peak_total = 279.0
+mean_error_fission = 62.6
+mean_error_after_2h = 74.9
+first_outlet = 901.65
+mean_outlet_error = 9.99
+mean_temperature_fall = 5.78
+
+[causes."xenon_5MW_rest_12h"]  # power in kW, temperatures in K
+peak_fission = 399.3
+peak_total = 399.3
+mean_error_fission = 25.6
+mean_error_after_2h = 28.9
+first_outlet = 901.65
+mean_outlet_error = 4.09
+mean_temperature_fall = 1.48
+
+[causes."xenon_5MW_rest_24h"]  # power in kW, temperatures in K
+peak_fission = 455.1
+peak_total = 455.1
+mean_error_fission = 58.6
+mean_error_after_2h = 76.8
+first_outlet = 901.65
+mean_outlet_error = 3.31
+mean_temperature_fall = -0.36
+
+[causes."xenon_5MW_rest_36h"]  # power in kW, temperatures in K
+peak_fission = 443.0
+peak_total = 443.0
+mean_error_fission = 51.1
+mean_error_after_2h = 65.9
+first_outlet = 901.65
+mean_outlet_error = 3.05
+mean_temperature_fall = 0.02
+
+[causes."xenon_5MW_rest_48h"]  # power in kW, temperatures in K
+peak_fission = 428.5
+peak_total = 428.5
+mean_error_fission = 42.2
+mean_error_after_2h = 53.1
+first_outlet = 901.65
+mean_outlet_error = 3.00
+mean_temperature_fall = 0.48
+
+[causes."xenon_5MW_rest_72h"]  # power in kW, temperatures in K
+peak_fission = 415.9
+peak_total = 415.9
+mean_error_fission = 34.5
+mean_error_after_2h = 42.0
+first_outlet = 901.65
+mean_outlet_error = 3.35
+mean_temperature_fall = 0.89
+
+[causes."graphite_minus_5K"]  # power in kW, temperatures in K
+peak_fission = 417.4
+peak_total = 417.4
+mean_error_fission = 36.8
+mean_error_after_2h = 43.7
+first_outlet = 901.65
+mean_outlet_error = 3.25
+mean_temperature_fall = 0.86
+
+[causes."graphite_minus_16K"]
+failed = "the flow turned round: reverse flow is not modelled"
+
+[causes."graphite_plus_16K"]  # power in kW, temperatures in K
+peak_fission = 417.4
+peak_total = 417.4
+mean_error_fission = 40.5
+mean_error_after_2h = 43.7
+first_outlet = 901.65
+mean_outlet_error = 2.59
+mean_temperature_fall = 0.86
+
+[causes."afterheat_31kW_xenon_5MW"]  # power in kW, temperatures in K
+peak_fission = 90.4
+peak_total = 121.4
+mean_error_fission = 178.6
+mean_error_after_2h = 236.2
+first_outlet = 908.33
+mean_outlet_error = 16.78
+mean_temperature_fall = 16.25

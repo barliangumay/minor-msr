@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+studies/minor_smr_burnup/work/
+studies/minor_smr_integral/work/

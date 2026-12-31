@@ -1,0 +1,12 @@
+# MSRE at level L1: precursors and temperatures along the fuel loop.
+reactor = "msre"
+
+[modules]
+neutronics = "point_kinetics_1d"
+decay_heat = "groups"
+thermal = "loop_1d"
+xenon = "two_region"
+
+[coupling]
+method = "picard"
+tolerance = 1e-8

@@ -1,0 +1,5 @@
+# Written by tank.py. keff of fuel salt without graphite, one seed, 5000 x 90 histories.
+infinite_first_load = 0.7660  # +/- 0.0014
+infinite_feed_enrichment = 1.0297  # +/- 0.0014
+infinite_first_load_cold = 0.7749  # +/- 0.0014
+tubes_flooded_with_water = 0.3643  # +/- 0.0009

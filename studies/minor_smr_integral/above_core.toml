@@ -1,0 +1,298 @@
+# Written by above_core.py. Atoms, neutrons, photons per s; Bq/m^3; Sv/h; m. top, low, bent: where the slots of the shafts are, and their shape.
+
+[top.core]
+strength = 2.0386e+19
+histories = 6.6e+06
+Na24 = 2.0446e+12
+Na24_error = 1.2133e+11
+Na22 = 0
+Na22_error = 0
+F20 = 5.2763e+11
+F20_error = 7.377e+10
+N16 = 1.2111e+10
+N16_error = 1.2102e+10
+O19 = 0
+O19_error = 0
+boron_10 = 2.2139e+15
+boron_10_error = 1.1321e+14
+neutrons_of_fission_in_coils = 2.6648e+12
+keff = 1.0532
+entered = 34
+entering_per_s = 1.09e+14
+neutrons_entering_per_s = 3.0887e+13
+photons_entering_per_s = 7.8113e+13
+dose_neutron = 0.081871
+dose_neutron_error = 0.00060189
+dose_photon = 0.047219
+dose_photon_error = 0.00027078
+
+[top.delayed]
+strength = 1.2137e+16
+histories = 8e+06
+Na24 = 1.8707e+13
+Na24_error = 1.3917e+10
+Na22 = 0
+Na22_error = 0
+F20 = 1.7417e+13
+F20_error = 8.7664e+09
+N16 = 1.9139e+09
+N16_error = 1.717e+08
+O19 = 3.6353e+05
+O19_error = 2.4993e+05
+boron_10 = 5.4149e+15
+boron_10_error = 3.2535e+12
+neutrons_of_fission_in_coils = 1.7151e+13
+keff = 0
+entered = 3.2032e+05
+entering_per_s = 4.8597e+14
+entering_error = 0.0017669
+neutrons_entering_per_s = 3.6571e+14
+photons_entering_per_s = 1.2026e+14
+dose_neutron = 1.0333
+dose_neutron_error = 0.0082524
+dose_photon = 0.32732
+dose_photon_error = 0.0030769
+
+[top.gamma_running]
+strength = 7.2423e+18
+histories = 2e+07
+keff = 0
+entered = 7412
+entering_per_s = 2.684e+15
+entering_error = 0.011615
+neutrons_entering_per_s = 0
+photons_entering_per_s = 2.684e+15
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0.10761
+dose_photon_error = 0.001087
+
+[top.gamma_after_a_day]
+strength = 6.1142e+17
+histories = 2e+07
+keff = 0
+entered = 3996
+entering_per_s = 1.2216e+14
+entering_error = 0.015819
+neutrons_entering_per_s = 0
+photons_entering_per_s = 1.2216e+14
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0.0041594
+dose_photon_error = 4.3083e-05
+
+[low.core]
+strength = 2.0386e+19
+histories = 6.6e+06
+Na24 = 2.0107e+12
+Na24_error = 1.1962e+11
+Na22 = 0
+Na22_error = 0
+F20 = 5.0686e+11
+F20_error = 7.2039e+10
+N16 = 1.2111e+10
+N16_error = 1.2102e+10
+O19 = 0
+O19_error = 0
+boron_10 = 2.2037e+15
+boron_10_error = 1.1369e+14
+neutrons_of_fission_in_coils = 2.6195e+12
+keff = 1.0532
+entered = 146
+entering_per_s = 4.6633e+14
+entering_error = 0.082786
+neutrons_entering_per_s = 1.4208e+14
+photons_entering_per_s = 3.2425e+14
+dose_neutron = 0.059571
+dose_neutron_error = 0.0027401
+dose_photon = 0.01592
+dose_photon_error = 0.00067829
+
+[low.delayed]
+strength = 1.2137e+16
+histories = 8e+06
+Na24 = 1.8759e+13
+Na24_error = 1.3849e+10
+Na22 = 0
+Na22_error = 0
+F20 = 1.7453e+13
+F20_error = 8.6074e+09
+N16 = 1.9139e+09
+N16_error = 1.717e+08
+O19 = 3.6353e+05
+O19_error = 2.4993e+05
+boron_10 = 5.431e+15
+boron_10_error = 3.2304e+12
+neutrons_of_fission_in_coils = 1.7203e+13
+keff = 0
+entered = 15948
+entering_per_s = 2.4195e+13
+entering_error = 0.0079186
+neutrons_entering_per_s = 1.7128e+13
+photons_entering_per_s = 7.0668e+12
+dose_neutron = 0.0070762
+dose_neutron_error = 0.00017648
+dose_photon = 0.0019833
+dose_photon_error = 4.3773e-05
+
+[low.gamma_running]
+strength = 7.2423e+18
+histories = 2e+07
+keff = 0
+entered = 233
+entering_per_s = 8.4373e+13
+entering_error = 0.065512
+neutrons_entering_per_s = 0
+photons_entering_per_s = 8.4373e+13
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0.00064733
+dose_photon_error = 1.2767e-05
+
+[low.gamma_after_a_day]
+strength = 6.1142e+17
+histories = 2e+07
+keff = 0
+entered = 110
+entering_per_s = 3.3628e+12
+entering_error = 0.095346
+neutrons_entering_per_s = 0
+photons_entering_per_s = 3.3628e+12
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 3.2892e-05
+dose_photon_error = 6.7197e-07
+
+[bent.core]
+strength = 2.0386e+19
+histories = 6.6e+06
+Na24 = 2.0107e+12
+Na24_error = 1.1962e+11
+Na22 = 0
+Na22_error = 0
+F20 = 5.0686e+11
+F20_error = 7.2039e+10
+N16 = 1.2111e+10
+N16_error = 1.2102e+10
+O19 = 0
+O19_error = 0
+boron_10 = 2.2037e+15
+boron_10_error = 1.1369e+14
+neutrons_of_fission_in_coils = 2.6195e+12
+keff = 1.0532
+entered = 146
+entering_per_s = 4.6633e+14
+entering_error = 0.082786
+neutrons_entering_per_s = 1.4208e+14
+photons_entering_per_s = 3.2425e+14
+dose_neutron = 0.00087283
+dose_neutron_error = 0.00031041
+dose_photon = 0.00065498
+dose_photon_error = 0.00011723
+
+[bent.delayed]
+strength = 1.2137e+16
+histories = 8e+06
+Na24 = 1.8759e+13
+Na24_error = 1.3849e+10
+Na22 = 0
+Na22_error = 0
+F20 = 1.7453e+13
+F20_error = 8.6074e+09
+N16 = 1.9139e+09
+N16_error = 1.717e+08
+O19 = 3.6353e+05
+O19_error = 2.4993e+05
+boron_10 = 5.431e+15
+boron_10_error = 3.2304e+12
+neutrons_of_fission_in_coils = 1.7203e+13
+keff = 0
+entered = 15950
+entering_per_s = 2.4198e+13
+entering_error = 0.0079181
+neutrons_entering_per_s = 1.7128e+13
+photons_entering_per_s = 7.0699e+12
+dose_neutron = 6.7074e-05
+dose_neutron_error = 6.9068e-06
+dose_photon = 6.6354e-05
+dose_photon_error = 1.0034e-05
+
+[bent.gamma_running]
+strength = 7.2423e+18
+histories = 2e+07
+keff = 0
+entered = 233
+entering_per_s = 8.4373e+13
+entering_error = 0.065512
+neutrons_entering_per_s = 0
+photons_entering_per_s = 8.4373e+13
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 2.2014e-07
+dose_photon_error = 2.2014e-07
+
+[bent.gamma_after_a_day]
+strength = 6.1142e+17
+histories = 2e+07
+keff = 0
+entered = 110
+entering_per_s = 3.3628e+12
+entering_error = 0.095346
+neutrons_entering_per_s = 0
+photons_entering_per_s = 3.3628e+12
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 7.3957e-09
+dose_photon_error = 5.2177e-09
+
+[mix_of_the_coils]
+fuel = 0.26508
+metal = 0.13564
+coolant_in_coils = 6.9611
+
+[coolant]
+volume = 21.566
+flow = 0.60578
+loop_time = 35.601
+coil_time = 11.491
+Na24_made_per_s = 2.0752e+13
+Na24_Bq_per_m3_at_the_steam_generator = 9.624e+11
+N16_made_per_s = 1.4025e+10
+N16_Bq_per_m3_at_the_steam_generator = 8.8897e+08
+F20_made_per_s = 1.7944e+13
+F20_Bq_per_m3_at_the_steam_generator = 1.1064e+12
+O19_made_per_s = 3.6353e+05
+O19_Bq_per_m3_at_the_steam_generator = 19765
+Na22_made_per_s = 0
+Na22_Bq_per_m3_at_the_steam_generator = 0
+Na24_Ci = 560.95
+concrete = 1.2483
+share_of_Na24 = 0.94596
+share_of_N16 = 0.038107
+share_of_F20 = 0.015932
+share_of_O19 = 3.762e-11
+share_of_Na22 = 0
+beside_pipe_running = 0.070189
+beside_pipe_after_1_days = 0.015846
+beside_pipe_after_3_days = 0.0017142
+beside_pipe_after_5_days = 0.00018543
+beside_pipe_after_10_days = 7.1368e-07
+boron_10_used_in_30_years = 0.00012585
+
+[shafts_top]
+running = 1.597
+running_error = 0.024
+after_a_day = 0.004159
+after_a_day_error = 7.9e-05
+
+[shafts_low]
+running = 0.0852
+running_error = 0.0069
+after_a_day = 3.289e-05
+after_a_day_error = 3.2e-06
+
+[shafts_bent]
+running = 0.001661
+running_error = 0.00036
+after_a_day = 7.396e-09
+after_a_day_error = 5.3e-09

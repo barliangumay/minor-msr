@@ -1,0 +1,427 @@
+# Written by tank_dampers.py. K, days, W; a peak over 1200 K is outside the table and only means far too hot; share molten at the end (116 days); over_fluorine: K of the wall over the need;
+# heat_for_473_K: decay heat that keeps the coldest salt there.
+
+[none]
+peak = 968.46
+crust_days = 0.56389
+freezes_days = 0.65486
+frozen_days = 2.9821
+coldest_wall = 418.89
+over_fluorine = 2.1675
+end_salt = 447.29
+end_wall = 418.89
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 5.7545e+05
+
+[first]
+peak = 973.86
+crust_days = inf
+freezes_days = inf
+frozen_days = inf
+coldest_wall = 707.93
+over_fluorine = 291.21
+end_salt = 713.5
+end_wall = 707.93
+end_molten = 1
+end_heat = 3.2603e+05
+heat_for_473_K = 80149
+
+[first.one_cooler_lost]
+peak = 975.4
+crust_days = inf
+freezes_days = inf
+frozen_days = inf
+coldest_wall = 707.94
+over_fluorine = 291.21
+end_salt = 713.5
+end_wall = 707.94
+end_molten = 1
+end_heat = 3.2603e+05
+heat_for_473_K = 80093
+
+[first.stuck_shut]
+peak = 982.45
+crust_days = inf
+freezes_days = inf
+frozen_days = inf
+coldest_wall = 715.02
+over_fluorine = 298.3
+end_salt = 720.68
+end_wall = 715.02
+end_molten = 1
+end_heat = 3.2603e+05
+heat_for_473_K = 80149
+
+[first.stuck_open]
+peak = 973.42
+crust_days = 35.923
+freezes_days = 45.982
+frozen_days = inf
+coldest_wall = 597.25
+over_fluorine = 175.58
+end_salt = 707.15
+end_wall = 597.25
+end_molten = 0.96223
+end_heat = 3.2603e+05
+heat_for_473_K = 1.5251e+05
+
+[first.all_shut]
+peak = 2361.9
+crust_days = inf
+freezes_days = inf
+frozen_days = inf
+coldest_wall = 905.59
+over_fluorine = 463.64
+end_salt = 909.97
+end_wall = 905.59
+end_molten = 1
+end_heat = 3.2603e+05
+heat_for_473_K = 80149
+
+[first.targets]
+M1 = true
+M2 = true
+M3 = true
+M4 = true
+M5 = true
+
+[leak_2]
+peak = 973.92
+crust_days = inf
+freezes_days = inf
+frozen_days = inf
+coldest_wall = 708.4
+over_fluorine = 291.68
+end_salt = 713.96
+end_wall = 708.4
+end_molten = 1
+end_heat = 3.2603e+05
+heat_for_473_K = 35002
+
+[leak_2.one_cooler_lost]
+peak = 975.45
+crust_days = inf
+freezes_days = inf
+frozen_days = inf
+coldest_wall = 708.42
+over_fluorine = 291.69
+end_salt = 713.98
+end_wall = 708.42
+end_molten = 1
+end_heat = 3.2603e+05
+heat_for_473_K = 34993
+
+[leak_2.stuck_shut]
+peak = 983.22
+crust_days = inf
+freezes_days = inf
+frozen_days = inf
+coldest_wall = 724.25
+over_fluorine = 307.53
+end_salt = 730
+end_wall = 724.25
+end_molten = 1
+end_heat = 3.2603e+05
+heat_for_473_K = 35002
+
+[leak_2.stuck_open]
+peak = 973.48
+crust_days = 36.067
+freezes_days = 46.121
+frozen_days = inf
+coldest_wall = 597.25
+over_fluorine = 174.93
+end_salt = 707.15
+end_wall = 597.25
+end_molten = 0.95606
+end_heat = 3.2603e+05
+heat_for_473_K = 1.001e+05
+
+[leak_2.targets]
+M1 = true
+M2 = true
+M3 = true
+M4 = true
+M5 = true
+
+[leak_10]
+peak = 973.75
+crust_days = 84.686
+freezes_days = 88.582
+frozen_days = inf
+coldest_wall = 678.2
+over_fluorine = 260.48
+end_salt = 707.15
+end_wall = 678.2
+end_molten = 0.58976
+end_heat = 3.2603e+05
+heat_for_473_K = 1.2421e+05
+
+[leak_10.one_cooler_lost]
+peak = 975.32
+crust_days = 84.941
+freezes_days = 88.848
+frozen_days = inf
+coldest_wall = 678.23
+over_fluorine = 260.52
+end_salt = 707.15
+end_wall = 678.23
+end_molten = 0.61782
+end_heat = 3.2603e+05
+heat_for_473_K = 1.2402e+05
+
+[leak_10.stuck_shut]
+peak = 981.37
+crust_days = 84.686
+freezes_days = 88.582
+frozen_days = inf
+coldest_wall = 678.2
+over_fluorine = 260.48
+end_salt = 707.15
+end_wall = 678.2
+end_molten = 0.58976
+end_heat = 3.2603e+05
+heat_for_473_K = 1.2421e+05
+
+[leak_10.stuck_open]
+peak = 973.32
+crust_days = 30.614
+freezes_days = 36.575
+frozen_days = 68.038
+coldest_wall = 542.08
+over_fluorine = 125.36
+end_salt = 624.08
+end_wall = 542.08
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 2.0265e+05
+
+[leak_10.targets]
+M1 = true
+M2 = true
+M3 = true
+M4 = true
+M5 = true
+
+[later]
+peak = 968.46
+crust_days = 73.554
+freezes_days = 98.778
+frozen_days = inf
+coldest_wall = 681.24
+over_fluorine = 264.22
+end_salt = 707.15
+end_wall = 681.24
+end_molten = 0.99563
+end_heat = 3.2603e+05
+heat_for_473_K = 80149
+
+[later.one_cooler_lost]
+peak = 971.86
+crust_days = 73.628
+freezes_days = 98.384
+frozen_days = inf
+coldest_wall = 681.24
+over_fluorine = 263.53
+end_salt = 707.15
+end_wall = 681.24
+end_molten = 0.99568
+end_heat = 3.2603e+05
+heat_for_473_K = 80093
+
+[later.stuck_shut]
+peak = 978.99
+crust_days = 82.679
+freezes_days = 109.27
+frozen_days = inf
+coldest_wall = 681.24
+over_fluorine = 264.52
+end_salt = 707.15
+end_wall = 681.24
+end_molten = 0.99759
+end_heat = 3.2603e+05
+heat_for_473_K = 80149
+
+[later.stuck_open]
+peak = 968.46
+crust_days = 18.169
+freezes_days = 39.109
+frozen_days = 82.103
+coldest_wall = 574.41
+over_fluorine = 157.69
+end_salt = 672.56
+end_wall = 574.41
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 1.5251e+05
+
+[later.targets]
+M1 = true
+M2 = true
+M3 = true
+M4 = true
+M5 = true
+
+[tight]
+peak = 973.95
+crust_days = inf
+freezes_days = inf
+frozen_days = inf
+coldest_wall = 708.64
+over_fluorine = 291.92
+end_salt = 714.2
+end_wall = 708.64
+end_molten = 1
+end_heat = 3.2603e+05
+heat_for_473_K = 12351
+
+[tight.one_cooler_lost]
+peak = 975.47
+crust_days = inf
+freezes_days = inf
+frozen_days = inf
+coldest_wall = 708.64
+over_fluorine = 291.92
+end_salt = 714.2
+end_wall = 708.64
+end_molten = 1
+end_heat = 3.2603e+05
+heat_for_473_K = 12350
+
+[tight.stuck_shut]
+peak = 983.61
+crust_days = inf
+freezes_days = inf
+frozen_days = inf
+coldest_wall = 729.05
+over_fluorine = 312.33
+end_salt = 734.85
+end_wall = 729.05
+end_molten = 1
+end_heat = 3.2603e+05
+heat_for_473_K = 12351
+
+[tight.stuck_open]
+peak = 973.51
+crust_days = 36.103
+freezes_days = 46.213
+frozen_days = inf
+coldest_wall = 597.25
+over_fluorine = 176.24
+end_salt = 707.15
+end_wall = 597.25
+end_molten = 0.97958
+end_heat = 3.2603e+05
+heat_for_473_K = 72582
+
+[tight.targets]
+M1 = true
+M2 = true
+M3 = true
+M4 = true
+M5 = true
+
+[free_20.working]
+peak = 973.51
+crust_days = 18.242
+freezes_days = 19.82
+frozen_days = 35.708
+coldest_wall = 537.86
+over_fluorine = 121.14
+end_salt = 565.99
+end_wall = 537.86
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 2.1014e+05
+
+[free_20.all_shut]
+peak = 1264.8
+crust_days = 18.242
+freezes_days = 19.82
+frozen_days = 35.708
+coldest_wall = 537.86
+over_fluorine = 121.14
+end_salt = 565.99
+end_wall = 537.86
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 2.1014e+05
+
+[free_30.working]
+peak = 973.2
+crust_days = 6.248
+freezes_days = 7.2152
+frozen_days = 17.881
+coldest_wall = 492.07
+over_fluorine = 75.351
+end_salt = 520.3
+end_wall = 492.07
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 2.8134e+05
+
+[free_30.all_shut]
+peak = 1132.7
+crust_days = 6.248
+freezes_days = 7.2441
+frozen_days = 17.899
+coldest_wall = 492.07
+over_fluorine = 75.351
+end_salt = 520.3
+end_wall = 492.07
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 2.8134e+05
+
+[free_40.working]
+peak = 972.87
+crust_days = 2.6958
+freezes_days = 3.1759
+frozen_days = 10.946
+coldest_wall = 467.55
+over_fluorine = 50.824
+end_salt = 495.83
+end_wall = 467.55
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 3.4218e+05
+
+[free_40.all_shut]
+peak = 1068.3
+crust_days = 2.7066
+freezes_days = 3.1791
+frozen_days = 10.946
+coldest_wall = 467.55
+over_fluorine = 50.824
+end_salt = 495.83
+end_wall = 467.55
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 3.4218e+05
+
+[free_50.working]
+peak = 972.49
+crust_days = 1.5967
+freezes_days = 1.8568
+frozen_days = 7.5245
+coldest_wall = 452.08
+over_fluorine = 35.354
+end_salt = 480.4
+end_wall = 452.08
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 3.9506e+05
+
+[free_50.all_shut]
+peak = 1031.5
+crust_days = 1.6192
+freezes_days = 1.8699
+frozen_days = 7.5245
+coldest_wall = 452.08
+over_fluorine = 35.354
+end_salt = 480.4
+end_wall = 452.08
+end_molten = 0
+end_heat = 3.2603e+05
+heat_for_473_K = 3.9506e+05

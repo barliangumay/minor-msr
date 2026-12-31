@@ -1,0 +1,40 @@
+# Written by surroundings.py. OpenMC, fresh salt. Fluxes per cm2 and s, errors relative.
+[rods]
+radius_cm = 5.0
+circle_cm = 60.0
+warm = [1.05442, 0.00082]
+cold = [1.06050, 0.00092]
+cold_3_rods = [1.00774, 0.00083]
+cold_6_rods = [0.99201, 0.00099]
+cold_6_rods_one_stuck = [1.00558, 0.00092]
+[outside]
+keff = 1.053
+vessel_thermal_flux = 2.528e+12
+vessel_thermal_error = 0.004353
+vessel_middle_flux = 1.679e+11
+vessel_middle_error = 0.02406
+vessel_fast_flux = 9.586e+10
+vessel_fast_error = 0.03098
+guard_thermal_flux = 2.465e+10
+guard_thermal_error = 0.03226
+guard_middle_flux = 3.865e+10
+guard_middle_error = 0.03547
+guard_fast_flux = 3.95e+10
+guard_fast_error = 0.04007
+gas_thermal_flux = 1.704e+10
+gas_thermal_error = 0.0575
+gas_middle_flux = 3.179e+10
+gas_middle_error = 0.04697
+gas_fast_flux = 2.697e+10
+gas_fast_error = 0.04378
+vessel_fast_fluence_30_years = 6.806e+19
+vessel_helium_appm_30_years_without_nickel_59 = 358.4
+vessel_heat_inside_W_cm3 = 0.2318
+vessel_heat_mean_W_cm3 = 0.1211
+vessel_heat_kW = 733.7
+guard_heat_kW = 61.75
+concrete_heat_kW = 42.64
+carbon14_GBq_a_year = 3.855
+argon41_GBq_for_1_ppm = 0.007479
+tritium_atoms_per_fission_neutron = 0.05542
+tritium_Ci_a_day = 4708

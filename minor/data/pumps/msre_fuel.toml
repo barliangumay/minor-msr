@@ -1,0 +1,22 @@
+# Fuel pump of the MSRE: head against flow at five speeds, read from the figure on the page image.
+# One division of the figure is 200 gpm and 10 ft; a point is read to about 10 gpm and 0.3 ft.
+name = "MSRE fuel pump"
+source = "TM-728, fig. 5.24"
+uncertainty = "not_reported"
+
+[sources]
+TM-728 = "Robertson, MSRE Design and Operations Report Part I, ORNL-TM-728, 1965, https://www.osti.gov/servlets/purl/4654707"
+
+[design]  # sec. 5.4.2
+speed = 1150  # rpm
+flow = 1200  # gpm
+head = 48.3  # ft
+
+[measured]  # each [rpm, gpm, ft]
+points = [
+    [1150, 1075, 51.0], [1150, 1330, 45.8],
+    [1030, 980, 41.3], [1030, 1180, 37.3],
+    [860, 765, 28.4], [860, 975, 25.6], [860, 1480, 16.5],
+    [700, 620, 18.5], [700, 815, 17.4], [700, 1210, 10.9],
+    [600, 550, 13.6], [600, 700, 12.8], [600, 1035, 8.0],
+]

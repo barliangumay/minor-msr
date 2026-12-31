@@ -1,0 +1,299 @@
+# MINOR-SMR: fixed values and limits of the design study. An own concept, not a licensed design.
+# uncertainty as in the reactor files; "assumed" values are choices of this project.
+
+[sources]
+decided = "decision of this project"
+ORNL-4541 = "Robertson (ed.), Conceptual Design Study of a Single-Fluid Molten-Salt Breeder Reactor, ORNL-4541, 1971, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4541.pdf"
+TM-7207 = "Engel et al., Conceptual Design Characteristics of a Denatured Molten-Salt Reactor with Once-Through Fueling, ORNL/TM-7207, 1980, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-7207.pdf"
+TM-3832 = "Bettis, Alexander, Watts, Design Studies of a Molten-Salt Reactor Demonstration Plant, ORNL-TM-3832, 1972, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-3832.pdf"
+ORNL-4069 = "Kedl, Houtzeel, Development of a Model for Computing Xe-135 Migration in the MSRE, ORNL-4069, 1967, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4069.pdf"
+OSTI-1617123 = "Fratoni, Shen, Ilas, Powers, Molten Salt Reactor Experiment Benchmark Evaluation, https://www.osti.gov/servlets/purl/1617123"
+TM-728 = "Robertson, MSRE Design and Operations Report Part I, ORNL-TM-728, 1965, https://www.osti.gov/servlets/purl/4654707"
+TM-2316 = "Cantor (ed.), Physical Properties of Molten-Salt Reactor Fuel, Coolant, and Flush Salts, ORNL-TM-2316, 1968, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-2316.pdf"
+own = "validation/msre_openmc/README.md, results_detailed.toml"
+assumed = "a choice of this project, without a source"
+
+[quantities.thermal_power]
+# 100 MWe at 36.6 % efficiency.
+value = 273e6
+unit = "W"
+uncertainty = "not_reported"
+source = "TM-3832, abstract (efficiency)"
+
+[quantities.inlet_temperature]
+value = 838.7
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-3832, 1050 F"
+
+[quantities.outlet_temperature]
+value = 949.8
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-3832, 1250 F"
+
+[quantities.capacity_factor]
+value = 0.75
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-7207, sec. 3.1.5.2"
+
+[quantities.graphite_fluence_limit]
+# Neutrons above 50 keV; there the graphite is back at its first density.
+value = 3e22
+unit = "1/cm^2"
+uncertainty = "not_reported"
+source = "ORNL-4541, sec. 3.2.3"
+
+[quantities.graphite_temperature_limit]
+# 750 C, the peak for which the graphite of that design has to keep its fluence limit.
+value = 1023.15
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-7207, sec. 3.4.2.2"
+
+[quantities.salt_velocity_limit]
+# 8.5 ft/s, the highest velocity in that core.
+value = 2.59
+unit = "m/s"
+uncertainty = "not_reported"
+source = "ORNL-4541, table 3.1"
+
+[quantities.channel_diameter_limit]
+# 0.4 in, the narrow side of the MSRE channel, which has run with fuel salt.
+value = 1.016
+unit = "cm"
+uncertainty = "not_reported"
+source = "TM-728, channel 1.2 x 0.4 in"
+
+[quantities.salt_fraction_limit]
+# The outer core zone of that design, the most salt in a graphite lattice there. Without a limit
+# the smallest core has nearly no graphite between its channels.
+value = 0.37
+unit = "1"
+uncertainty = "not_reported"
+source = "ORNL-4541, table 3.1, zone II"
+
+[quantities.graphite_conductivity]
+# 1.415 Btu/(h in F), used there for the hot moderator element.
+value = 29.4
+unit = "W/(m K)"
+uncertainty = "not_reported"
+source = "ORNL-4541, table 3.14"
+
+[quantities.graphite_heat_fraction]
+# 2.3 kW/l of graphite at a salt fraction of 0.13 and 22.2 kW/l of core.
+value = 0.09
+unit = "1"
+uncertainty = "not_reported"
+source = "ORNL-4541, table 3.1"
+
+[quantities.loop_volume_per_power]
+# Pumps, exchangers and pipes: 20 m^3 for 2250 MW.
+value = 8.9e-9
+unit = "m^3/W"
+uncertainty = "not_reported"
+source = "TM-7207, table 3"
+
+[quantities.plenum_salt_depth]
+# Two plenums of 0.20 m, half of it salt.
+value = 0.20
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-7207, sec. 3.1.1"
+
+[quantities.keff_bias]
+# What this project's detailed OpenMC model of the MSRE lies above the experiment. The reference
+# calculation (Serpent) lies 0.0213 above it.
+value = 0.0274
+unit = "1"
+uncertainty = "not_reported"
+source = "own, keff 1.0274"
+
+[quantities.xenon_reserve]
+# 1.4 % poisoning without bubbles in the MSRE, times 0.752.
+value = 0.0105
+unit = "1"
+uncertainty = "not_reported"
+source = "ORNL-4069, fig. 19"
+
+[quantities.other_reserve]
+# Rods, vessel and other metal that the model leaves out, precursors lost to the loop, samarium.
+# Fuel is added on line, so used uranium needs no reserve; other fission products get none either.
+value = 0.0125
+unit = "1"
+uncertainty = "not_reported"
+source = "assumed"
+
+# What the graphite temperature is not sure of, as shares of each value. `temperature_margin` adds
+# the rises they cause as independent errors.
+
+[quantities.salt_conductivity_doubt]
+value = 0.25
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-2316, p. 11"
+
+[quantities.graphite_conductivity_doubt]
+value = 0.30
+unit = "1"
+uncertainty = "not_reported"
+source = "assumed"
+
+[quantities.channel_flow_doubt]
+# Flow that a channel gets below what its orifice was made for.
+value = 0.10
+unit = "1"
+uncertainty = "not_reported"
+source = "assumed"
+
+[quantities.power_peak_doubt]
+# The fit to the OpenMC samples is good to 3.4 %; the rest is for changes while the fuel burns.
+value = 0.05
+unit = "1"
+uncertainty = "not_reported"
+source = "assumed"
+
+# Primary circuit, phase D1
+
+[quantities.vessel_head]
+# Head lost in the reactor vessel outside the fuel channels, m of salt: the MSRE value for its
+# whole vessel. The vessel of MINOR-SMR is not designed yet.
+value = 2.80
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.3.3.3"
+
+[quantities.pump_bowl_time]
+# Salt in the pump bowls over the volume flow: 5.2 m^3 at 4 x 16,000 gpm.
+value = 1.29
+unit = "s"
+uncertainty = "not_reported"
+source = "ORNL-4541, tables S.1 and 3.16"
+
+[quantities.exchanger_head_share]
+# Salt in the inlets and outlets of the exchangers over that in the tubes: 0.8 of 7.6 m^3.
+value = 0.105
+unit = "1"
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"
+
+[quantities.bend_loss]
+# Velocity heads lost in one bend.
+value = 0.3
+unit = "1"
+uncertainty = "not_reported"
+source = "assumed"
+
+[quantities.pump_efficiency]
+value = 0.8
+unit = "1"
+uncertainty = "not_reported"
+source = "assumed"
+
+[quantities.tube_drop_limit]
+# 127 psi, fuel salt in the tubes of the primary heat exchanger of that design.
+value = 8.756e5
+unit = "Pa"
+uncertainty = "not_reported"
+source = "TM-3832, table 2"
+
+[quantities.coolant_drop_limit]
+# 115 psi, coolant in the shell of the same exchanger.
+value = 7.929e5
+unit = "Pa"
+uncertainty = "not_reported"
+source = "TM-3832, table 2"
+
+[quantities.baffle_spacing_limit]
+# 11.23 in, the widest that ORNL used for tubes of 9.5 mm. The MSRE exchanger, with 12 in and tubes of
+# 12.7 mm, vibrated too much in its first tests (ORNL-TM-728, sec. 5.5.2.4).
+value = 0.28524
+unit = "m"
+uncertainty = "not_reported"
+source = "ORNL-4541, table 3.15"
+
+[quantities.coolant_drop_factor]
+# Reported over calculated pressure drop in the shell of the MSBR exchanger, counted with its 21
+# baffles (22 crossings and not 26): 1/0.84, the largest miss to the low side. Nozzles are not
+# calculated.
+value = 1.2
+unit = "1"
+uncertainty = "not_reported"
+source = "own, studies/heat_exchangers/results.toml"
+
+[quantities.pump_head_limit]
+# 150 ft, the fuel pumps of that design.
+value = 45.72
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-3832, primary salt pumps"
+
+[quantities.pipe_speed_limit]
+# 1200 gpm in 5 in. sched-40 pipe, the fuel pipe of the MSRE.
+value = 5.86
+unit = "m/s"
+uncertainty = "not_reported"
+source = "TM-728, sec. 2"
+
+[quantities.tube_length_limit]
+# 30 ft, tubesheet to tubesheet.
+value = 9.144
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-3832, table 2"
+
+[quantities.coolant_freeze_margin]
+value = 50.0
+unit = "K"
+uncertainty = "not_reported"
+source = "assumed, docs/design/requirements.md"
+
+[quantities.coolant_hot_minimum]
+# 1100 F, the coolant temperature behind the efficiency of 36.6 %.
+value = 866.5
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-3832, table 2"
+
+[quantities.fouling_share]
+# Of the thermal resistance.
+value = 0.10
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.5.2.1"
+
+[quantities.plugged_share]
+# Of the tubes, closed after leaks.
+value = 0.05
+unit = "1"
+uncertainty = "not_reported"
+source = "assumed"
+
+[quantities.area_allowance]
+# The method gives up to 15 % too high a coefficient for the MSRE exchanger in operation.
+value = 0.15
+unit = "1"
+uncertainty = "not_reported"
+source = "own, studies/heat_exchangers/results.toml"
+
+[quantities.reflector_thickness]
+value = 0.5
+unit = "m"
+uncertainty = "not_reported"
+source = "assumed, as in the OpenMC model"
+
+[quantities.steam_cutback_delay]
+# Longest time after a stop of the fuel pumps until the heat to the steam starts to fall. With 40 s the
+# fuel salt freezes if the pumps coast down faster than assumed (paper 6, section 3.2, table 14).
+value = 20.0
+unit = "s"
+uncertainty = "not_reported"
+source = "decided, 29 December 2026"
+
+[quantities.loop_clearance]
+# Free space between vessel, pump and exchanger, for the length of the pipes.
+value = 1.5
+unit = "m"
+uncertainty = "not_reported"
+source = "assumed"

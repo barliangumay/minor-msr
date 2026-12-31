@@ -1,0 +1,687 @@
+# Written by run.py. cm, m^3, MW/m^3, kg, years, K, m/s, 1/K.
+samples = 136
+target_keff = 1.0504
+
+[fit]  # rms error on points left out; relative, but 1/K for the coefficients
+keff = 0.00268
+salt_coefficient = 2.25e-05
+total_coefficient = 2.65e-05
+power_peak = 0.0338
+power_radial = 0.0268
+fast_flux = 0.0363
+
+[limits]  # share of the critical designs of the grid that meets each
+"salt coefficient negative" = 1.000
+"total coefficient negative" = 1.000
+"graphite temperature" = 0.185
+"channel diameter" = 0.725
+"salt velocity" = 0.955
+"graphite life of 4 years" = 0.943
+all = 0.039
+
+[design.compact]
+salt_fraction = 0.3536
+diameter = 308.3
+pitch = 1.525
+enrichment = 0.07117
+core_volume = 23.03
+power_density = 11.86
+salt_volume = 12.07
+u235_mass = 89.84
+graphite_life = 11.69
+graphite_temperature = 1022
+wall_temperature = 1022
+hottest_channel = 1
+channel_diameter = 1.024
+web = 0.5018
+velocity = 0.315
+reynolds = 775.3
+salt_coefficient = -4.601e-05
+total_coefficient = -8.277e-05
+
+[design.balanced]
+salt_fraction = 0.2353
+diameter = 378.4
+pitch = 1.987
+enrichment = 0.06083
+core_volume = 42.56
+power_density = 6.414
+salt_volume = 14.7
+u235_mass = 93.52
+graphite_life = 18.47
+graphite_temperature = 1022
+wall_temperature = 1022
+hottest_channel = 1
+channel_diameter = 1.088
+web = 0.8995
+velocity = 0.3426
+reynolds = 896.1
+salt_coefficient = -4.326e-05
+total_coefficient = -9.125e-05
+
+[design.long_life]
+salt_fraction = 0.1307
+diameter = 464.4
+pitch = 2.589
+enrichment = 0.06298
+core_volume = 78.68
+power_density = 3.47
+salt_volume = 16.1
+u235_mass = 106.1
+graphite_life = 30.04
+graphite_temperature = 1022
+wall_temperature = 1021
+hottest_channel = 1
+channel_diameter = 1.056
+web = 1.533
+velocity = 0.4342
+reynolds = 1103
+salt_coefficient = -5.145e-05
+total_coefficient = -0.000107
+
+[margin.compact]  # salt conductivity 25 % lower (poor) and higher (good)
+at_range_end = []
+graphite_temperature_poor_salt = 1039
+graphite_temperature_good_salt = 1010
+power_share_poor_salt = 0.7645
+
+[margin.balanced]  # salt conductivity 25 % lower (poor) and higher (good)
+at_range_end = []
+graphite_temperature_poor_salt = 1040
+graphite_temperature_good_salt = 1010
+power_share_poor_salt = 0.7624
+
+[margin.long_life]  # salt conductivity 25 % lower (poor) and higher (good)
+at_range_end = []
+graphite_temperature_poor_salt = 1039
+graphite_temperature_good_salt = 1010
+power_share_poor_salt = 0.7705
+
+# least U-235, and smallest core, whose graphite lasts at least so long
+
+[[life]]
+years = 5
+kind = "least_u235"
+salt_fraction = 0.2695
+diameter = 341.6
+pitch = 1.741
+enrichment = 0.06424
+core_volume = 31.31
+power_density = 8.72
+salt_volume = 12.7
+u235_mass = 85.36
+graphite_life = 14.42
+
+[[life]]
+years = 5
+kind = "smallest"
+salt_fraction = 0.3536
+diameter = 308.3
+pitch = 1.525
+enrichment = 0.07117
+core_volume = 23.03
+power_density = 11.86
+salt_volume = 12.07
+u235_mass = 89.84
+graphite_life = 11.69
+
+[[life]]
+years = 10
+kind = "least_u235"
+salt_fraction = 0.2695
+diameter = 341.6
+pitch = 1.741
+enrichment = 0.06424
+core_volume = 31.31
+power_density = 8.72
+salt_volume = 12.7
+u235_mass = 85.36
+graphite_life = 14.42
+
+[[life]]
+years = 10
+kind = "smallest"
+salt_fraction = 0.3536
+diameter = 308.3
+pitch = 1.525
+enrichment = 0.07117
+core_volume = 23.03
+power_density = 11.86
+salt_volume = 12.07
+u235_mass = 89.84
+graphite_life = 11.69
+
+[[life]]
+years = 15
+kind = "least_u235"
+salt_fraction = 0.2353
+diameter = 359.5
+pitch = 1.86
+enrichment = 0.06254
+core_volume = 36.5
+power_density = 7.479
+salt_volume = 13.05
+u235_mass = 85.39
+graphite_life = 16.15
+
+[[life]]
+years = 15
+kind = "smallest"
+salt_fraction = 0.338
+diameter = 341.6
+pitch = 1.741
+enrichment = 0.06622
+core_volume = 31.31
+power_density = 8.72
+salt_volume = 14.84
+u235_mass = 102.8
+graphite_life = 15.03
+
+[[life]]
+years = 20
+kind = "least_u235"
+salt_fraction = 0.1964
+diameter = 393.2
+pitch = 2.054
+enrichment = 0.06096
+core_volume = 47.76
+power_density = 5.716
+salt_volume = 14.24
+u235_mass = 90.81
+graphite_life = 20.01
+
+[[life]]
+years = 20
+kind = "smallest"
+salt_fraction = 0.37
+diameter = 378.4
+pitch = 1.684
+enrichment = 0.06534
+core_volume = 42.56
+power_density = 6.414
+salt_volume = 20.43
+u235_mass = 139.6
+graphite_life = 20
+
+[[life]]
+years = 25
+kind = "least_u235"
+salt_fraction = 0.1497
+diameter = 435.6
+pitch = 2.345
+enrichment = 0.06194
+core_volume = 64.94
+power_density = 4.204
+salt_volume = 15.13
+u235_mass = 98.05
+graphite_life = 25.59
+
+[[life]]
+years = 25
+kind = "smallest"
+salt_fraction = 0.3536
+diameter = 413.9
+pitch = 2.194
+enrichment = 0.06094
+core_volume = 55.69
+power_density = 4.902
+salt_volume = 24.81
+u235_mass = 158.2
+graphite_life = 25
+
+[[life]]
+years = 30
+kind = "least_u235"
+salt_fraction = 0.1307
+diameter = 464.4
+pitch = 2.589
+enrichment = 0.06298
+core_volume = 78.68
+power_density = 3.47
+salt_volume = 16.1
+u235_mass = 106.1
+graphite_life = 30.04
+
+[[life]]
+years = 30
+kind = "smallest"
+salt_fraction = 0.37
+diameter = 441.3
+pitch = 1.525
+enrichment = 0.06245
+core_volume = 67.48
+power_density = 4.046
+salt_volume = 30.45
+u235_mass = 199
+graphite_life = 30
+
+# the three picks again with one value changed
+
+[[sensitivity]]
+change = "salt conductivity 25 % lower"
+design = "compact"
+salt_fraction = 0.3536
+diameter = 341.6
+pitch = 1.525
+enrichment = 0.06774
+core_volume = 31.31
+power_density = 8.72
+salt_volume = 15.33
+u235_mass = 108.7
+graphite_life = 15.2
+
+[[sensitivity]]
+change = "salt conductivity 25 % lower"
+design = "balanced"
+salt_fraction = 0.2576
+diameter = 398.3
+pitch = 1.86
+enrichment = 0.05965
+core_volume = 49.63
+power_density = 5.501
+salt_volume = 17.71
+u235_mass = 110.5
+graphite_life = 21.41
+
+[[sensitivity]]
+change = "salt conductivity 25 % lower"
+design = "long_life"
+salt_fraction = 0.1639
+diameter = 464.4
+pitch = 2.268
+enrichment = 0.05896
+core_volume = 78.68
+power_density = 3.47
+salt_volume = 18.71
+u235_mass = 115.4
+graphite_life = 30.7
+
+[[sensitivity]]
+change = "salt conductivity 25 % higher"
+design = "compact"
+salt_fraction = 0.3536
+diameter = 285.6
+pitch = 1.525
+enrichment = 0.07417
+core_volume = 18.29
+power_density = 14.93
+salt_volume = 10.18
+u235_mass = 78.98
+graphite_life = 9.615
+
+[[sensitivity]]
+change = "salt conductivity 25 % higher"
+design = "balanced"
+salt_fraction = 0.2055
+diameter = 368.9
+pitch = 2.123
+enrichment = 0.06221
+core_volume = 39.42
+power_density = 6.926
+salt_volume = 12.67
+u235_mass = 82.44
+graphite_life = 16.97
+
+[[sensitivity]]
+change = "salt conductivity 25 % higher"
+design = "long_life"
+salt_fraction = 0.0996
+diameter = 470.4
+pitch = 2.859
+enrichment = 0.07015
+core_volume = 81.76
+power_density = 3.339
+salt_volume = 14.05
+u235_mass = 103.1
+graphite_life = 30.3
+
+[[sensitivity]]
+change = "graphite conductivity 30 % lower"
+design = "compact"
+salt_fraction = 0.3536
+diameter = 308.3
+pitch = 1.525
+enrichment = 0.07117
+core_volume = 23.03
+power_density = 11.86
+salt_volume = 12.07
+u235_mass = 89.84
+graphite_life = 11.69
+
+[[sensitivity]]
+change = "graphite conductivity 30 % lower"
+design = "balanced"
+salt_fraction = 0.2353
+diameter = 378.4
+pitch = 1.987
+enrichment = 0.06083
+core_volume = 42.56
+power_density = 6.414
+salt_volume = 14.7
+u235_mass = 93.52
+graphite_life = 18.47
+
+[[sensitivity]]
+change = "graphite conductivity 30 % lower"
+design = "long_life"
+salt_fraction = 0.1307
+diameter = 464.4
+pitch = 2.589
+enrichment = 0.06298
+core_volume = 78.68
+power_density = 3.47
+salt_volume = 16.1
+u235_mass = 106.1
+graphite_life = 30.04
+
+[[sensitivity]]
+change = "channels 25 % wider at least"
+design = "compact"
+salt_fraction = 0.37
+diameter = 355
+pitch = 1.86
+enrichment = 0.0665
+core_volume = 35.13
+power_density = 7.772
+salt_volume = 17.41
+u235_mass = 121.1
+graphite_life = 16.94
+
+[[sensitivity]]
+change = "channels 25 % wider at least"
+design = "balanced"
+salt_fraction = 0.282
+diameter = 403.4
+pitch = 2.194
+enrichment = 0.05894
+core_volume = 51.57
+power_density = 5.293
+salt_volume = 19.53
+u235_mass = 120.4
+graphite_life = 22.42
+
+[[sensitivity]]
+change = "channels 25 % wider at least"
+design = "long_life"
+salt_fraction = 0.1964
+diameter = 458.5
+pitch = 2.589
+enrichment = 0.0566
+core_volume = 75.72
+power_density = 3.606
+salt_volume = 20.6
+u235_mass = 122
+graphite_life = 30.17
+
+[[sensitivity]]
+change = "fluence limit 25 % lower"
+design = "compact"
+salt_fraction = 0.3536
+diameter = 308.3
+pitch = 1.525
+enrichment = 0.07117
+core_volume = 23.03
+power_density = 11.86
+salt_volume = 12.07
+u235_mass = 89.84
+graphite_life = 8.771
+
+[[sensitivity]]
+change = "fluence limit 25 % lower"
+design = "balanced"
+salt_fraction = 0.2055
+diameter = 398.3
+pitch = 2.123
+enrichment = 0.06007
+core_volume = 49.63
+power_density = 5.501
+salt_volume = 15.12
+u235_mass = 95.02
+graphite_life = 15.6
+
+[[sensitivity]]
+change = "fluence limit 25 % lower"
+design = "long_life"
+salt_fraction = 0.0996
+diameter = 521.1
+pitch = 3.055
+enrichment = 0.06738
+core_volume = 111.2
+power_density = 2.456
+salt_volume = 17.77
+u235_mass = 125.2
+graphite_life = 30.11
+
+[[sensitivity]]
+change = "salt fraction up to 0.5"
+design = "compact"
+salt_fraction = 0.5
+diameter = 271.3
+pitch = 1.293
+enrichment = 0.09226
+core_volume = 15.68
+power_density = 17.41
+salt_volume = 11.43
+u235_mass = 110.3
+graphite_life = 9.49
+
+[[sensitivity]]
+change = "salt fraction up to 0.5"
+design = "balanced"
+salt_fraction = 0.2798
+diameter = 359.5
+pitch = 1.86
+enrichment = 0.06255
+core_volume = 36.5
+power_density = 7.479
+salt_volume = 14.67
+u235_mass = 96.02
+graphite_life = 16.57
+
+[[sensitivity]]
+change = "salt fraction up to 0.5"
+design = "long_life"
+salt_fraction = 0.1336
+diameter = 464.4
+pitch = 2.589
+enrichment = 0.06247
+core_volume = 78.68
+power_density = 3.47
+salt_volume = 16.33
+u235_mass = 106.7
+graphite_life = 30.1
+
+[[sensitivity]]
+change = "salt outlet 25 K lower"
+design = "compact"
+salt_fraction = 0.3536
+diameter = 254.5
+pitch = 1.525
+enrichment = 0.07953
+core_volume = 12.94
+power_density = 21.09
+salt_volume = 8.024
+u235_mass = 66.77
+graphite_life = 7.154
+
+[[sensitivity]]
+change = "salt outlet 25 K lower"
+design = "balanced"
+salt_fraction = 0.1964
+diameter = 346
+pitch = 2.268
+enrichment = 0.06452
+core_volume = 32.53
+power_density = 8.392
+salt_volume = 10.7
+u235_mass = 72.22
+graphite_life = 14.27
+
+[[sensitivity]]
+change = "salt outlet 25 K lower"
+design = "long_life"
+salt_fraction = 0.09099
+diameter = 470.4
+pitch = 3.373
+enrichment = 0.07313
+core_volume = 81.76
+power_density = 3.339
+salt_volume = 13.34
+u235_mass = 102.1
+graphite_life = 30.03
+
+[[sensitivity]]
+change = "graphite limit 25 K lower"
+design = "compact"
+salt_fraction = 0.3536
+diameter = 368.9
+pitch = 1.525
+enrichment = 0.06555
+core_volume = 39.42
+power_density = 6.926
+salt_volume = 18.51
+u235_mass = 126.9
+graphite_life = 18.53
+
+[[sensitivity]]
+change = "graphite limit 25 K lower"
+design = "balanced"
+salt_fraction = 0.2695
+diameter = 413.9
+pitch = 1.741
+enrichment = 0.05914
+core_volume = 55.69
+power_density = 4.902
+salt_volume = 20.13
+u235_mass = 124.6
+graphite_life = 23.87
+
+[[sensitivity]]
+change = "graphite limit 25 K lower"
+design = "long_life"
+salt_fraction = 0.1964
+diameter = 464.4
+pitch = 2.054
+enrichment = 0.05708
+core_volume = 78.68
+power_density = 3.47
+salt_volume = 21.27
+u235_mass = 127
+graphite_life = 31.28
+
+[[sensitivity]]
+change = "reserve -0.0125 in keff"
+design = "compact"
+salt_fraction = 0.3536
+diameter = 308.3
+pitch = 1.525
+enrichment = 0.06858
+core_volume = 23.03
+power_density = 11.86
+salt_volume = 12.07
+u235_mass = 86.58
+graphite_life = 11.55
+
+[[sensitivity]]
+change = "reserve -0.0125 in keff"
+design = "balanced"
+salt_fraction = 0.2249
+diameter = 383.3
+pitch = 1.987
+enrichment = 0.05883
+core_volume = 44.23
+power_density = 6.172
+salt_volume = 14.69
+u235_mass = 90.38
+graphite_life = 18.76
+
+[[sensitivity]]
+change = "reserve -0.0125 in keff"
+design = "long_life"
+salt_fraction = 0.1249
+diameter = 470.4
+pitch = 2.589
+enrichment = 0.06201
+core_volume = 81.76
+power_density = 3.339
+salt_volume = 16.12
+u235_mass = 104.6
+graphite_life = 30.59
+
+[[sensitivity]]
+change = "reserve +0.02 in keff"
+design = "compact"
+salt_fraction = 0.3536
+diameter = 308.3
+pitch = 1.525
+enrichment = 0.07556
+core_volume = 23.03
+power_density = 11.86
+salt_volume = 12.07
+u235_mass = 95.38
+graphite_life = 11.93
+
+[[sensitivity]]
+change = "reserve +0.02 in keff"
+design = "balanced"
+salt_fraction = 0.2353
+diameter = 378.4
+pitch = 1.987
+enrichment = 0.06399
+core_volume = 42.56
+power_density = 6.414
+salt_volume = 14.7
+u235_mass = 98.38
+graphite_life = 18.84
+
+[[sensitivity]]
+change = "reserve +0.02 in keff"
+design = "long_life"
+salt_fraction = 0.1249
+diameter = 464.4
+pitch = 2.589
+enrichment = 0.06699
+core_volume = 78.68
+power_density = 3.47
+salt_volume = 15.64
+u235_mass = 109.7
+graphite_life = 30.5
+
+[[sensitivity]]
+change = "reserve +0.05 in keff"
+design = "compact"
+salt_fraction = 0.3536
+diameter = 308.3
+pitch = 1.525
+enrichment = 0.08284
+core_volume = 23.03
+power_density = 11.86
+salt_volume = 12.07
+u235_mass = 104.6
+graphite_life = 12.29
+
+[[sensitivity]]
+change = "reserve +0.05 in keff"
+design = "balanced"
+salt_fraction = 0.2249
+diameter = 378.4
+pitch = 1.987
+enrichment = 0.06928
+core_volume = 42.56
+power_density = 6.414
+salt_volume = 14.25
+u235_mass = 103.3
+graphite_life = 19.28
+
+[[sensitivity]]
+change = "reserve +0.05 in keff"
+design = "long_life"
+salt_fraction = 0.1307
+diameter = 458.5
+pitch = 2.505
+enrichment = 0.07094
+core_volume = 75.72
+power_density = 3.606
+salt_volume = 15.63
+u235_mass = 116
+graphite_life = 30.44

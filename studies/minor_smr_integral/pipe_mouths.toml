@@ -1,0 +1,106 @@
+# Written by pipe_mouths.py. m, degrees, Pa, m/s, K. loss: from the pipe to 1.2 m under the top, velocity heads counted.
+
+[as_drawn]
+groove = 0
+slant = 0
+cell = 0.012
+loss = 3.0218e+05
+highest_at_the_wall = 21.928
+highest = 21.928
+cells = 97600
+largest_residual = 0.00012926
+slowest = 0.00013026
+coldest_wall = 728.07
+share_of_the_wall_under_800_K = 0.43451
+foot_least_over_mean = 0.00082377
+foot_most_over_mean = 4.5294
+
+[groove_60_mm]
+groove = 0.06
+slant = 0
+cell = 0.012
+loss = 38277
+highest_at_the_wall = 7.1421
+highest = 7.1421
+cells = 128100
+largest_residual = 0.026487
+slowest = 0.3674
+coldest_wall = 822.3
+share_of_the_wall_under_800_K = 0
+foot_least_over_mean = 0.6052
+foot_most_over_mean = 1.6879
+
+[groove_60_mm_along]
+groove = 0.06
+slant = 60
+cell = 0.012
+loss = 32530
+highest_at_the_wall = 6.4458
+highest = 6.8627
+cells = 128100
+largest_residual = 0.0034213
+slowest = 0.4448
+coldest_wall = 824.99
+share_of_the_wall_under_800_K = 0
+foot_least_over_mean = 0.7446
+foot_most_over_mean = 1.1986
+
+[groove_100_mm_along]
+groove = 0.1
+slant = 60
+cell = 0.012
+loss = 31063
+highest_at_the_wall = 4.8661
+highest = 5.9286
+cells = 146400
+largest_residual = 1.9041e-06
+slowest = 1.1809
+coldest_wall = 832.77
+share_of_the_wall_under_800_K = 0
+foot_least_over_mean = 0.79758
+foot_most_over_mean = 1.1631
+
+[as_drawn_coarse]
+groove = 0
+slant = 0
+cell = 0.02
+loss = 3.266e+05
+highest_at_the_wall = 21.214
+highest = 21.214
+cells = 35280
+largest_residual = 2.1527e-09
+slowest = 0.017396
+coldest_wall = 728.07
+share_of_the_wall_under_800_K = 0.24104
+foot_least_over_mean = 0.021625
+foot_most_over_mean = 4.4354
+
+[groove_60_mm_along_coarse]
+groove = 0.06
+slant = 60
+cell = 0.02
+loss = 34126
+highest_at_the_wall = 6.3484
+highest = 6.8758
+cells = 43800
+largest_residual = 0.0043408
+slowest = 0.67952
+coldest_wall = 829.41
+share_of_the_wall_under_800_K = 0
+foot_least_over_mean = 0.75471
+foot_most_over_mean = 1.2266
+
+[groove_100_mm_along_coarse]
+groove = 0.1
+slant = 60
+cell = 0.02
+loss = 35115
+highest_at_the_wall = 4.8985
+highest = 5.9395
+cells = 45990
+largest_residual = 4.3965e-09
+slowest = 1.5117
+coldest_wall = 833.93
+share_of_the_wall_under_800_K = 0
+foot_least_over_mean = 0.77293
+foot_most_over_mean = 1.2034

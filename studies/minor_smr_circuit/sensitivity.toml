@@ -1,0 +1,119 @@
+# Written by sensitivity.py. SI units; doubts: per cent more area.
+
+[doubts]
+fuel_conductivity_25_percent_lower = 10.795
+fuel_viscosity_25_percent_higher = 20.044
+coolant_conductivity_25_percent_lower = 7.2752
+coolant_viscosity_25_percent_higher = 2.2832
+shell_coefficient_as_wrong_as_in_the_msre = 29.388
+all_five_root_sum_square = 37.948
+allowance_in_all = 34.503
+allowance_for_the_method = 15
+
+[tube_reynolds]
+hot = 5951.8
+cold = 3525.4
+msdr_cold = 7055.1
+turbulent_within_limits = 0
+shortest_turbulent_tube = 9.7509
+
+[part_load]
+area_needed_over_built_100 = 0.74348
+area_needed_over_built_75 = 0.81582
+area_needed_over_built_50 = 1.7744
+area_needed_over_built_25 = 1.3214
+half_power_full_flow_coolant_in = 802.64
+half_power_full_flow_coolant_out = 881.81
+
+[resistance_share]
+fuel = 0.52542
+coolant = 0.3456
+wall = 0.12899
+
+[delayed]
+core_time = 25.675
+total_fraction_pcm = 666.1
+scaled_volume = 2.4297
+scaled_time_outside = 10.357
+scaled_lost_pcm = 100.59
+sized_volume = 4.4621
+sized_time_outside = 14.03
+sized_lost_pcm = 113.16
+
+[searched.as_chosen]
+within_limits = 9
+outside_core = 4.8784
+tubes_and_heads = 2.1575
+pipes = 1.9979
+tube_length = 8.8169
+tubes = 2349
+pitch_ratio = 1.8
+tube_speed = 2.5
+coolant_hot = 866.5
+pump_head = 21.258
+pipe_diameter = 0.25
+
+[searched.tube_length_limit_12_m]
+within_limits = 226
+outside_core = 4.5384
+tubes_and_heads = 1.8336
+pipes = 1.9818
+tube_length = 11.24
+tubes = 1566
+pitch_ratio = 1.8
+tube_speed = 3.75
+coolant_hot = 866.5
+pump_head = 44.21
+pipe_diameter = 0.25
+
+[searched.coolant_hot_minimum_none]
+within_limits = 127
+outside_core = 4.067
+tubes_and_heads = 1.3514
+pipes = 1.9925
+tube_length = 7.7313
+tubes = 1678
+pitch_ratio = 2
+tube_speed = 3.5
+coolant_hot = 800
+pump_head = 29.966
+pipe_diameter = 0.25
+
+[searched.no_extra_area]
+within_limits = 98
+outside_core = 4.2888
+tubes_and_heads = 1.5815
+pipes = 1.9843
+tube_length = 9.0476
+tubes = 1678
+pitch_ratio = 1.8
+tube_speed = 3.5
+coolant_hot = 866.5
+pump_head = 33.63
+pipe_diameter = 0.25
+
+[searched.pipe_speed_limit_4_m_per_s]
+within_limits = 9
+outside_core = 5.7575
+tubes_and_heads = 2.1575
+pipes = 2.8769
+tube_length = 8.8169
+tubes = 2349
+pitch_ratio = 1.8
+tube_speed = 2.5
+coolant_hot = 866.5
+pump_head = 19.218
+pipe_diameter = 0.3
+
+[searched.coolant_drop_factor_1]
+within_limits = 14
+outside_core = 4.728
+tubes_and_heads = 2.0111
+pipes = 1.9938
+tube_length = 9.0427
+tubes = 2135
+pitch_ratio = 1.8
+tube_speed = 2.75
+coolant_hot = 866.5
+pump_head = 24.333
+pipe_diameter = 0.25

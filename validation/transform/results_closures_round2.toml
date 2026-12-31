@@ -1,0 +1,79 @@
+# Written by closures.py: L1 with heat transfer laws of TRANSFORM. K, kg/s, s, MW; flow_300_s over design.
+
+[none]
+core_inlet = 841.916
+core_outlet = 948.452
+flow = 1252.77
+flow_300_s = 0.0535329
+back_at_40_mw = 652.5
+highest_fuel = 1064.84
+at = 900
+final_power = 58.9174
+msre_core_inlet = 954.279
+msre_core_outlet = 980.721
+msre_hottest_coolant = 865.695
+
+[tubes]
+core_inlet = 835.489
+core_outlet = 942.273
+flow = 1249.86
+flow_300_s = 0.0518365
+back_at_40_mw = 685
+highest_fuel = 1051.42
+at = 900
+final_power = 59.522
+msre_core_inlet = 950.495
+msre_core_outlet = 976.955
+msre_hottest_coolant = 865.695
+
+[shell]
+core_inlet = 841.843
+core_outlet = 948.379
+flow = 1252.77
+flow_300_s = 0.053487
+back_at_40_mw = 652.5
+highest_fuel = 1064.67
+at = 900
+final_power = 58.9047
+msre_core_inlet = 951.741
+msre_core_outlet = 978.194
+msre_hottest_coolant = 865.695
+
+[both]
+core_inlet = 835.415
+core_outlet = 942.199
+flow = 1249.86
+flow_300_s = 0.0517905
+back_at_40_mw = 687.5
+highest_fuel = 1051.24
+at = 900
+final_power = 59.5768
+msre_core_inlet = 947.91
+msre_core_outlet = 974.381
+msre_hottest_coolant = 865.695
+
+[colebrook]
+core_inlet = 841.917
+core_outlet = 948.432
+flow = 1253.02
+flow_300_s = 0.0533834
+back_at_40_mw = 652.5
+highest_fuel = 1064.61
+at = 900
+final_power = 58.8953
+msre_core_inlet = 954.279
+msre_core_outlet = 980.74
+msre_hottest_coolant = 865.692
+
+[design_viscosity]
+core_inlet = 841.906
+core_outlet = 948.501
+flow = 1252.08
+flow_300_s = 0.0808574
+back_at_40_mw = 425
+highest_fuel = 1098.96
+at = 900
+final_power = 90.2334
+msre_core_inlet = 954.347
+msre_core_outlet = 981.054
+msre_hottest_coolant = 865.68

@@ -1,0 +1,1309 @@
+# Written by sweep.py. Lengths m, temperatures K, pressure Pa, volume of the tubes of one module m3.
+[[coil]]
+speed = 2.5
+columns = 12
+ratio = 1.3
+tubes = 783
+length = 8.5708
+height = 4.7839
+shell = 0.6448
+salt = 0.3163
+tube_drop = 335060.1815
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 12
+ratio = 1.4
+tubes = 783
+length = 9.1656
+height = 5.0101
+shell = 0.6667
+salt = 0.3383
+tube_drop = 356378.6525
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 12
+ratio = 1.5
+tubes = 783
+length = 9.7308
+height = 5.2113
+shell = 0.6886
+salt = 0.3591
+tube_drop = 377265.6625
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 14
+ratio = 1.3
+tubes = 783
+length = 8.9389
+height = 4.0733
+shell = 0.6943
+salt = 0.3299
+tube_drop = 347089.223
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 14
+ratio = 1.4
+tubes = 783
+length = 9.6202
+height = 4.282
+shell = 0.72
+salt = 0.3551
+tube_drop = 371378.4179
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 14
+ratio = 1.5
+tubes = 783
+length = 10.2707
+height = 4.4678
+shell = 0.7458
+salt = 0.3791
+tube_drop = 395253.8116
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 16
+ratio = 1.3
+tubes = 783
+length = 9.3059
+height = 3.5421
+shell = 0.7439
+salt = 0.3435
+tube_drop = 359167.6783
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 16
+ratio = 1.4
+tubes = 783
+length = 10.0747
+height = 3.7369
+shell = 0.7734
+salt = 0.3718
+tube_drop = 386461.2942
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 16
+ratio = 1.5
+tubes = 783
+length = 10.812
+height = 3.9106
+shell = 0.8029
+salt = 0.399
+tube_drop = 413374.4839
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 18
+ratio = 1.3
+tubes = 783
+length = 9.673
+height = 3.1307
+shell = 0.7934
+salt = 0.357
+tube_drop = 371340.8241
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 18
+ratio = 1.4
+tubes = 783
+length = 10.5302
+height = 3.314
+shell = 0.8267
+salt = 0.3886
+tube_drop = 402595.6934
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.5
+columns = 18
+ratio = 1.5
+tubes = 783
+length = 11.3558
+height = 3.4779
+shell = 0.8601
+salt = 0.4191
+tube_drop = 431687.5325
+reynolds = 3551.5752
+fits = true
+[[coil]]
+speed = 2.75
+columns = 12
+ratio = 1.3
+tubes = 712
+length = 8.8676
+height = 4.5007
+shell = 0.6448
+salt = 0.2976
+tube_drop = 407168.7057
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 12
+ratio = 1.4
+tubes = 712
+length = 9.5217
+height = 4.7328
+shell = 0.6667
+salt = 0.3196
+tube_drop = 435986.0748
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 12
+ratio = 1.5
+tubes = 712
+length = 10.1432
+height = 4.9396
+shell = 0.6886
+salt = 0.3404
+tube_drop = 462431.823
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 14
+ratio = 1.3
+tubes = 712
+length = 9.2724
+height = 3.8421
+shell = 0.6943
+salt = 0.3112
+tube_drop = 423461.9606
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 14
+ratio = 1.4
+tubes = 712
+length = 10.0216
+height = 4.0562
+shell = 0.72
+salt = 0.3363
+tube_drop = 456298.7999
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 14
+ratio = 1.5
+tubes = 712
+length = 10.737
+height = 4.2471
+shell = 0.7458
+salt = 0.3603
+tube_drop = 486626.2893
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 16
+ratio = 1.3
+tubes = 712
+length = 9.676
+height = 3.349
+shell = 0.7439
+salt = 0.3247
+tube_drop = 439816.2667
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 16
+ratio = 1.4
+tubes = 712
+length = 10.5214
+height = 3.5487
+shell = 0.7734
+salt = 0.3531
+tube_drop = 476720.9926
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 16
+ratio = 1.5
+tubes = 712
+length = 11.3322
+height = 3.7271
+shell = 0.8029
+salt = 0.3803
+tube_drop = 511002.2965
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 18
+ratio = 1.3
+tubes = 712
+length = 10.0797
+height = 2.9665
+shell = 0.7934
+salt = 0.3383
+tube_drop = 456290.9371
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 18
+ratio = 1.4
+tubes = 712
+length = 11.0224
+height = 3.1544
+shell = 0.8267
+salt = 0.3699
+tube_drop = 497322.1488
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 2.75
+columns = 18
+ratio = 1.5
+tubes = 712
+length = 11.9303
+height = 3.3225
+shell = 0.8601
+salt = 0.4004
+tube_drop = 535637.6357
+reynolds = 3905.735
+fits = true
+[[coil]]
+speed = 3.0
+columns = 12
+ratio = 1.3
+tubes = 653
+length = 9.239
+height = 4.3007
+shell = 0.6448
+salt = 0.2844
+tube_drop = 494542.5458
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 12
+ratio = 1.4
+tubes = 653
+length = 9.9522
+height = 4.5369
+shell = 0.6667
+salt = 0.3063
+tube_drop = 530426.1702
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 12
+ratio = 1.5
+tubes = 653
+length = 10.6299
+height = 4.7476
+shell = 0.6886
+salt = 0.3272
+tube_drop = 565508.9047
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 14
+ratio = 1.3
+tubes = 653
+length = 9.6804
+height = 3.6788
+shell = 0.6943
+salt = 0.298
+tube_drop = 515995.6448
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 14
+ratio = 1.4
+tubes = 653
+length = 10.4973
+height = 3.8966
+shell = 0.72
+salt = 0.3231
+tube_drop = 556998.6203
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 14
+ratio = 1.5
+tubes = 653
+length = 11.2773
+height = 4.0912
+shell = 0.7458
+salt = 0.3471
+tube_drop = 597228.5783
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 16
+ratio = 1.3
+tubes = 653
+length = 10.1205
+height = 3.2126
+shell = 0.7439
+salt = 0.3115
+tube_drop = 537527.4903
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 16
+ratio = 1.4
+tubes = 653
+length = 11.0422
+height = 3.4158
+shell = 0.7734
+salt = 0.3399
+tube_drop = 583720.484
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 16
+ratio = 1.5
+tubes = 653
+length = 11.9263
+height = 3.5975
+shell = 0.8029
+salt = 0.3671
+tube_drop = 629196.0151
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 18
+ratio = 1.3
+tubes = 653
+length = 10.5607
+height = 2.8505
+shell = 0.7934
+salt = 0.3251
+tube_drop = 559213.6249
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 18
+ratio = 1.4
+tubes = 653
+length = 11.5885
+height = 3.0416
+shell = 0.8267
+salt = 0.3567
+tube_drop = 610679.961
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.0
+columns = 18
+ratio = 1.5
+tubes = 653
+length = 12.5785
+height = 3.2127
+shell = 0.8601
+salt = 0.3872
+tube_drop = 661509.5444
+reynolds = 4258.6269
+fits = true
+[[coil]]
+speed = 3.25
+columns = 12
+ratio = 1.3
+tubes = 603
+length = 9.6237
+height = 4.1367
+shell = 0.6448
+salt = 0.2735
+tube_drop = 594022.3571
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 12
+ratio = 1.4
+tubes = 603
+length = 10.3961
+height = 4.3763
+shell = 0.6667
+salt = 0.2955
+tube_drop = 640473.7415
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 12
+ratio = 1.5
+tubes = 603
+length = 11.13
+height = 4.5903
+shell = 0.6886
+salt = 0.3163
+tube_drop = 683330.5374
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 14
+ratio = 1.3
+tubes = 603
+length = 10.1017
+height = 3.545
+shell = 0.6943
+salt = 0.2871
+tube_drop = 622759.4946
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 14
+ratio = 1.4
+tubes = 603
+length = 10.9864
+height = 3.7659
+shell = 0.72
+salt = 0.3123
+tube_drop = 674562.1049
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 14
+ratio = 1.5
+tubes = 603
+length = 11.8311
+height = 3.9634
+shell = 0.7458
+salt = 0.3363
+tube_drop = 723833.9657
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 16
+ratio = 1.3
+tubes = 603
+length = 10.5783
+height = 3.1008
+shell = 0.7439
+salt = 0.3007
+tube_drop = 649079.5028
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 16
+ratio = 1.4
+tubes = 603
+length = 11.5765
+height = 3.3068
+shell = 0.7734
+salt = 0.329
+tube_drop = 708851.0198
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 16
+ratio = 1.5
+tubes = 603
+length = 12.5339
+height = 3.4912
+shell = 0.8029
+salt = 0.3563
+tube_drop = 766319.609
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 18
+ratio = 1.3
+tubes = 603
+length = 11.055
+height = 2.7554
+shell = 0.7934
+salt = 0.3142
+tube_drop = 676861.3338
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 18
+ratio = 1.4
+tubes = 603
+length = 12.1681
+height = 2.9492
+shell = 0.8267
+salt = 0.3459
+tube_drop = 743450.3035
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.25
+columns = 18
+ratio = 1.5
+tubes = 603
+length = 13.2401
+height = 3.1228
+shell = 0.8601
+salt = 0.3763
+tube_drop = 807750.1824
+reynolds = 4611.7468
+fits = true
+[[coil]]
+speed = 3.5
+columns = 12
+ratio = 1.3
+tubes = 560
+length = 10.0161
+height = 3.9984
+shell = 0.6448
+salt = 0.2644
+tube_drop = 709910.8404
+reynolds = 4965.8631
+fits = true
+[[coil]]
+speed = 3.5
+columns = 12
+ratio = 1.4
+tubes = 560
+length = 10.8478
+height = 4.2409
+shell = 0.6667
+salt = 0.2863
+tube_drop = 766157.4323
+reynolds = 4965.8631
+fits = true
+[[coil]]
+speed = 3.5
+columns = 12
+ratio = 1.5
+tubes = 560
+length = 11.638
+height = 4.4576
+shell = 0.6886
+salt = 0.3072
+tube_drop = 821082.2268
+reynolds = 4965.8631
+fits = true
+[[coil]]
+speed = 3.5
+columns = 14
+ratio = 1.3
+tubes = 560
+length = 10.5308
+height = 3.432
+shell = 0.6943
+salt = 0.278
+tube_drop = 744636.9588
+reynolds = 4965.8631
+fits = true
+[[coil]]
+speed = 3.5
+columns = 14
+ratio = 1.4
+tubes = 560
+length = 11.4834
+height = 3.6556
+shell = 0.72
+salt = 0.3031
+tube_drop = 809043.3044
+reynolds = 4965.8631
+fits = true
+[[coil]]
+speed = 3.5
+columns = 14
+ratio = 1.5
+tubes = 560
+length = 12.393
+height = 3.8556
+shell = 0.7458
+salt = 0.3271
+tube_drop = 872171.8146
+reynolds = 4965.8631
+fits = true
+[[coil]]
+speed = 3.5
+columns = 16
+ratio = 1.3
+tubes = 560
+length = 11.044
+height = 3.0064
+shell = 0.7439
+salt = 0.2915
+tube_drop = 779500.5396
+reynolds = 4965.8631
+fits = true
+[[coil]]
+speed = 3.5
+columns = 16
+ratio = 1.4
+tubes = 560
+length = 12.1188
+height = 3.2149
+shell = 0.7734
+salt = 0.3199
+tube_drop = 852195.2349
+reynolds = 4965.8631
+fits = true
+[[coil]]
+speed = 3.5
+columns = 16
+ratio = 1.5
+tubes = 560
+length = 13.1498
+height = 3.4016
+shell = 0.8029
+salt = 0.3471
+tube_drop = 923700.8615
+reynolds = 4965.8631
+fits = false
+[[coil]]
+speed = 3.5
+columns = 18
+ratio = 1.3
+tubes = 560
+length = 11.5573
+height = 2.6752
+shell = 0.7934
+salt = 0.3051
+tube_drop = 814617.7293
+reynolds = 4965.8631
+fits = true
+[[coil]]
+speed = 3.5
+columns = 18
+ratio = 1.4
+tubes = 560
+length = 12.7559
+height = 2.8711
+shell = 0.8267
+salt = 0.3367
+tube_drop = 895748.023
+reynolds = 4965.8631
+fits = false
+[[coil]]
+speed = 3.5
+columns = 18
+ratio = 1.5
+tubes = 560
+length = 13.9102
+height = 3.0469
+shell = 0.8601
+salt = 0.3672
+tube_drop = 975818.9453
+reynolds = 4965.8631
+fits = false
+[[air]]
+gap = 0.1
+fins = 2.5
+emissivity = 0.7
+graphite_peak = 1040.4002
+heat_in_operation = 1309060.3482
+fits = false
+[[air]]
+gap = 0.1
+fins = 2.5
+emissivity = 0.8
+graphite_peak = 1027.0115
+heat_in_operation = 1464762.4777
+fits = false
+[[air]]
+gap = 0.1
+fins = 5.0
+emissivity = 0.7
+graphite_peak = 1024.0719
+heat_in_operation = 1549516.3255
+fits = false
+[[air]]
+gap = 0.1
+fins = 5.0
+emissivity = 0.8
+graphite_peak = 1010.0784
+heat_in_operation = 1783203.3528
+fits = true
+[[air]]
+gap = 0.15
+fins = 2.5
+emissivity = 0.7
+graphite_peak = 1040.9968
+heat_in_operation = 1304097.2817
+fits = false
+[[air]]
+gap = 0.15
+fins = 2.5
+emissivity = 0.8
+graphite_peak = 1027.5347
+heat_in_operation = 1462121.6279
+fits = false
+[[air]]
+gap = 0.15
+fins = 5.0
+emissivity = 0.7
+graphite_peak = 1022.8753
+heat_in_operation = 1576688.9746
+fits = true
+[[air]]
+gap = 0.15
+fins = 5.0
+emissivity = 0.8
+graphite_peak = 1008.727
+heat_in_operation = 1828125.7008
+fits = true
+[[air]]
+gap = 0.25
+fins = 2.5
+emissivity = 0.7
+graphite_peak = 1051.2378
+heat_in_operation = 1193804.4322
+fits = false
+[[air]]
+gap = 0.25
+fins = 2.5
+emissivity = 0.8
+graphite_peak = 1038.3267
+heat_in_operation = 1320007.2392
+fits = false
+[[air]]
+gap = 0.25
+fins = 5.0
+emissivity = 0.7
+graphite_peak = 1026.5017
+heat_in_operation = 1511587.1035
+fits = false
+[[air]]
+gap = 0.25
+fins = 5.0
+emissivity = 0.8
+graphite_peak = 1012.5751
+heat_in_operation = 1735740.8657
+fits = true
+[[cooler]]
+channels = 160
+height = 8.0
+stack = 15.0
+coolers = 1
+graphite_peak = 1047.9738
+tank_peak = 1086.2463
+gas_cold = 408.8045
+fits = false
+[[cooler]]
+channels = 160
+height = 8.0
+stack = 15.0
+coolers = 2
+graphite_peak = 1019.1116
+tank_peak = 1003.8048
+gas_cold = 355.4122
+fits = false
+[[cooler]]
+channels = 160
+height = 8.0
+stack = 15.0
+coolers = 3
+graphite_peak = 1012.4651
+tank_peak = 987.0045
+gas_cold = 331.8559
+fits = true
+[[cooler]]
+channels = 160
+height = 8.0
+stack = 20.0
+coolers = 1
+graphite_peak = 1037.3533
+tank_peak = 1052.5902
+gas_cold = 388.7838
+fits = false
+[[cooler]]
+channels = 160
+height = 8.0
+stack = 20.0
+coolers = 2
+graphite_peak = 1016.1594
+tank_peak = 996.1265
+gas_cold = 343.7369
+fits = false
+[[cooler]]
+channels = 160
+height = 8.0
+stack = 20.0
+coolers = 3
+graphite_peak = 1011.1945
+tank_peak = 985.1052
+gas_cold = 325.478
+fits = true
+[[cooler]]
+channels = 160
+height = 10.0
+stack = 15.0
+coolers = 1
+graphite_peak = 1059.3059
+tank_peak = 1126.0798
+gas_cold = 432.219
+fits = false
+[[cooler]]
+channels = 160
+height = 10.0
+stack = 15.0
+coolers = 2
+graphite_peak = 1021.7723
+tank_peak = 1011.6107
+gas_cold = 370.3265
+fits = false
+[[cooler]]
+channels = 160
+height = 10.0
+stack = 15.0
+coolers = 3
+graphite_peak = 1013.3336
+tank_peak = 987.1896
+gas_cold = 340.9739
+fits = false
+[[cooler]]
+channels = 160
+height = 10.0
+stack = 20.0
+coolers = 1
+graphite_peak = 1039.1293
+tank_peak = 1058.4182
+gas_cold = 398.5918
+fits = false
+[[cooler]]
+channels = 160
+height = 10.0
+stack = 20.0
+coolers = 2
+graphite_peak = 1016.2823
+tank_peak = 995.2858
+gas_cold = 349.3738
+fits = false
+[[cooler]]
+channels = 160
+height = 10.0
+stack = 20.0
+coolers = 3
+graphite_peak = 1010.8895
+tank_peak = 982.4592
+gas_cold = 328.6841
+fits = true
+[[cooler]]
+channels = 240
+height = 8.0
+stack = 15.0
+coolers = 1
+graphite_peak = 1034.5661
+tank_peak = 1050.7417
+gas_cold = 395.2588
+fits = false
+[[cooler]]
+channels = 240
+height = 8.0
+stack = 15.0
+coolers = 2
+graphite_peak = 1014.1751
+tank_peak = 990.7231
+gas_cold = 340.3761
+fits = false
+[[cooler]]
+channels = 240
+height = 8.0
+stack = 15.0
+coolers = 3
+graphite_peak = 1009.8582
+tank_peak = 982.4233
+gas_cold = 321.3842
+fits = true
+[[cooler]]
+channels = 240
+height = 8.0
+stack = 20.0
+coolers = 1
+graphite_peak = 1026.4721
+tank_peak = 1024.6757
+gas_cold = 374.024
+fits = false
+[[cooler]]
+channels = 240
+height = 8.0
+stack = 20.0
+coolers = 2
+graphite_peak = 1012.1592
+tank_peak = 986.6399
+gas_cold = 330.5373
+fits = true
+[[cooler]]
+channels = 240
+height = 8.0
+stack = 20.0
+coolers = 3
+graphite_peak = 1009.2025
+tank_peak = 982.0282
+gas_cold = 317.593
+fits = true
+[[cooler]]
+channels = 240
+height = 10.0
+stack = 15.0
+coolers = 1
+graphite_peak = 1042.9951
+tank_peak = 1079.7873
+gas_cold = 418.8692
+fits = false
+[[cooler]]
+channels = 240
+height = 10.0
+stack = 15.0
+coolers = 2
+graphite_peak = 1015.9423
+tank_peak = 994.4741
+gas_cold = 353.4184
+fits = false
+[[cooler]]
+channels = 240
+height = 10.0
+stack = 15.0
+coolers = 3
+graphite_peak = 1010.1384
+tank_peak = 980.2118
+gas_cold = 327.6888
+fits = true
+[[cooler]]
+channels = 240
+height = 10.0
+stack = 20.0
+coolers = 1
+graphite_peak = 1027.9017
+tank_peak = 1029.0814
+gas_cold = 383.7054
+fits = false
+[[cooler]]
+channels = 240
+height = 10.0
+stack = 20.0
+coolers = 2
+graphite_peak = 1012.0989
+tank_peak = 984.7391
+gas_cold = 335.1139
+fits = true
+[[cooler]]
+channels = 240
+height = 10.0
+stack = 20.0
+coolers = 3
+graphite_peak = 1008.727
+tank_peak = 978.8458
+gas_cold = 319.4484
+fits = true
+[[tank]]
+outer = 0.1
+depth = 1.8
+count = 120
+diameter = 4.1456
+area = 67.8584
+peak = 1318.0724
+fits = false
+[[tank]]
+outer = 0.1
+depth = 1.8
+count = 160
+diameter = 4.1936
+area = 90.4779
+peak = 1192.958
+fits = false
+[[tank]]
+outer = 0.1
+depth = 1.8
+count = 200
+diameter = 4.241
+area = 113.0973
+peak = 1117.5096
+fits = false
+[[tank]]
+outer = 0.1
+depth = 1.8
+count = 240
+diameter = 4.2879
+area = 135.7168
+peak = 1068.9603
+fits = false
+[[tank]]
+outer = 0.1
+depth = 2.4
+count = 120
+diameter = 3.6318
+area = 90.4779
+peak = 1270.6048
+fits = false
+[[tank]]
+outer = 0.1
+depth = 2.4
+count = 160
+diameter = 3.6864
+area = 120.6372
+peak = 1152.6041
+fits = false
+[[tank]]
+outer = 0.1
+depth = 2.4
+count = 200
+diameter = 3.7403
+area = 150.7964
+peak = 1084.7827
+fits = false
+[[tank]]
+outer = 0.1
+depth = 2.4
+count = 240
+diameter = 3.7934
+area = 180.9557
+peak = 1042.1145
+fits = false
+[[tank]]
+outer = 0.1
+depth = 3.0
+count = 120
+diameter = 3.2851
+area = 113.0973
+peak = 1230.3489
+fits = false
+[[tank]]
+outer = 0.1
+depth = 3.0
+count = 160
+diameter = 3.3454
+area = 150.7964
+peak = 1126.5915
+fits = false
+[[tank]]
+outer = 0.1
+depth = 3.0
+count = 200
+diameter = 3.4047
+area = 188.4956
+peak = 1066.4273
+fits = false
+[[tank]]
+outer = 0.1
+depth = 3.0
+count = 240
+diameter = 3.4629
+area = 226.1947
+peak = 1028.3737
+fits = true
+[[tank]]
+outer = 0.13
+depth = 1.8
+count = 120
+diameter = 4.2443
+area = 88.2159
+peak = 1158.7037
+fits = false
+[[tank]]
+outer = 0.13
+depth = 1.8
+count = 160
+diameter = 4.3232
+area = 117.6212
+peak = 1076.721
+fits = false
+[[tank]]
+outer = 0.13
+depth = 1.8
+count = 200
+diameter = 4.4007
+area = 147.0265
+peak = 1030.0808
+fits = true
+[[tank]]
+outer = 0.13
+depth = 1.8
+count = 240
+diameter = 4.4769
+area = 176.4318
+peak = 1001.6447
+fits = true
+[[tank]]
+outer = 0.13
+depth = 2.4
+count = 120
+diameter = 3.744
+area = 117.6212
+peak = 1105.6931
+fits = false
+[[tank]]
+outer = 0.13
+depth = 2.4
+count = 160
+diameter = 3.8332
+area = 156.8283
+peak = 1037.6747
+fits = false
+[[tank]]
+outer = 0.13
+depth = 2.4
+count = 200
+diameter = 3.9204
+area = 196.0354
+peak = 1000.4566
+fits = true
+[[tank]]
+outer = 0.13
+depth = 2.4
+count = 240
+diameter = 4.0057
+area = 235.2425
+peak = 978.7865
+fits = true
+[[tank]]
+outer = 0.13
+depth = 3.0
+count = 120
+diameter = 3.4088
+area = 147.0265
+peak = 1077.3144
+fits = false
+[[tank]]
+outer = 0.13
+depth = 3.0
+count = 160
+diameter = 3.5065
+area = 196.0354
+peak = 1017.3979
+fits = true
+[[tank]]
+outer = 0.13
+depth = 3.0
+count = 200
+diameter = 3.6016
+area = 245.0442
+peak = 985.7434
+fits = true
+[[tank]]
+outer = 0.13
+depth = 3.0
+count = 240
+diameter = 3.6943
+area = 294.0531
+peak = 968.0604
+fits = true
+[[tank]]
+outer = 0.16
+depth = 1.8
+count = 120
+diameter = 4.3656
+area = 108.5734
+peak = 1087.8028
+fits = false
+[[tank]]
+outer = 0.16
+depth = 1.8
+count = 160
+diameter = 4.4813
+area = 144.7646
+peak = 1029.1243
+fits = true
+[[tank]]
+outer = 0.16
+depth = 1.8
+count = 200
+diameter = 4.5942
+area = 180.9557
+peak = 998.3779
+fits = true
+[[tank]]
+outer = 0.16
+depth = 1.8
+count = 240
+diameter = 4.7043
+area = 217.1469
+peak = 980.8812
+fits = true
+[[tank]]
+outer = 0.16
+depth = 2.4
+count = 120
+diameter = 3.8809
+area = 144.7646
+peak = 1039.3969
+fits = false
+[[tank]]
+outer = 0.16
+depth = 2.4
+count = 160
+diameter = 4.0107
+area = 193.0195
+peak = 994.5826
+fits = true
+[[tank]]
+outer = 0.16
+depth = 2.4
+count = 200
+diameter = 4.1364
+area = 241.2743
+peak = 972.8979
+fits = true
+[[tank]]
+outer = 0.16
+depth = 2.4
+count = 240
+diameter = 4.2584
+area = 289.5292
+peak = 961.7767
+fits = true
+[[tank]]
+outer = 0.16
+depth = 3.0
+count = 120
+diameter = 3.5586
+area = 180.9557
+peak = 1013.6129
+fits = true
+[[tank]]
+outer = 0.16
+depth = 3.0
+count = 160
+diameter = 3.6997
+area = 241.2743
+peak = 977.3524
+fits = true
+[[tank]]
+outer = 0.16
+depth = 3.0
+count = 200
+diameter = 3.8356
+area = 301.5929
+peak = 961.154
+fits = true
+[[tank]]
+outer = 0.16
+depth = 3.0
+count = 240
+diameter = 3.9668
+area = 361.9115
+peak = 953.9388
+fits = true

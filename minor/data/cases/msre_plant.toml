@@ -1,0 +1,12 @@
+# MSRE with external loop, heat sink, xenon and decay heat, as used by the dashboard.
+reactor = "msre_l2"
+
+[modules]
+neutronics = "point_kinetics_drift"
+decay_heat = "groups"
+thermal = "lumped_plant"
+xenon = "two_region"
+
+[coupling]
+method = "picard"
+tolerance = 1e-8

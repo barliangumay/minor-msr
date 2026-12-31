@@ -1,0 +1,297 @@
+# MINOR-SMR: the design as it stands. An own concept, not a licensed design.
+# Fixed values and limits (power, temperatures of the fuel salt, limits) are in minor_smr.toml.
+# status: "decided", or "proposed" and waiting for a decision.
+
+[sources]
+circuit = "studies/minor_smr_circuit/results.toml"
+burnup = "studies/minor_smr_burnup/cores.toml, design.long_life"
+assumed = "a choice of this project, without a source"
+ORNL-4541 = "Robertson (ed.), Conceptual Design Study of a Single-Fluid Molten-Salt Breeder Reactor, ORNL-4541, 1971, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4541.pdf"
+kinetics = "studies/minor_smr_plant/kinetics.toml"
+coefficients = "studies/minor_smr_burnup/coefficients.toml"
+
+[core.diameter]  # height equals diameter
+value = 458.5
+unit = "cm"
+status = "decided"
+uncertainty = "not_reported"
+source = "burnup, chosen on 28 December 2026"
+
+[core.salt_fraction]
+value = 0.1877
+unit = "1"
+status = "decided"
+uncertainty = "not_reported"
+source = "burnup, chosen on 28 December 2026"
+
+[core.pitch]
+value = 2.123
+unit = "cm"
+status = "decided"
+uncertainty = "not_reported"
+source = "burnup, chosen on 28 December 2026"
+
+[core.enrichment]  # first load
+value = 0.05767
+unit = "1"
+status = "decided"
+uncertainty = "not_reported"
+source = "burnup, chosen on 28 December 2026"
+
+[coolant.salt]
+value = "nabf4_naf_coolant"  # a file of data/salts; see docs/design/coolant-salt.md
+status = "decided"
+uncertainty = "not_reported"
+source = "assumed, docs/design/coolant-salt.md, approved on 28 December 2026"
+
+[coolant.cold_temperature]
+value = 708.15
+unit = "K"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[coolant.hot_temperature]
+value = 866.5
+unit = "K"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[exchanger.count]  # one in each loop, fuel in the tubes
+value = 2
+unit = "1"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[exchanger.tubes]  # in one exchanger
+value = 2349
+unit = "1"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[exchanger.tube_outer]
+value = 0.009525
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[exchanger.tube_wall]
+value = 0.000889
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[exchanger.tube_pitch]
+value = 0.017145
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[exchanger.tube_length]
+value = 8.8169
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[exchanger.shell_diameter]
+value = 0.89524
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[exchanger.baffle_spacing]
+value = 0.2
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[exchanger.disk_diameter]
+value = 0.64626
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[exchanger.doughnut_diameter]
+value = 0.63265
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[pump.pumps]
+value = 2
+unit = "1"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[pump.head]  # m of fuel salt
+value = 21.258
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[pump.loop_flow]  # of one pump
+value = 624.36
+unit = "kg/s"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[pump.shaft_power]  # of one pump
+value = 162700.0
+unit = "W"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+# Assumed for the plant calculations: speed halved after 8 s. No pump is designed. Studies of fast salt
+# reactors assume 1.4 to 5.5 s (OSTI 1479811; Pettersen, PSI, 2016), so the limit on the delay of the
+# steam, steam_cutback_delay in minor_smr.toml, is chosen to hold for those too
+[pump.coast_time]  # without its motor ds/dt = -(s^2 + coast_friction) / coast_time, s the speed
+value = 10.0
+unit = "s"
+status = "proposed"
+uncertainty = "not_reported"
+source = "assumed"
+
+[pump.coast_friction]  # torque of bearings and seals over that of the salt at full speed
+value = 0.1
+unit = "1"
+status = "proposed"
+uncertainty = "not_reported"
+source = "assumed"
+
+[pipes.pipe_diameter]
+value = 0.25
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[pipes.pipe_length]  # of one loop, assumed layout
+value = 20.35
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[pipes.bends]
+value = 4
+unit = "1"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[salt.outside_core]  # tubes, heads, pipes and pump bowls; not the plenums
+value = 4.8784
+unit = "m^3"
+status = "proposed"
+uncertainty = "not_reported"
+source = "circuit, third round of D1"
+
+[layout.exchanger_lift]  # middle of the exchangers above the middle of the core
+value = 5.0
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "assumed"
+
+[layout.flux_extrapolation]  # at each end of the core, for the sine of the power; the reflector is 0.5 m thick
+value = 0.5
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "assumed"
+
+# The coolant loop outside the primary exchanger is not designed; one for each fuel loop.
+
+[coolant_loop.pipe_diameter]
+value = 0.3
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "assumed"
+
+[coolant_loop.pipe_length]
+value = 40.0
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "assumed"
+
+[coolant_loop.steam_generator_volume]  # coolant salt in it
+value = 4.0
+unit = "m^3"
+status = "proposed"
+uncertainty = "not_reported"
+source = "assumed"
+
+[coolant_loop.steam_generator_drop]
+value = 400000.0
+unit = "Pa"
+status = "proposed"
+uncertainty = "not_reported"
+source = "assumed"
+
+[coolant_loop.steam_generator_lift]  # above the primary exchanger
+value = 3.0
+unit = "m"
+status = "proposed"
+uncertainty = "not_reported"
+source = "assumed"
+
+[coolant_loop.boundary_temperature]  # 700 F feedwater, taken for the whole water side
+value = 644.26
+unit = "K"
+status = "proposed"
+uncertainty = "not_reported"
+source = "ORNL-4541, sec. 2.3"
+
+# Salt after 16.5 years, with 10 % of it replaced a year.
+
+[kinetics.salt_coefficient]
+value = -1.961e-05
+unit = "1/K"
+status = "proposed"
+uncertainty = "not_reported"
+source = "coefficients, long_life_purge10_circuit"
+
+[kinetics.graphite_coefficient]  # total less that of the salt
+value = -2.004e-05
+unit = "1/K"
+status = "proposed"
+uncertainty = "not_reported"
+source = "coefficients, long_life_purge10_circuit"
+
+[kinetics.generation_time]
+value = 0.0008881
+unit = "s"
+status = "proposed"
+uncertainty = "not_reported"
+source = "kinetics, year 16.5"
+
+[kinetics.delayed_fractions]  # effective, salt at rest
+value = [0.0001813, 0.001033, 0.000922, 0.00204, 0.0008877, 0.0003525]
+unit = "1"
+status = "proposed"
+uncertainty = "not_reported"
+source = "kinetics, year 16.5: effective total, shares of the groups as born"
+
+[kinetics.decay_constants]
+value = [0.01334, 0.03218, 0.1196, 0.3022, 0.8531, 2.858]
+unit = "1/s"
+status = "proposed"
+uncertainty = "not_reported"
+source = "kinetics, year 16.5"

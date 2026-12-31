@@ -1,0 +1,111 @@
+# Written by run.py. SI units; salt outside the core without the plenums.
+candidates = 16200
+within_limits = 21
+at_range_end = ["coolant_cold", "coolant_hot"]
+
+[broken_limits]
+coolant_drop_limit = 13788
+pump_head_limit = 5597
+tube_drop_limit = 5430
+tube_length_limit = 15112
+
+[choice]
+loops = 2
+pitch_ratio = 1.8
+tube_speed = 2.5
+coolant_cold = 708.15
+coolant_hot = 866.5
+baffle_spacing = 0.2
+
+[design.exchanger]
+count = 2
+tubes = 2349
+tube_outer = 0.009525
+tube_wall = 0.000889
+tube_pitch = 0.017145
+tube_length = 8.8169
+shell_diameter = 0.89524
+baffle_spacing = 0.2
+disk_diameter = 0.64626
+doughnut_diameter = 0.63265
+
+[design.pump]
+pumps = 2
+head = 21.258
+loop_flow = 624.36
+shaft_power = 1.627e+05
+
+[design.pipes]
+pipe_diameter = 0.25
+pipe_length = 20.35
+bends = 4
+
+[design.salt]
+outside_core = 4.8784
+
+[balance.temperatures]
+fuel_hot = 949.8
+fuel_cold = 838.7
+coolant_hot = 866.5
+coolant_cold = 708.15
+
+[balance.flows]
+core = 1248.7
+loop = 624.36
+coolant = 1144.6
+
+[balance.drops]
+core = 2282.3
+vessel = 62740
+pipes = 81508
+exchanger = 3.1793e+05
+
+[balance.salt_volume]
+tubes = 1.9525
+exchanger_heads = 0.20501
+pipes = 1.9979
+pump_bowls = 0.72304
+total = 4.8784
+
+[balance.other]
+coolant_drop = 6.4298e+05
+pipe_speed = 5.7092
+pump_power = 3.2541e+05
+energy_error = 0
+
+[exchanger]
+area_built = 619.75
+area_needed_clean = 460.77
+allowance = 1.345
+overall = 2817
+lmtd = 105.16
+tube_coefficient = 6592
+shell_coefficient = 8151.2
+
+[by_loops.1]
+outside_core = 4.8773
+tube_length = 8.8316
+shell_diameter = 1.2659
+pump_head = 20.827
+
+[by_loops.2]
+outside_core = 4.8784
+tube_length = 8.8169
+shell_diameter = 0.89524
+pump_head = 21.258
+
+[by_loops.3]
+outside_core = 5.0102
+tube_length = 8.983
+shell_diameter = 0.64974
+pump_head = 21.51
+
+[pipe_length.half]
+outside_core = 3.8795
+pump_head = 20.378
+breaks = []
+
+[pipe_length.one_and_a_half]
+outside_core = 5.8774
+pump_head = 22.139
+breaks = []

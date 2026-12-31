@@ -1,0 +1,138 @@
+# Primary heat exchanger of the MSDR, one of six
+# The liquidus values are those of ORNL-TM-2316 and enter no calculation.
+# SI values converted from the units of the report, given in the comments.
+name = "Primary heat exchanger of the MSDR, one of six"
+source = "TM-3832, table 2"  # of geometry, duty and reported values
+uncertainty = "not_reported"
+
+[sources]
+TM-3832 = "Bettis, Alexander, Watts, Design Studies of a Molten-Salt Reactor Demonstration Plant, ORNL-TM-3832, 1972, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-3832.pdf"
+ORNL-4541 = "Robertson (ed.), Conceptual Design Study of a Single-Fluid Molten-Salt Breeder Reactor, ORNL-4541, 1971, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4541.pdf"
+
+[geometry]
+tubes = 1368
+outer = 0.009524999999999999
+wall = 0.000889
+pitch = 0.0170688
+length = 9.144
+shell = 0.668528
+baffle_spacing = 0.19558
+wall_conductivity = 20.2  # Hastelloy N at 880 K, between 10.4 at 300 K and 21.8 at 978 K, ORNL-4541 table S.1
+layout = "disk_doughnut"
+disk = 0.4826
+doughnut = 0.47244
+
+[tube_side]  # 1250 to 1050 F; the flow follows from the heat
+salt = "fuel"
+inlet = 949.82
+outlet = 838.71
+reported_flow = 831.59  # kg/s
+
+[shell_side]  # 900 to 1100 F; the flow follows from the heat
+salt = "coolant"
+inlet = 755.37
+outlet = 866.48
+reported_flow = 466.19  # kg/s
+
+[reported]
+heat = 125000000.0
+fouling = 0.0
+area = 373.84  # 4024 ft^2
+overall = 3974.8  # 700 Btu/(h ft^2 F)
+tube_drop = 8.7563e+05  # 127 psi
+shell_drop = 7.929e+05  # 115 psi
+tube_volume = 0.589  # 20.8 ft^3
+
+[salts.fuel]
+name = "MSDR fuel salt"
+
+[salts.fuel.liquidus]
+value = 773.15  # 932 F
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-3832, table 3"
+
+[salts.fuel.density]  # 236.3 - 0.0233 T[F] lb/ft^3
+form = "linear"
+a = 3956.73
+b = -0.671814
+unit = "kg/m^3"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-3832, table 3"
+
+[salts.fuel.viscosity]  # 0.2637 exp(7362/T[R]) lb/(ft h)
+form = "arrhenius"
+a = 0.000109008
+b = 4090
+unit = "Pa s"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-3832, table 3"
+
+[salts.fuel.heat_capacity]  # 0.32 Btu/(lb F)
+form = "constant"
+a = 1339.78
+unit = "J/(kg K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-3832, table 3"
+
+[salts.fuel.conductivity]  # 0.75 Btu/(h ft F)
+form = "constant"
+a = 1.29805
+unit = "W/(m K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-3832, table 3"
+
+[salts.coolant]
+name = "MSDR coolant salt, LiF-BeF2 (66-34 mol%)"
+
+[salts.coolant.liquidus]
+value = 730.93  # 856 F
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-3832, table 3"
+
+[salts.coolant.density]  # 138.68 - 0.01456 T[F] lb/ft^3
+form = "linear"
+a = 2328.65
+b = -0.419812
+unit = "kg/m^3"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-3832, table 3"
+
+[salts.coolant.viscosity]  # 0.2806 exp(6759/T[R]) lb/(ft h)
+form = "arrhenius"
+a = 0.000115994
+b = 3755
+unit = "Pa s"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-3832, table 3"
+
+[salts.coolant.heat_capacity]  # 0.57 Btu/(lb F)
+form = "constant"
+a = 2386.48
+unit = "J/(kg K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-3832, table 3"
+
+[salts.coolant.conductivity]  # 0.58 Btu/(h ft F)
+form = "constant"
+a = 1.00383
+unit = "W/(m K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-3832, table 3"

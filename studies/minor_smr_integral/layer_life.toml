@@ -1,0 +1,17 @@
+# Written by layer_life.py. Pairs are low and high. Fluxes per cm2 and s, fluence per cm2, Pa.
+[[layer]]
+thickness = 0.003
+captures_per_cm2 = [5.781e+20, 1.156e+21]
+share_used = [0.1259, 0.2518]
+pressure = [7.438e+07, 1.488e+08]
+[[layer]]
+thickness = 0.01
+captures_per_cm2 = [5.781e+20, 1.156e+21]
+share_used = [0.03778, 0.07555]
+pressure = [2.232e+07, 4.463e+07]
+[wall]
+delayed_flux = 8.287e+09
+fast_flux_left = 8.801e+09
+fast_fluence = 1.618e+19
+fast_fluence_without_layer = 2.192e+20
+thermal_fluence = 8.833e+17

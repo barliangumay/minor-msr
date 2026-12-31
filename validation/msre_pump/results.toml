@@ -1,0 +1,51 @@
+# Written by run.py. Mean absolute difference from the benchmark, pcm.
+
+[mean_error_pcm]
+startup = 47.02
+coastdown = 21.76
+
+[bias_pcm]
+startup = 46.22
+coastdown = 21.76
+
+[reference.computed_pcm]  # every fourth measured time
+startup = [0.0, 81.0, 250.2, 291.2, 293.4, 276.8, 221.6, 198.6, 242.3, 264.6, 267.8, 263.6]
+coastdown = [247.9, 216.4, 155.7, 117.6, 94.9, 79.8, 68.9, 60.7, 54.1, 48.9, 44.6, 41.0, 38.0, 35.4, 33.3, 31.5, 30.0, 28.7, 27.6]
+
+[cells_100.mean_error_pcm]
+startup = 46.13
+coastdown = 21.48
+
+[cells_100.bias_pcm]
+startup = 45.28
+coastdown = 21.48
+
+[cells_400.mean_error_pcm]
+startup = 47.14
+coastdown = 21.80
+
+[cells_400.bias_pcm]
+startup = 46.35
+coastdown = 21.80
+
+[half_time_step.mean_error_pcm]
+startup = 47.02
+coastdown = 21.76
+
+[half_time_step.bias_pcm]
+startup = 46.22
+coastdown = 21.76
+
+[benchmark_delayed_data.mean_error_pcm]
+startup = 34.71
+coastdown = 12.35
+
+[benchmark_delayed_data.bias_pcm]
+startup = 32.15
+coastdown = 12.20
+
+[flow_stops_after_20_s.mean_error_pcm]
+coastdown = 17.38
+
+[flow_stops_after_20_s.bias_pcm]
+coastdown = 17.38

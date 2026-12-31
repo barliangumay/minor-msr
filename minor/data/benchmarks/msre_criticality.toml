@@ -1,0 +1,82 @@
+# MSRE first criticality (zero power, U-235). Lengths in cm, "hot" dimensions, as OpenMC uses them.
+# Source: Fratoni, Shen, Ilas, Powers, "Molten Salt Reactor Experiment Benchmark Evaluation",
+# https://www.osti.gov/servlets/purl/1617123 (figures 3.2, 3.3, 3.5 and tables 3.1-3.6).
+
+# Uncertainties are in the report but have not been copied into this file.
+uncertainty = "not_transcribed"
+units = { temperature = "K", lengths = "cm", density = "g/cm3", weight_percent = "%", uranium_mass_kg = "kg", impurity_ppm = "1e-6", fractions = "1" }
+
+temperature = 911.0            # K
+graphite_radius = 70.285
+core_can_inner_radius = 71.097
+core_can_outer_radius = 71.737
+vessel_inner_radius = 74.299
+vessel_outer_radius = 76.862
+stringer_width = 5.08339
+channel_width = 1.01770
+channel_length = 3.05309
+graphite_top = 166.724         # z = 0 is the bottom of the horizontal graphite lattice
+vessel_bottom = -34.267
+vessel_top = 201.665
+lower_head_salt_volume_fraction = 0.908
+# Control rod thimbles (INOR-8), one stringer pitch off the axis in x and y. The fourth position
+# holds the sample basket, modelled as a plain stringer. Thimble size: report section 2.1.
+thimble_outer_radius = 2.54
+thimble_wall = 0.1651
+rod_channel_radius = 3.1992
+
+[salt]
+density = 2.3275               # g/cm3
+li7_atom_fraction = 0.99995
+# Report table 4.6, nominal salt. Fluorine is the remainder.
+weight_percent = { Li = 10.957, Be = 6.349, Zr = 11.101, U = 4.495 }
+uranium_mass_kg = { U234 = 0.624, U235 = 61.215, U236 = 0.257, U238 = 133.136 }
+impurity_ppm = { Fe = 162, Cr = 28, Ni = 30, O = 490 }
+expansion = -2.124e-4          # 1/K, from -1.18e-4 per F
+
+[graphite]
+density = 1.86                 # g/cm3
+boron_weight_percent = 0.00008
+
+[inor8]
+density = 8.7745               # g/cm3
+weight_percent = { Ni = 68, Mo = 17, Cr = 7, Fe = 5 }
+# Report table 2.3: the largest amounts the specification allows (C: middle of its range; Ti + Al
+# split evenly). Only the detailed model uses them. The report varies the carbon of INOR-8, so its
+# own model has minor elements too, but their amounts are not printed.
+trace_weight_percent = { C = 0.06, Ti = 0.25, Al = 0.25, S = 0.02, Mn = 1.0, Si = 1.0, Cu = 0.35, B = 0.010, W = 0.50, P = 0.015, Co = 0.20 }
+
+[basket]
+# Sample basket at the fourth position (detailed model), smeared over its outer radius. Contents:
+# ORNL-TM-728 sec. 5.3.1, three baskets of four 0.25 in rods of INOR-8, five graphite bars
+# 0.25 x 0.47 in and 1/32 in perforated plate (plate area estimated: 1.7 cm2 in all).
+outer_radius = 2.71435
+inor8_area = 5.5               # cm2
+graphite_area = 11.4           # cm2
+
+[shield]
+# Report section 2.1: inner and outer diameter 236.22 and 317.5 cm, inside lined with 15.24 cm of
+# vermiculite. Half steel, half water (ORNL-TM-728). Its distance above and below the vessel, the
+# vermiculite composition and density are assumed.
+inner_radius = 118.11
+outer_radius = 158.75
+insulation = 15.24
+distance = 28.0
+temperature = 305.0
+insulation_density = 0.13      # g/cm3
+
+[rod]
+# ORNL-TM-728 table 5.4: 70 wt% Gd2O3 and 30 wt% Al2O3 ceramic at 5.873 g/cm3, 0.84 in ID and
+# 1.08 in OD, three 0.4383 in cylinders in each of 38 elements over a 59.36 in section.
+# smeared_density spreads the ceramic over the whole section. Cladding and hose are left out.
+poison_inner_radius = 1.0668
+poison_outer_radius = 1.3716
+section_length = 150.774
+smeared_density = 4.944        # 5.873 * (38 * 3 * 0.4383) / 59.36
+# Lower end of the poison: benchmark report figure 2.13, z = (11.75 in + rod position) * 2.54.
+# At criticality rod 1 stood at 46.6 in, rods 2 and 3 at 51 in (their upper limit).
+regulating_bottom = 148.2
+shim_bottom = 159.4
+
+[reference]
+keff_serpent_detailed = 1.02132

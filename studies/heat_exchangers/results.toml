@@ -1,0 +1,29 @@
+# Written by run.py. Calculated over reported (design) or measured value.
+
+[design.msdr]
+area = 0.914
+overall = 1.104
+tube_drop = 1.138
+shell_drop = 1.039
+
+[design.msre]
+area = 0.884
+overall = 1.112
+tube_coefficient = 1.068
+shell_coefficient = 1.854
+tube_drop = 1.032
+shell_drop = 1.553
+
+[design.msbr]
+area = 1.126
+overall = 0.889
+tube_drop = 0.649
+shell_drop = 0.994
+
+[measured.at_8_00_MW]
+data_of_1970 = 1.091
+data_of_minor = 0.951
+
+[measured.at_7_34_MW]
+data_of_1970 = 1.151
+data_of_minor = 1.005

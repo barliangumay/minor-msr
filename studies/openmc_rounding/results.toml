@@ -1,0 +1,58 @@
+openmc_version = "0.16.0"
+# [U-238 over the exact amount, last element of the vector]; both have to be 1
+
+[[step]]
+years = 0.02
+cram48 = [1.00246, 1.50308]
+cram48_10_substeps = [-0.724109, -6622.22]
+cram16 = [0.999999, 0.998577]
+cram48_diagonal_pivots = [1, 1]
+cram48_scaled = [1, 1]
+
+[[step]]
+years = 0.05
+cram48 = [0.999906, 0.993859]
+cram48_10_substeps = [-11.2096, -1722.69]
+cram16 = [1, 1.00001]
+cram48_diagonal_pivots = [1, 1]
+cram48_scaled = [1, 1]
+
+[[step]]
+years = 0.1
+cram48 = [0.999992, 0.99969]
+cram48_10_substeps = [-2.61339, -219.636]
+cram16 = [1, 1]
+cram48_diagonal_pivots = [1, 1]
+cram48_scaled = [1, 1]
+
+[[step]]
+years = 0.3
+cram48 = [1, 1]
+cram48_10_substeps = [1.00603, 1.29736]
+cram16 = [1, 1]
+cram48_diagonal_pivots = [1, 1]
+cram48_scaled = [1, 1]
+
+[[step]]
+years = 0.5
+cram48 = [1, 1]
+cram48_10_substeps = [0.998901, 0.98367]
+cram16 = [1, 1]
+cram48_diagonal_pivots = [1, 1]
+cram48_scaled = [1, 1]
+
+[[step]]
+years = 0.8
+cram48 = [1, 1]
+cram48_10_substeps = [1.00094, 1.00948]
+cram16 = [1, 1]
+cram48_diagonal_pivots = [1, 1]
+cram48_scaled = [1, 1]
+
+[[step]]
+years = 2.0
+cram48 = [1, 1]
+cram48_10_substeps = [1.00002, 1.00012]
+cram16 = [1, 1]
+cram48_diagonal_pivots = [1, 1]
+cram48_scaled = [1, 1]

@@ -1,0 +1,5 @@
+# Written by same_salt.py: keff and its standard error from the scatter of five seeds.
+year = 2.2
+ours = [1.04518, 0.00043]
+ours_all_nuclides = [1.04426, 0.00079]
+openmc_atoms = [1.04202, 0.00047]

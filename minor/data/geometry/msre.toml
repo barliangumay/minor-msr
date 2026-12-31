@@ -1,0 +1,226 @@
+# MSRE component sizes and positions for the 3D view.
+# Axes: z = 0 at the bottom of the graphite, x and y as right and up in the cell plan, TM-728 fig. 5.1.
+name = "MSRE"
+
+[sources]
+BENCH = "Fratoni, Shen, Ilas, Powers, Molten Salt Reactor Experiment Benchmark Evaluation, https://www.osti.gov/servlets/purl/1617123"
+TM-728 = "Robertson, MSRE Design and Operations Report Part I, ORNL-TM-728, 1965, https://www.osti.gov/servlets/purl/4654707"
+
+[quantities.graphite_radius]
+value = 0.70285
+unit = "m"
+uncertainty = 0.002
+source = "BENCH, table 3.1 (hot, 638 °C); uncertainty table 4.4"
+
+[quantities.core_can_outer_radius]
+value = 0.71737
+unit = "m"
+uncertainty = "not_reported"
+source = "BENCH, table 3.1 (hot, 638 °C)"
+
+[quantities.vessel_inner_radius]
+value = 0.74299
+unit = "m"
+uncertainty = "not_reported"
+source = "BENCH, table 3.1 (hot, 638 °C)"
+
+[quantities.vessel_outer_radius]
+value = 0.76862
+unit = "m"
+uncertainty = "not_reported"
+source = "BENCH, table 3.1 (hot, 638 °C)"
+
+[quantities.vessel_bottom]
+value = -0.34267
+unit = "m"
+uncertainty = "not_reported"
+source = "BENCH, figure 3.3"
+
+[quantities.vessel_top]
+value = 2.01665
+unit = "m"
+uncertainty = "not_reported"
+source = "BENCH, figure 3.3"
+
+[quantities.graphite_top]
+value = 1.66724
+unit = "m"
+uncertainty = 0.010
+source = "BENCH, figure 3.3; uncertainty table 4.4"
+
+[quantities.pipe_diameter]
+value = 0.1413
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 2 (5-in. sched-40 piping; outer diameter of that pipe size is 5.563 in.)"
+
+[quantities.pump_bowl_diameter]
+value = 0.9144
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 2.4.2 (36 in.)"
+
+[quantities.pump_bowl_height]
+value = 0.4318
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.4.1.2 (17 in.)"
+
+[quantities.heat_exchanger_diameter]
+value = 0.4064
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, table 5.9 (16 in. shell)"
+
+[quantities.heat_exchanger_length]
+value = 2.4384
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, table 5.9 (about 8 ft overall)"
+
+[quantities.pipe_inner_diameter]
+value = 0.1282
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 2 (5-in. sched-40 piping; inner diameter of that pipe size is 5.047 in.)"
+
+[quantities.stringer_width]
+value = 0.0508
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.3.1 (2 x 2 in.)"
+
+[quantities.channel_width]
+value = 0.03048
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, table 5.2 (1.2 in.)"
+
+[quantities.channel_depth]
+value = 0.01016
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, table 5.2 (0.4 in., half in each of two stringers)"
+
+[quantities.access_nozzle_diameter]
+value = 0.254
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.3.4 (10-in. nozzle)"
+
+[quantities.access_nozzle_height]
+value = 1.016
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.3.4 (40-in. extension above the head)"
+
+[quantities.rod_thimble_diameter]
+value = 0.0508
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 2.4.1 (three thimbles of 2 in.)"
+
+[quantities.distributor_radius]
+value = 0.1016
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.3.1 (inside radius of about 4 in.)"
+
+
+[quantities.exchanger_tube_diameter]
+value = 0.0127
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, table 5.9 (159 U-tubes, 1/2 in. OD)"
+
+[quantities.exchanger_tube_pitch]
+value = 0.019685
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, table 5.9 (0.775 in., triangular)"
+
+[quantities.exchanger_baffle_pitch]
+value = 0.3048
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, table 5.9 (12 in.)"
+
+[quantities.pump_assembly_height]
+value = 2.4384
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 2.4.2 (bowl to motor, about 8 ft)"
+
+[quantities.freeze_flange_diameter]
+value = 0.5842
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.6.4 (23 in.)"
+
+[quantities.shield_inner_diameter]
+value = 2.3774
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.3.10 (7.8 ft)"
+
+[quantities.shield_outer_diameter]
+value = 3.1699
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.3.10 (10.4 ft)"
+
+[quantities.shield_height]
+value = 3.81
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.3.10 (12.5 ft)"
+
+[quantities.cell_diameter]
+value = 7.3152
+unit = "m"
+uncertainty = "not_reported"
+source = "TM-728, sec. 4.3.1 (24 ft)"
+
+# Positions in m, read from the plan and the elevation of the reactor cell (TM-728, figs. 5.1 and 5.2)
+# to about 0.05 m. The elevation of the outlet nozzle, 835 ft 3 in., is 100.75 in. above the vessel
+# bottom (table 5.2). Lines run in the direction of the flow; `bend` is the radius of their bends.
+[layout]
+source = "TM-728, figs. 5.1 and 5.2"
+pump = [-1.195, 2.447, 3.605]
+exchanger = [[-1.62, 0.735, 3.45], [-4.055, 0.735, 3.322]]
+distributor_z = 1.45
+shield_bottom = -0.95
+cell = [-1.96, 0.41]
+cell_floor = -1.365
+cell_bottom = -2.737
+
+[layout.lines.hot_leg]  # line 100
+bend = 0.19
+points = [[0, 0.13, 2.216], [0, 0.686, 2.23], [-0.789, 2.173, 2.326], [-1.195, 2.447, 2.381], [-1.195, 2.447, 3.39]]
+
+[layout.lines.to_exchanger]  # line 101
+bend = 0.19
+points = [[-0.975, 2.07, 3.646], [-0.975, 0.735, 3.591], [-1.7, 0.735, 3.57]]
+
+[layout.lines.cold_leg]  # line 102
+bend = 0.3
+points = [[-3.57, 0.735, 3.15], [-3.57, 0.735, 1.616], [-3.57, -0.241, 1.58], [-1.12, -0.241, 1.46], [-0.671, 0.436, 1.45]]
+
+[layout.lines.coolant_in]  # line 200
+bend = 0.55
+points = [[-3.88, 0.9, 3.4], [-3.88, 3.355, 3.51], [-0.57, 3.355, 3.66], [1.483, 0.879, 3.85], [1.65, 0.78, 3.86]]
+
+[layout.lines.coolant_out]  # line 201
+bend = 0.55
+points = [[-3.88, 0.57, 3.25], [-3.88, -2.5, 2.84], [-0.57, -2.5, 2.79], [-0.09, -1.887, 2.77], [0.88, -1.887, 2.76]]
+
+[layout.lines.drain]  # line 103
+bend = 0.08
+points = [[0, 0, -0.33], [0, 0, -0.45], [-0.76, -1.4, -0.55], [-5.1, -1.4, -0.7]]
+
+[layout.flanges]  # freeze flanges FF-100, 101, 102, 200 and 201
+hot_leg = [-0.515, 1.75, 2.30]
+to_exchanger = [-1.271, 0.735, 3.58]
+cold_leg = [-1.816, -0.241, 1.50]
+coolant_in = [-3.88, 1.2, 3.42]
+coolant_out = [-3.88, -0.524, 3.10]

@@ -1,0 +1,371 @@
+# MINOR-SMR in one vessel (layout A): choices and limits that the calculation in
+# minor/design/integral.py starts from. Core, duty and limits of the circuit come from
+# minor_smr_design.toml and minor_smr.toml. Lengths in m.
+
+[sources]
+ORNL-4541 = "Robertson (ed.), Conceptual Design Study of a Single-Fluid Molten-Salt Breeder Reactor, ORNL-4541, 1971, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4541.pdf"
+decided_from_results = "decision of this project from calculated results, 31 December 2026; see docs/design/design-review.md, eighth round and later"
+decided = "decision of this project, 30 December 2026"
+assumed = "a choice of this project, without a source"
+
+# Operation of this layout where it differs from minor_smr.toml, which the two-loop layout and the papers keep
+[operation.outlet_temperature]  # K, 10 K less than there: room for the graphite, see docs/design/design-review.md
+value = 939.8
+source = "decided"
+[operation.steam_cutback_delay]  # s, at most, after a stop of the fuel pumps
+value = 10.0
+source = "decided"
+
+[operation.steam_loss_shutdown_delay]  # s, at most, until the rods begin to go in after the steam is lost: stress in the vessel wall
+value = 30.0
+source = "decided"
+[operation.coolant_stop_cutback_delay]  # s, at most, until the steam is cut back after the coolant pumps stop: they leave salt standing in the steam generator
+value = 5.0
+source = "decided"
+[operation.pump_stop_shutdown_delay]  # s, at most, until the rods begin to go in after all fuel pumps or the coolant pumps stop
+value = 30.0
+source = "decided"
+[operation.feed_portion]  # days of uranium feed, at most, that enter the salt at once
+value = 0.25
+source = "decided"
+[operation.single_rod_worth]  # pcm, at most, that one rod holds while the reactor makes power: losing it then does no harm without a shutdown, also with weak feedback
+value = 60.0
+source = "decided"
+[operation.power_trip_delay]  # s, at most, until the rods are let go after a trip on power: a rod pulled at start-up
+value = 1.0
+source = "decided_from_results"
+[operation.coolant_isolation_delay]  # s, at most, until valves close the coolant lines after a leak into the fuel: keeps BF3 under 40 kPa
+value = 20.0
+source = "decided_from_results"
+[second_shutdown.salt]  # kg of coolant salt let into the fuel when the rods are not enough
+value = 15.0
+source = "decided_from_results"
+[second_shutdown.line]  # m, inside diameter
+value = 0.015
+source = "decided_from_results"
+[shaft.bends]  # in each of the six shafts for the cooling gas, half way up, so that radiation finds no straight way
+value = 2
+source = "decided_from_results"
+
+[operation.load_change]  # share of the full power a minute, at most, between 50 and 100 %
+value = 0.05
+source = "decided_from_results"
+[operation.power_with_a_cooler_lost]  # share of the full power, at most, while one of the four gas coolers does not work
+value = 1.0
+source = "decided_from_results"
+[operation.power_with_two_coolers_lost]  # the same with two of the four out
+value = 0.2
+source = "decided_from_results"
+[operation.restart_without_rods]  # s, at most, that the fuel pumps may have stood; after that they start again only with all rods in
+value = 60.0
+source = "decided_from_results"
+[operation.rod_speed]  # m/s, at most, of a rod that is driven out
+value = 0.0032
+source = "decided_from_results"
+
+[exchanger.modules]
+value = 6
+source = "assumed"
+[exchanger.tube_speed]  # m/s
+value = 3.0
+source = "assumed, from the sweep of studies/minor_smr_integral"
+[exchanger.columns]  # coils inside each other
+value = 16
+source = "assumed, from the sweep of studies/minor_smr_integral"
+[exchanger.first_coil]  # diameter of the innermost one
+value = 0.36
+source = "assumed"
+[exchanger.across_ratio]  # radial pitch over tube diameter
+value = 1.4
+source = "assumed, from the sweep of studies/minor_smr_integral"
+[exchanger.along_ratio]  # vertical pitch over tube diameter
+value = 1.4
+source = "assumed, from the sweep of studies/minor_smr_integral"
+
+[pump.count]
+value = 3
+source = "assumed, one stopped pump leaves two"
+[pump.check_valves]  # one behind each fuel pump, 1 or 0
+value = 1
+source = "decided"
+[pump.submergence]  # salt surface in the bowls above the top of the coils
+value = 0.9
+source = "assumed"
+
+[coolant.tank_pressure]  # Pa over the atmosphere, on the coolant where it leaves the modules: higher than the fuel everywhere in the coils, so that a leak runs inwards
+value = 850e3
+source = "decided_from_results"
+
+[steam_generator.count]  # one in each coolant loop, supercritical steam in the tubes
+value = 2
+source = "decided_from_results"
+[steam_generator.tubes]
+value = 600
+source = "decided_from_results"
+[steam_generator.baffle_pitch]
+value = 1.52
+source = "decided_from_results"
+
+[coolant_radiator.count]  # in all coolant loops together: salt pipes that radiate to boiling water, always on, no moving parts
+value = 4
+source = "decided_from_results"
+[coolant_radiator.area]  # m^2 of one
+value = 3.0
+source = "decided_from_results"
+[coolant_radiator.water]  # kg, for seven days
+value = 50e3
+source = "decided_from_results"
+
+[ducts.riser]  # inside diameter, one on the axis
+value = 0.40
+source = "assumed"
+[ducts.return_pipe]  # inside diameter, one from each module out to the gap at the wall
+value = 0.16
+source = "assumed"
+
+[vessel.standoff]  # salt between reflector and wall when cold; it is wider when hot
+value = 0.004
+source = "decided"
+[vessel.downcomer]  # 1: all salt goes down through that gap; 0: through pipes in the reflector, and the gap keeps its size
+value = 1
+source = "decided"
+[vessel.gas_pressure]  # over the atmosphere, Pa
+value = 50e3
+source = "assumed"
+[vessel.allowable_stress]  # Hastelloy N at 1300 F, 3500 psi, Pa
+value = 24.13e6
+source = "ORNL-4541, sec. 3.2.6, sheet 71 of the file"
+[vessel.weld_efficiency]
+value = 0.85
+source = "assumed"
+[vessel.corrosion]
+value = 0.003
+source = "assumed"
+[vessel.least_wall]  # 2 in., the wall of that vessel
+value = 0.0508
+source = "ORNL-4541, table 3.1"
+[vessel.head_depth_share]  # depth of the lower head over the radius of the vessel
+value = 0.25
+source = "assumed"
+
+[vessel.head_wall]  # lower head, at least; it is flatter than a half sphere and has to hold at 978 K
+value = 0.083
+source = "decided_from_results"
+
+[internals.stub]  # length of the pipe from a module to the gap
+value = 1.6
+source = "assumed"
+[internals.gap_heads]  # velocity heads at inlet and outlet of the gap
+value = 1.5
+source = "assumed"
+[internals.groove_depth]  # in the reflector at the top of the gap, all round; the six pipes end in it (pipe_mouths.py)
+value = 0.10
+source = "decided_from_results"
+[internals.groove_height]
+value = 0.3
+source = "decided_from_results"
+[internals.pipe_slant]  # degrees between the pipes and the straight way to the wall, all turned the same way round
+value = 60
+source = "decided_from_results"
+[internals.off_centre]  # m that the graphite may stand aside when hot, held by keys at top and foot (gap_feed.py)
+value = 0.002
+source = "decided_from_results"
+[internals.free_over_core]  # m, at least, for the salt on its way to the riser (over_the_core.py)
+value = 0.2
+source = "decided_from_results"
+[internals.layer]  # boron carbide in vented cans, the outermost part of the reflector
+value = 0.003
+source = "decided"
+[internals.plate]  # over the graphite, which floats in fuel salt
+value = 0.05
+source = "decided"
+[internals.web_height]  # six upright webs between the modules, from the plate to the skirt
+value = 2.0
+source = "assumed"
+[internals.web_wall]
+value = 0.050
+source = "decided_from_results"
+[internals.rib_circle]  # a rib on the plate under every module, from web to web at this radius
+value = 1.6
+source = "assumed"
+[internals.rib_height]  # over the plate; the modules begin 0.2 m over the graphite
+value = 0.15
+source = "assumed"
+[internals.rib_width]
+value = 0.31
+source = "decided_from_results"
+[internals.skirt_radius]  # cylinder from the plate up to the flange
+value = 2.70
+source = "assumed"
+[internals.skirt_wall]
+value = 0.02
+source = "assumed"
+[internals.modulus]  # Hastelloy N at 1300 F, 25e6 psi, Pa
+value = 172e9
+source = "ORNL-4541, table S.1"
+
+[guard.gap]
+value = 0.05
+source = "decided_from_results"
+[guard.wall]
+value = 0.025
+source = "assumed"
+
+[guard.fins]  # outer surface with vertical fins over that of the bare cylinder
+value = 5.0
+source = "assumed"
+
+[air.gap]  # between guard vessel and baffle
+value = 0.15
+source = "assumed"
+[air.downcomer]  # between baffle and concrete, with insulation
+value = 0.25
+source = "assumed"
+[air.stack]  # height over the ground
+value = 30.0
+source = "decided"
+[air.inlet]  # K
+value = 313.15
+source = "assumed"
+[air.loss]  # velocity heads of bends, inlet and outlet
+value = 8.0
+source = "assumed"
+[air.emissivity]
+value = 0.8
+source = "assumed, oxidised metal with a black coating"
+
+[cooler.channels]  # of one cooler for the gas, and as many for outside air
+value = 240
+source = "assumed"
+[cooler.gap]  # between two plates
+value = 0.010
+source = "assumed"
+[cooler.plate]  # thickness, welded sheets of stainless steel
+value = 0.0015
+source = "assumed"
+[cooler.width]
+value = 2.0
+source = "assumed"
+[cooler.length]  # height of the plates
+value = 3.5
+source = "assumed"
+[cooler.height]  # middle of the plates over the ground, inside the containment
+value = 10.0
+source = "assumed"
+[cooler.loss]  # velocity heads of louvres, bends and outlet, on the speed in the stack
+value = 6.0
+source = "assumed"
+
+[air.stacks]  # coolers with a stack each; as many shafts for hot gas in the concrete, and as many for cold gas; three carry full power, two are enough after a shutdown
+value = 4
+source = "decided"
+[air.stack_inside]  # diameter
+value = 1.8
+source = "assumed, not narrower than the gaps it serves"
+[air.shaft_depth]  # of a shaft in the concrete, along the radius
+value = 0.8
+source = "assumed"
+[air.shaft_width]
+value = 2.2
+source = "assumed"
+
+[concrete.wall]
+value = 2.2
+source = "decided"
+[concrete.deck]
+value = 1.9
+source = "decided"
+[concrete.mat]
+value = 2.0
+source = "assumed"
+[concrete.pipe_space]  # between vessel cover and deck, for the coolant pipes
+value = 0.9
+source = "assumed"
+[concrete.density]  # kg/m^3, heavy concrete with magnetite
+value = 3500.0
+source = "assumed"
+[concrete.dose_limit]  # outside, by one kind of radiation, Sv/h
+value = 5e-6
+source = "assumed"
+
+[concrete.temperature_limit]  # in normal operation, K (150 F)
+value = 338.7
+source = "assumed, the value that the concrete code ACI 349 is known for; the code itself was not at hand"
+
+[catcher.stream]  # m^3/s of the cooling gas through hot metal oxide and a sieve, which take tritium out
+value = 0.3
+source = "decided"
+[catcher.hydrogen]  # mol per mol of cooling gas, kept up so that tritium does not cross the plates of the coolers
+value = 1e-5
+source = "decided"
+[catcher.gas_leak]  # share of the cooling gas a day, at most, into the hall
+value = 0.012
+source = "decided"
+
+[containment.radius]  # inside, of the hall over the deck
+value = 8.6
+source = "assumed, room for the coolers beside the way of a module that is lifted out"
+[containment.wall]  # reinforced concrete with a steel lining
+value = 0.8
+source = "assumed, not calculated"
+[containment.height]  # of the upright wall over the ground
+value = 13.5
+source = "assumed"
+[containment.dome]  # rise of the roof
+value = 3.0
+source = "assumed"
+[containment.leak]  # share of the air of the hall a day, at most
+value = 0.001
+source = "decided_from_results"
+[containment.floor_brick]  # insulating brick under the lining of the floor
+value = 0.05
+source = "decided_from_results"
+
+[tank.spare]  # share of the volume left empty when all salt is in it
+value = 0.15
+source = "decided_from_results"
+[tank.depth]  # of the salt, which is also the cooled length of the tubes
+value = 2.4
+source = "assumed, from the sweep of studies/minor_smr_integral"
+[tank.under_vessel]  # from the lower head to the lid: two air boxes and the freeze valves
+value = 2.0
+source = "assumed"
+[tank.tubes]  # closed at the bottom, cooled inside by air
+value = 240
+source = "assumed, from the sweep of studies/minor_smr_integral"
+[tank.tube_outer]
+value = 0.13
+source = "assumed, from the sweep of studies/minor_smr_integral"
+[tank.tube_wall]
+value = 0.004
+source = "assumed"
+[tank.inner_ratio]  # outside diameter of the inner tube over that of the outer one
+value = 0.6
+source = "assumed"
+[tank.loss]  # velocity heads of inlet, turn and outlet, on the speed in the annulus
+value = 6.0
+source = "assumed"
+[tank.damper_shut]  # K of the gas that leaves a tube; each tube has a damper that this gas moves, and that falls open when it fails
+value = 690.0
+source = "decided"
+[tank.damper_open]  # K
+value = 740.0
+source = "decided"
+[tank.damper_leak]  # share of the opening that is left when shut
+value = 0.05
+source = "decided"
+[tank.start]  # s from shutdown to a full tank
+value = 600
+source = "assumed"
+[tank.temperature_limit]  # K, 1400 F
+value = 1033.0
+source = "assumed, for a tank with little pressure in it"
+[tank.lines]  # each with its own freeze valve; one empties the vessel
+value = 2
+source = "assumed"
+[tank.line]  # inside diameter
+value = 0.15
+source = "assumed"
+[tank.line_loss]  # velocity heads of inlet, freeze valve and bends
+value = 4.0
+source = "assumed"

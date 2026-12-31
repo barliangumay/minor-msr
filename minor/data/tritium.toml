@@ -1,0 +1,64 @@
+# Tritium in a plant with molten salt: coefficients of the MSBR calculation, in the units of that report
+# (cm, s, atoms, atm; thickness of metal in mm). Areas and flows are those of the MSBR with 2250 MW.
+
+[sources]
+ORNL-TM-4804 = "Briggs and Nestor, A Method for Calculating the Steady-State Distribution of Tritium in a Molten-Salt Breeder Reactor Plant, ORNL-TM-4804, 1975, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-4804.pdf"
+ORNL-TM-5759 = "Mays, Smith and Engel, Distribution and Behavior of Tritium in the Coolant-Salt Technology Facility, ORNL/TM-5759, 1977, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-5759.pdf"
+
+[msbr]
+source = "ORNL-TM-4804, fig. 5A"
+power = 2250.0  # MW
+production = 5.8e17  # atoms/s
+fuel_ratio = 100.0  # UF4 over UF3
+quotient = 1.12e-6  # of UF4 + H2/2 = UF3 + HF, atm^(1/2), 923 K
+
+# area cm2, film cm/s, solubility: Henry coefficient atm cm3/atom, permeability atoms mm/(s cm2 atm^(1/2)), thickness mm
+[msbr.fuel_walls]
+hot_leg = { area = 6.0e5, film = 1.6e-2, henry = 1.2e-17, permeability = 2.1e15, thickness = 13.0 }
+cold_leg = { area = 5.0e5, film = 6.0e-3, henry = 2.0e-17, permeability = 6.7e14, thickness = 13.0 }
+vessel = { area = 3.5e6, film = 9.0e-5, henry = 1.5e-17, permeability = 9.0e14, thickness = 50.0 }
+
+[msbr.coolant_walls]
+hot_leg = { area = 1.1e7, film = 7.4e-2, henry = 3.4e-18, permeability = 1.1e15, thickness = 13.0 }
+cold_leg = { area = 8.8e6, film = 3.4e-2, henry = 5.0e-18, permeability = 1.8e14, thickness = 13.0 }
+
+[msbr.exchanger]  # from fuel to coolant
+area = 4.9e7
+film = 1.9e-2
+henry = 1.5e-17
+permeability = 9.0e14
+thickness = 1.0
+film_out = 9.7e-2
+henry_out = 4.0e-18
+
+[msbr.steam_tubes]  # from coolant to steam; hydrogen: atoms/cm3 in the water or steam
+steam_generator = { area = 3.1e7, film = 4.3e-2, henry = 4.5e-18, permeability = 1.8e14, thickness = 2.0, film_out = 5.8, henry_out = 4.5e-20, hydrogen = 2.0e10 }
+superheater = { area = 2.7e7, film = 4.7e-2, henry = 3.5e-18, permeability = 6.7e14, thickness = 2.0, film_out = 12.0, henry_out = 5.1e-20, hydrogen = 9.0e11 }
+reheater = { area = 1.8e7, film = 4.0e-2, henry = 4.0e-18, permeability = 3.5e14, thickness = 1.0, film_out = 30.0, henry_out = 4.8e-20, hydrogen = 1.0e11 }
+
+[msbr.graphite]  # uptake: atoms/(cm2 atm^(1/2) s), surface renewed once a second
+area = 5.2e7
+film = 3.0e-3
+henry = 1.4e-17
+henry_fluoride = 1.5e-19
+uptake = 3.0e21
+
+[msbr.purge]  # cm3/s of salt through the gas contactors, share removed
+fuel_flow = 3.6e5
+hydrogen = 0.5
+fluoride = 0.017
+coolant_flow = 5.0e5
+coolant_hydrogen = 0.18
+
+[compounds]  # tritium held by sodium fluoroborate
+source = "ORNL-TM-5759, sec. 8 and table 9"
+ratio = 4000.0  # in compounds over elemental, two tests in steady state
+ratio_transient = [50.0, 530.0, 380.0]  # three tests with a pulse
+removed = 0.8  # share removed from the bypass stream, assumed there
+
+# Metal temperatures of the permeabilities above, and salt temperatures of the Henry coefficients, K
+[against_temperature]
+source = "ORNL-TM-4804, sec. IV"
+permeability = [[723.0, 1.8e14], [773.0, 3.5e14], [838.0, 6.7e14], [873.0, 9.0e14], [893.0, 1.1e15], [973.0, 2.1e15]]
+henry_fuel = [[838.0, 2.0e-17], [908.0, 1.5e-17], [923.0, 1.4e-17], [973.0, 1.2e-17]]
+henry_coolant = [[723.0, 5.0e-18], [783.0, 4.5e-18], [809.0, 4.0e-18], [866.0, 3.5e-18], [894.0, 3.4e-18]]

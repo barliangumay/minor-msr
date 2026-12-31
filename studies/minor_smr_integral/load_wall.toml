@@ -1,0 +1,19 @@
+# Written by load_wall.py. K, Pa, s. limit: three times the mean of the allowable stress at the coldest and at the hottest.
+
+[per_cent_a_minute_5]
+salt_lowest = 836.98
+salt_highest = 871.2
+steepest_K_per_s = 0.0884
+limit = 2.797e+08
+stress = 1.236e+08
+range = 4.69e+07
+at = 616
+
+[per_cent_a_minute_10]
+salt_lowest = 837.06
+salt_highest = 874.19
+steepest_K_per_s = 0.174
+limit = 2.745e+08
+stress = 1.319e+08
+range = 6.545e+07
+at = 320

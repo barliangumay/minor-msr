@@ -1,0 +1,130 @@
+# Written by coolant_side.py. W, kg, s, m, K, Pa. One loop of two.
+
+[msbr]
+heat = 1.2083e+08
+water_flow = 80.699
+area = 323.32
+length = 20.62
+salt_volume = 2.4534
+coldest_salt_wall = 685.73
+tube_drop = 8.6064e+05
+shell_drop = 1.1989e+05
+salt_speed = 1.0562
+report_area = 365.02
+report_heat = 1.21e+08
+report_shell_drop = 4.2058e+05
+report_tube_drop = 1.048e+06
+area_ratio = 1.129
+shell_drop_ratio = 3.508
+
+[tubes_393_spacing_123_cm]
+heat = 1.365e+08
+water_flow = 91.167
+area = 437.59
+length = 27.907
+salt_volume = 3.3204
+coldest_salt_wall = 677.43
+tube_drop = 1.4562e+06
+shell_drop = 2.2573e+05
+salt_speed = 1.2443
+area_corrected = 494.02
+length_corrected = 31.506
+salt_volume_corrected = 3.7487
+shell_drop_corrected = 8.9402e+05
+
+[tubes_500_spacing_123_cm]
+heat = 1.365e+08
+water_flow = 91.167
+area = 467.64
+length = 23.441
+salt_volume = 3.5558
+coldest_salt_wall = 676.82
+tube_drop = 8.0826e+05
+shell_drop = 1.6958e+05
+salt_speed = 1.1023
+area_corrected = 527.95
+length_corrected = 26.465
+salt_volume_corrected = 4.0144
+shell_drop_corrected = 6.716e+05
+
+[tubes_600_spacing_123_cm]
+heat = 1.365e+08
+water_flow = 91.167
+area = 493.22
+length = 20.603
+salt_volume = 3.7192
+coldest_salt_wall = 676.39
+tube_drop = 5.1955e+05
+shell_drop = 1.3738e+05
+salt_speed = 1.0093
+area_corrected = 556.83
+length_corrected = 23.261
+salt_volume_corrected = 4.1989
+shell_drop_corrected = 5.4407e+05
+
+[tubes_600_spacing_152_cm]
+heat = 1.365e+08
+water_flow = 91.167
+area = 525.67
+length = 21.959
+salt_volume = 3.9639
+coldest_salt_wall = 674.24
+tube_drop = 5.5125e+05
+shell_drop = 77301
+salt_speed = 0.81144
+area_corrected = 593.47
+length_corrected = 24.791
+salt_volume_corrected = 4.4751
+shell_drop_corrected = 3.0615e+05
+
+[tubes_700_spacing_152_cm]
+heat = 1.365e+08
+water_flow = 91.167
+area = 551.93
+length = 19.762
+salt_volume = 4.1605
+coldest_salt_wall = 673.9
+tube_drop = 3.8077e+05
+shell_drop = 64787
+salt_speed = 0.75134
+area_corrected = 623.11
+length_corrected = 22.311
+salt_volume_corrected = 4.6971
+shell_drop_corrected = 2.5659e+05
+
+[pipe_250_mm]
+speed = 6.1704
+drop = 91993
+pump_pressure = 5.248e+05
+head = 28.322
+shaft_power = 1.987e+05
+volume_of_a_loop = 6.4386
+
+[pipe_300_mm]
+speed = 4.285
+drop = 41354
+pump_pressure = 4.7416e+05
+head = 25.589
+shaft_power = 1.7952e+05
+volume_of_a_loop = 7.3025
+
+[pipe_350_mm]
+speed = 3.1482
+drop = 21112
+pump_pressure = 4.5392e+05
+head = 24.497
+shaft_power = 1.7186e+05
+volume_of_a_loop = 8.3236
+
+[water_after_a_drain]
+joules_per_kg = 2.6351e+06
+kg_a_day_U235 = 6412.4
+kg_7_days_U235 = 23784
+kg_a_day_Pu239 = 8752.5
+kg_7_days_Pu239 = 36407
+
+[steam_tube_breaks]
+flow = 3.5866
+steam_at_1_MPa_m3_per_kg = 0.26313
+gas_flow = 0.94374
+relief_diameter = 0.059129

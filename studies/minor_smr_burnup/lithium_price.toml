@@ -1,0 +1,38 @@
+# Written by lithium_price.py. kg, million USD of the year of each source.
+
+[lithium]
+first_load = 5974.8
+thirty_years = 23899
+
+[ornl_1971]
+price = 120
+year = 1971
+before_per_kg = 120
+before_first_load = 0.717
+before_thirty_years = 2.87
+purer_per_kg = 147.5
+purer_first_load = 0.882
+purer_thirty_years = 3.53
+purer_over_before = [1.235, 1.224]
+
+[berkeley_goal]
+price = 500
+year = 2012
+before_per_kg = 500
+before_first_load = 2.99
+before_thirty_years = 11.9
+purer_per_kg = 614.8
+purer_first_load = 3.67
+purer_thirty_years = 14.7
+purer_over_before = [1.235, 1.224]
+
+[china_2010]
+price = 15000
+year = 2010
+before_per_kg = 1.665e+04
+before_first_load = 99.5
+before_thirty_years = 398
+purer_per_kg = 2.047e+04
+purer_first_load = 122
+purer_thirty_years = 489
+purer_over_before = [1.235, 1.224]

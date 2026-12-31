@@ -1,0 +1,15 @@
+# Written by compare_detailed.py.
+
+[msre_xs]
+keff_diffusion = 1.05044
+keff_openmc = 1.04390
+fuel_temperature_coefficient_per_K = -7.352e-05
+graphite_temperature_coefficient_per_K = -5.199e-05
+power_defect_10MW_pcm = 409.4
+
+[msre_xs_detailed]
+keff_diffusion = 1.02762
+keff_openmc = 1.02756
+fuel_temperature_coefficient_per_K = -7.763e-05
+graphite_temperature_coefficient_per_K = -5.436e-05
+power_defect_10MW_pcm = 420.3

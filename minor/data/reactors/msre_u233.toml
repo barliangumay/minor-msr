@@ -1,0 +1,202 @@
+name = "MSRE U-233"
+loop = "msre"
+# U-233 fuel. Only the kinetics and feedback values differ from msre.toml; the rest is copied.
+# Page numbers are the printed page numbers of the reports.
+
+[sources]
+ORNL-4396 = "MSR Program Semiannual Progress Report, period ending February 28, 1969, ORNL-4396, https://moltensalt.org/references/static/downloads/pdf/ORNL-4396.pdf"
+PFAHL = "Pfahl et al., Frontiers in Nuclear Engineering, 2025, https://doi.org/10.3389/fnuen.2025.1617048"
+TM-728 = "Robertson, MSRE Design and Operations Report Part I, ORNL-TM-728, 1965, https://www.osti.gov/servlets/purl/4654707"
+TM-730 = "Haubenreich et al., MSRE Design and Operations Report Part III Nuclear Analysis, ORNL-TM-730, 1964, https://www.osti.gov/servlets/purl/4114686"
+ORNL-4865 = "Compere et al., Fission Product Behavior in the Molten Salt Reactor Experiment, ORNL-4865, 1975, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4865.pdf"
+
+[quantities.thermal_power]
+# Design power 10 MW. Other sources quote 8 MW.
+value = 1e+07
+unit = "W"
+uncertainty = "not_reported"
+source = "TM-728, p. 66"
+
+[quantities.fuel_mass_flow_rate]
+# Derived: 1200 gpm (TM-728) x density 2242 kg/m^3 at 1200 F (ORNL-4865, table 2.1).
+value = 169.747
+unit = "kg/s"
+uncertainty = "not_reported"
+source = "TM-728, p. 66"
+
+[quantities.core_inlet_temperature]
+# 1175 F
+value = 908.15
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-728, p. 66"
+
+[quantities.core_outlet_temperature]
+# 1225 F. With cp 0.47 Btu/(lb F) (TM-728) and the flow in this file the energy balance gives 9.3 MW,
+# 7% below the 10 MW design power. To be resolved in Phase 1.
+value = 935.928
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-728, p. 66"
+
+[quantities.core_residence_time]
+# At 1200 gpm.
+value = 9.37
+unit = "s"
+uncertainty = "not_reported"
+source = "TM-730, p. 76"
+
+[quantities.loop_residence_time]
+# At 1200 gpm. The benchmark evaluation splits a 25.2 s loop with a different core boundary.
+value = 16.45
+unit = "s"
+uncertainty = "not_reported"
+source = "TM-730, p. 76"
+
+[quantities.fuel_mass_core]
+# Derived: 25.0 ft^3 x density at 1200 F (ORNL-4865).
+value = 1587.25
+unit = "kg"
+uncertainty = "not_reported"
+source = "TM-730, p. 76"
+
+[quantities.fuel_mass_loop]
+# Derived: mass flow x loop residence time. Not an independent measurement.
+value = 2792.34
+unit = "kg"
+uncertainty = "not_reported"
+source = "TM-730, p. 76"
+
+[quantities.graphite_mass]
+# Derived: total heat capacity 3.7 MW s/F divided by cp 0.42 Btu/(lb F) (TM-728, table 5.3).
+# Cross-check: 70 ft^3 x 1.86 g/cm^3 = 3687 kg.
+value = 3787.41
+unit = "kg"
+uncertainty = "not_reported"
+source = "TM-730, p. 113"
+
+[quantities.graphite_heat_capacity]
+# 0.42 Btu/(lb F) at 1200 F, CGB graphite.
+value = 1758.46
+unit = "J/(kg K)"
+uncertainty = "not_reported"
+source = "TM-728, p. 87"
+
+[quantities.graphite_heat_fraction]
+# TM-728 gives 0.6 of 10 MW, that is 0.06.
+value = 0.07
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-730, p. 113"
+
+[quantities.graphite_fuel_conductance]
+# About 0.020 MW/F between graphite and fuel salt.
+value = 36000.0
+unit = "W/K"
+uncertainty = "not_reported"
+source = "TM-730, p. 113"
+
+[quantities.fuel_temperature_coefficient]
+# (-8.5 + 3.2)e-5 per F: total without circulating gas less the graphite part.
+value = -9.54e-05
+unit = "1/K"
+uncertainty = "not_reported"
+source = "ORNL-4396, sec. 1.2.3"
+
+[quantities.graphite_temperature_coefficient]
+# -3.2e-5 per F, predicted.
+value = -5.76e-05
+unit = "1/K"
+uncertainty = "not_reported"
+source = "ORNL-4396, sec. 1.2.3"
+
+[quantities.generation_time]
+# Prompt neutron lifetime, fuel C. The benchmark evaluation uses 2.6e-4 s for the initial critical loading.
+value = 0.00024
+unit = "s"
+uncertainty = "not_reported"
+source = "TM-730, p. 50"
+
+[quantities.delayed_fractions]
+# Adjoint weighted, stationary fuel.
+value = [0.0002545, 0.0006822, 0.0005312, 0.0010495, 0.0003421, 0.0001228]
+unit = "1"
+uncertainty = "not_reported"
+source = "PFAHL, table 4"
+
+[quantities.decay_constants]
+# Same groups as the fractions.
+value = [0.012911, 0.034738, 0.11928, 0.28617, 0.7877, 2.4417]
+unit = "1/s"
+uncertainty = "not_reported"
+source = "PFAHL, table 4"
+
+[quantities.coolant_salt_temperature]
+# Mean of the coolant salt temperatures, the sink of the plant model.
+value = 845.65
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-728, sec. 8 (coolant salt 1025 F in, 1100 F out of the heat exchanger)"
+
+[quantities.fuel_salt_volume]
+# 73.2 ft^3 of fuel salt at 1200 F.
+value = 2.073
+unit = "m^3"
+uncertainty = "not_reported"
+source = "TM-730, p. 50"
+
+[quantities.stripper_flow]
+# About 60 gpm through the spray ring of the pump bowl.
+value = 3.785e-3
+unit = "m^3/s"
+uncertainty = "not_reported"
+source = "TM-728, p. 141"
+
+[quantities.stripping_efficiency]
+# Middle of the 25, 50 and 100 % cases of table 7.1. The real value was unknown.
+value = 0.5
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-730, p. 89"
+
+[quantities.xenon_mass_transfer_coefficient]
+# 0.08 ft/h, fuel to graphite.
+value = 6.773e-6
+unit = "m/s"
+uncertainty = "not_reported"
+source = "TM-730, p. 97"
+
+[quantities.graphite_wetted_area]
+# Derived: 1140 channels of 1.2 x 0.4 in with round ends, length 150.774 cm (benchmark section).
+value = 124.7
+unit = "m^2"
+uncertainty = "not_reported"
+source = "TM-728, table 5.2"
+
+[quantities.xenon_burnout_rate]
+# Derived: 49 % of the Xe-135 entering graphite is destroyed by absorption at 10 MW.
+value = 2.02e-5
+unit = "1/s"
+uncertainty = "not_reported"
+source = "TM-730, p. 85"
+
+[quantities.salt_to_graphite_flux_ratio]
+# Thermal flux 3.98e12 in circulating fuel against 1.42e13 in graphite regions.
+value = 0.280
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-730, p. 50"
+
+[quantities.xenon_reactivity_coefficient]
+# dk/k per Xe-135 poison fraction, fuel C.
+value = -0.752
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-730, p. 50"
+
+[quantities.u235_absorptions_per_fission]
+# Derived: 51323 absorptions per 1e5 neutrons, 2.43 neutrons per fission.
+value = 1.247
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-730, p. 51"

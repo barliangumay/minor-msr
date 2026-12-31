@@ -1,0 +1,21 @@
+# Written by run.py. keff, and the difference of the power from R-Z on rings as wide
+# as the 3D cells (mean 1).
+keff_rz_fine = 1.02695
+
+[mesh_32x40]
+keff_3d = 1.02563
+keff_rz_same_spacing = 1.02017
+power_rms_difference = 0.0364
+peak_3d = 3.143
+
+[mesh_48x60]
+keff_3d = 1.02329
+keff_rz_same_spacing = 1.03186
+power_rms_difference = 0.0436
+peak_3d = 3.093
+
+[mesh_64x80]
+keff_3d = 1.02574
+keff_rz_same_spacing = 1.02684
+power_rms_difference = 0.0306
+peak_3d = 3.097

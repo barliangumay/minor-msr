@@ -1,0 +1,42 @@
+# Written by earthquake_study.py. Hz, m, kg, m/s^2, Pa, N.
+
+[tank]
+"frequency" = 0.46866
+"acceleration" = 2.3279
+"wave" = 0.40321
+"free" = 0.26667
+
+[vessel]
+"mass" = 5.8406e+05
+"frequency" = 11.595
+"acceleration" = 6.3707
+"bending" = 1.5661e+07
+"hanging" = 7.0764e+06
+"sum" = 2.2737e+07
+"allowed_1.5" = 1.4559e+08
+"way_of_the_foot" = 0.0018754
+"force_on_the_flange" = 3.7208e+06
+
+[graphite]
+"lift" = 3.969e+06
+"in_the_earthquake" = 5.1597e+06
+"stress" = 2.9288e+07
+"allowed_for_years" = 2.413e+07
+"allowed_short_at_940_K" = 5.2129e+07
+"gap_at_the_wall" = 0.017396
+
+[module_hung_free]
+"mass" = 5039.1
+"frequency" = 2.0724
+"acceleration" = 7.896
+"stress" = 1.7789e+08
+"allowed_1.5" = 1.4559e+08
+"way_of_the_foot" = 0.072762
+
+[module_hung_from_its_shell]
+"mass" = 5039.1
+"frequency" = 5.434
+"acceleration" = 8.2511
+"stress" = 6.6652e+07
+"allowed_1.5" = 1.4559e+08
+"way_of_the_foot" = 0.011059

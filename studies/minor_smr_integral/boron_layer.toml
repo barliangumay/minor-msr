@@ -1,0 +1,53 @@
+# Written by boron_layer.py. OpenMC, fresh salt. Fluxes per cm2 and s, errors relative.
+gap = 0.017396
+[[case]]
+layer = 0.0
+keff = 1.0543
+keff_error = 0.00065774
+vessel_thermal_flux = 2.4427e+12
+vessel_thermal_error = 0.0046566
+vessel_fast_flux = 2.3151e+11
+vessel_fast_error = 0.021071
+vessel_heat_inside_W_cm3 = 0.23626
+vessel_heat_mean_W_cm3 = 0.11931
+vessel_heat_kW = 748.68
+guard_heat_kW = 60.567
+concrete_heat_kW = 47.989
+carbon14_GBq_a_year = 6.1485
+tritium_Ci_a_day = 4707.3
+[[case]]
+layer = 0.003
+keff = 1.0533
+keff_error = 0.00062648
+vessel_thermal_flux = 9.3302e+08
+vessel_thermal_error = 0.18126
+vessel_fast_flux = 8.8014e+09
+vessel_fast_error = 0.095129
+vessel_heat_inside_W_cm3 = 0.017634
+vessel_heat_mean_W_cm3 = 0.0067706
+vessel_heat_kW = 42.487
+guard_heat_kW = 3.1958
+concrete_heat_kW = 2.5087
+carbon14_GBq_a_year = 0.3675
+tritium_Ci_a_day = 4708.4
+thermal_share = 0.000382
+keff_change_pcm = -97.1
+H6 = true
+[[case]]
+layer = 0.01
+keff = 1.0539
+keff_error = 0.00059017
+vessel_thermal_flux = 2.4134e+07
+vessel_thermal_error = 1
+vessel_fast_flux = 9.0785e+09
+vessel_fast_error = 0.081558
+vessel_heat_inside_W_cm3 = 0.016142
+vessel_heat_mean_W_cm3 = 0.0062071
+vessel_heat_kW = 38.951
+guard_heat_kW = 2.854
+concrete_heat_kW = 2.4563
+carbon14_GBq_a_year = 0.32101
+tritium_Ci_a_day = 4707.8
+thermal_share = 9.88e-06
+keff_change_pcm = -42.67
+H6 = true

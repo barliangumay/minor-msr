@@ -1,0 +1,22 @@
+# Written by reduced_model.py. error: largest difference of any cell at any test point,
+# relative to the largest value of the field.
+train = 44
+test = 23
+full_model_seconds = 1.5
+reduced_model_seconds = 5.9e-05
+
+[power]
+modes = 3
+error = 3.44e-04
+
+[salt_temperature]
+modes = 3
+error = 2.39e-04
+
+[graphite_temperature]
+modes = 4
+error = 2.39e-04
+
+[delayed_source]
+modes = 13
+error = 6.04e-04

@@ -1,0 +1,24 @@
+# Written by purer_lithium.py. before: long_life_purge10_vessel2. kg, atoms, 1/K.
+
+[start]
+keff_before = 1.05111
+keff_before_error = 0.00067
+keff_500 = 1.04815
+keff_540 = 1.08050
+keff_580 = 1.11003
+enrichment = 0.05035
+u235 = 123.39
+u235_before = 141.33
+
+[thirty_years]
+last_year = 30
+fed = 12874
+mean_lithium_6 = 1.9848e+24
+first_lithium_6 = 5.1284e+24
+plutonium_at_the_end = 55.645
+highest_coefficient_two_errors_up = -4.646e-06
+fed_before = 12894
+mean_lithium_6_before = 5.3786e+24
+first_lithium_6_before = 2.5642e+25
+plutonium_at_the_end_before = 56.435
+highest_coefficient_two_errors_up_before = 1.291e-05

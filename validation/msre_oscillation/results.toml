@@ -1,0 +1,11 @@
+# Written by run.py. Natural period of oscillation, L1 against ORNL-TM-1647 fig. 29.
+power_W = [7.5e+04, 4.65e+05, 1e+06, 2.5e+06, 5e+06, 6.8e+06, 7.5e+06]
+measured_s = [1728, 642, 418, 254, 143, 110, 102]
+calculated_s = [1489, 597.4, 401.3, 235.3, 143.2, 113, 104.8]
+ratio = [0.861, 0.931, 0.96, 0.926, 1, 1.03, 1.03]
+rms_relative_error = 0.0682  # 7 points
+# with the coolant loop:
+both_loops_s = [1776, 723.8, 486.6, 279.2, 158.1, 120.9, 111.5]
+both_loops_ratio = [1.03, 1.13, 1.16, 1.1, 1.11, 1.1, 1.09]
+both_loops_rms_relative_error = 0.109
+largest_change_half_step = 0.0078

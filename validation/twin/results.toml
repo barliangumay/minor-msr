@@ -1,0 +1,40 @@
+# Written by run.py. coverage: share of times with the truth in the 95 % interval.
+calibration_cases = 16
+test_cases = 30
+noise_scale = 4.0
+outlet_bias_K = -0.0245
+offset_mean = {graphite = 0.0586, fuel = 0.000785, reactivity = 0.000156, sink = 0.0209, feedback = 0.0174}
+offset_deviation = {graphite = 0, fuel = 0, reactivity = 0, sink = 0, feedback = 0}
+coverage = {graphite = 0.999, fuel = 0.96, reactivity = 1, sink = 0.982, feedback = 1}
+rms_error = {graphite = 0.747, fuel = 0.224, reactivity = 8.48e-05, sink = 0.0481, feedback = 0.138}
+coverage_standard_error = {graphite = 0.00059, fuel = 0.0043, reactivity = 0, sink = 0.0036, feedback = 0}
+coverage_raw_filter = {graphite = 1, fuel = 0.96, reactivity = 0.968, sink = 0.98, feedback = 1}
+rms_error_raw_filter = {graphite = 0.743, fuel = 0.224, reactivity = 0.000156, sink = 0.0517, feedback = 0.132}
+rms_error_constant_guess = {graphite = 1.2, fuel = 1.69, reactivity = 0.000145, sink = 0.1, feedback = 0.136}
+coverage_outlet_sensor_failed = {graphite = 0.999, fuel = 0.974, reactivity = 0.999, sink = 0.982, feedback = 1, outlet_after_failure = 0.982}
+rms_error_outlet_sensor_failed = {graphite = 0.677, fuel = 0.46, reactivity = 8.53e-05, sink = 0.0481, feedback = 0.138, outlet_after_failure = 1.17}
+
+[feedback_from_record]  # rods known; same calibration and test cases
+offset = 0.0182
+offset_deviation = 0.0971
+rms_error = 0.0645
+rms_error_without_offset = 0.0716
+rms_error_constant_guess = 0.136
+correlation = 0.9
+coverage = 1  # of a 95 % interval
+
+convection_walks_flow_sink_noise = [0.01, 0.01, 0.3]  # most likely before 10800 s
+
+[convection]  # MSRE data, predictions one step ahead after t = 10800 s
+coverage = 1.000  # interval widened by 2 sigma of the sensor
+rms_error_K = 0.45
+mean_half_width_K = 7.63
+rms_error_last_reading_K = 0.446
+rms_error_other_seeds_K = [0.57, 0.518, 0.464]
+
+[convection_outlet_failed]  # MSRE data, predictions one step ahead after t = 10800 s
+coverage = 1.000  # interval widened by 2 sigma of the sensor
+rms_error_K = 1.02
+mean_half_width_K = 13.4
+rms_error_last_reading_K = 3.27
+rms_error_other_seeds_K = [1, 0.647, 0.866]

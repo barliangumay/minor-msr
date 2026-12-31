@@ -1,0 +1,301 @@
+# Written by offgas.py. W, Ci, s, K, kg, Sv; metals: heat of all noble metals that left the salt, by time after the reactor stops.
+
+[bubbles]
+"void_0.2_side_10" = 470.11
+"void_0.2_side_20" = 304.38
+"void_0.5_side_10" = 405.88
+"void_0.5_side_20" = 207.75
+void_1_side_10 = 393.81
+void_1_side_20 = 197.68
+burnup_took = 50
+
+[flow]
+normal_litres_a_second = 0.59596
+hot_litres_a_second = 1.4595
+tank_volume = 25.771
+tank_hours = 4.9048
+helium_kg_a_day_through_b = 1.8382
+
+[heat_U235_if_gas_left_in_50_s]
+total = 1.7404e+07
+salt = 1.3094e+07
+tank = 3.1058e+06
+tank_metal = 1.0871e+06
+bed_a = 1.0285e+05
+bed_a_first_hour = 5924.1
+bed_b = 13568
+surfaces = 1.0871e+06
+
+[heat_U235]
+total = 1.7404e+07
+salt = 1.3791e+07
+tank = 2.4094e+06
+tank_metal = 1.0873e+06
+bed_a = 1.019e+05
+bed_a_first_hour = 5705.6
+bed_b = 13495
+surfaces = 1.0873e+06
+
+[metals_U235]
+after_0_s = 2.1745e+06
+after_60_s = 1.8616e+06
+after_300_s = 1.6023e+06
+after_600_s = 1.4643e+06
+after_1800_s = 1.1608e+06
+after_3600_s = 9.3479e+05
+after_14400_s = 5.4298e+05
+after_86400_s = 3.7582e+05
+after_604800_s = 1.5967e+05
+
+[curies_U235.Kr83_m1]
+tank = 1.0557e+06
+bed_a = 1.5088e+05
+bed_b = 8853.6
+a_day_out = 1.9779e-25
+
+[curies_U235.Kr85_m1]
+tank = 1.9411e+06
+bed_a = 7.7664e+05
+bed_b = 1.8646e+05
+a_day_out = 5.5639e-07
+
+[curies_U235.Kr85]
+tank = 104.74
+bed_a = 91.498
+bed_b = 911.08
+a_day_out = 121.65
+
+[curies_U235.Kr87]
+tank = 5.4578e+06
+bed_a = 3.5673e+05
+bed_b = 9569.2
+a_day_out = 3.0746e-38
+
+[curies_U235.Kr88]
+tank = 6.1117e+06
+bed_a = 1.6282e+06
+bed_b = 2.0339e+05
+a_day_out = 9.924e-14
+
+[curies_U235.Xe131_m1]
+tank = 2492.9
+bed_a = 26251
+bed_b = 42997
+a_day_out = 13.029
+
+[curies_U235.Xe133_m1]
+tank = 34093
+bed_a = 3.3211e+05
+bed_b = 77361
+a_day_out = 1.0419e-08
+
+[curies_U235.Xe133]
+tank = 8.3759e+05
+bed_a = 8.6493e+06
+bed_b = 5.9596e+06
+a_day_out = 5.4086
+
+[curies_U235.Xe135_m1]
+tank = 2.223e+06
+bed_a = 1.95e+05
+bed_b = 1.1771e-51
+a_day_out = 0
+
+[curies_U235.Xe135]
+tank = 4.2666e+06
+bed_a = 1.066e+07
+bed_b = 62163
+a_day_out = 8.1857e-67
+
+[curies_U235.Xe138]
+tank = 1.2383e+07
+bed_a = 2252.1
+bed_b = 2.3019e-58
+a_day_out = 0
+
+[release_U235]
+dose_a_year = 2.8362e-06
+krypton_85_a_year = 33324
+
+[heat_Pu239]
+total = 1.4414e+07
+salt = 1.0187e+07
+tank = 2.4577e+06
+tank_metal = 1.6871e+06
+bed_a = 72284
+bed_a_first_hour = 4504.4
+bed_b = 9649.3
+surfaces = 1.6871e+06
+
+[metals_Pu239]
+after_0_s = 3.3742e+06
+after_60_s = 2.7503e+06
+after_300_s = 2.1807e+06
+after_600_s = 1.9122e+06
+after_1800_s = 1.4103e+06
+after_3600_s = 1.1155e+06
+after_14400_s = 7.3849e+05
+after_86400_s = 5.3518e+05
+after_604800_s = 2.7409e+05
+
+[curies_Pu239.Kr83_m1]
+tank = 5.8078e+05
+bed_a = 83008
+bed_b = 4870.8
+a_day_out = 1.0881e-25
+
+[curies_Pu239.Kr85_m1]
+tank = 8.5723e+05
+bed_a = 3.4298e+05
+bed_b = 82342
+a_day_out = 2.4571e-07
+
+[curies_Pu239.Kr85]
+tank = 45.736
+bed_a = 39.993
+bed_b = 398.55
+a_day_out = 53.216
+
+[curies_Pu239.Kr87]
+tank = 2.0719e+06
+bed_a = 1.3542e+05
+bed_b = 3632.6
+a_day_out = 1.1672e-38
+
+[curies_Pu239.Kr88]
+tank = 2.218e+06
+bed_a = 5.9089e+05
+bed_b = 73812
+a_day_out = 3.6015e-14
+
+[curies_Pu239.Xe131_m1]
+tank = 3339.9
+bed_a = 35157
+bed_b = 57584
+a_day_out = 17.45
+
+[curies_Pu239.Xe133_m1]
+tank = 44946
+bed_a = 3.9728e+05
+bed_b = 92541
+a_day_out = 1.2463e-08
+
+[curies_Pu239.Xe133]
+tank = 9.0175e+05
+bed_a = 9.0271e+06
+bed_b = 6.2361e+06
+a_day_out = 5.667
+
+[curies_Pu239.Xe135_m1]
+tank = 3.5151e+06
+bed_a = 1.3104e+05
+bed_b = 7.9104e-52
+a_day_out = 0
+
+[curies_Pu239.Xe135]
+tank = 5.1532e+06
+bed_a = 1.2218e+07
+bed_b = 71232
+a_day_out = 9.3798e-67
+
+[curies_Pu239.Xe138]
+tank = 1.0169e+07
+bed_a = 401.92
+bed_b = 4.1082e-59
+a_day_out = 0
+
+[release_Pu239]
+dose_a_year = 2.2259e-06
+krypton_85_a_year = 14578
+
+[tank_3_coolers]
+wall = 900.06
+opening = 0.6515
+gas_flow = 5.7797
+gas_outlet = 721.65
+gas_inlet = 313.17
+watts = 2.4577e+06
+
+[tank_2_coolers]
+wall = 900.44
+opening = 0.66339
+gas_flow = 5.7841
+gas_outlet = 722.25
+gas_inlet = 314.08
+watts = 2.4577e+06
+
+[together_240_channels_3_coolers]
+gas_in = 579.27
+watts = 3.9869e+06
+gas_outlet = 335.22
+
+[together_240_channels_2_coolers]
+gas_in = 579.27
+watts = 3.3692e+06
+gas_outlet = 373.03
+
+[together_300_channels_3_coolers]
+gas_in = 579.27
+watts = 4.1355e+06
+gas_outlet = 326.12
+
+[together_300_channels_2_coolers]
+gas_in = 579.27
+watts = 3.6003e+06
+gas_outlet = 358.88
+
+[together_360_channels_3_coolers]
+gas_in = 579.27
+watts = 4.2217e+06
+gas_outlet = 320.84
+
+[together_360_channels_2_coolers]
+gas_in = 579.27
+watts = 3.7667e+06
+gas_outlet = 348.69
+
+[together_420_channels_3_coolers]
+gas_in = 579.27
+watts = 4.2724e+06
+gas_outlet = 317.74
+
+[together_420_channels_2_coolers]
+gas_in = 579.27
+watts = 3.8902e+06
+gas_outlet = 341.13
+
+[bed_a]
+mass = 3912.1
+watts = 1.019e+05
+entrance_rise_tube_25_mm = 24.783
+entrance_rise_tube_50_mm = 99.13
+entrance_rise_tube_80_mm = 253.77
+
+[bed_b]
+mass = 1165.7
+watts = 13495
+
+[coils_dry]
+steel = 8.7679e+05
+extra = 0
+peak = 1379.9
+peak_time = 10575
+outer_peak = 980.99
+passes_1033_K = 1050
+
+[coils_full_of_coolant_that_stands]
+steel = 8.7679e+05
+extra = 2.1942e+06
+peak = 1288.9
+peak_time = 50690
+outer_peak = 961.04
+passes_1033_K = 5050
+
+[coolant_loop_alone]
+volume = 18.397
+days_to_1033_K = 0.46181
+kelvin = 1033
+
+[check]
+decay_heat_of_the_plant_model = 1.7397e+07
+outlet_temperature = 939.8

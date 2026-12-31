@@ -1,0 +1,42 @@
+# Written by motion.py. Diffusion in R-Z, one assumed rod, no temperature feedback.
+# The mesh follows the tip. A first version with a fixed mesh gave worths 30 to 70 % too
+# large away from the middle plane; the checks of [space_mesh] were added after that.
+grid = [98, 226]
+time_in_core_s = 25.68
+time_outside_s = 14.78
+
+[space_mesh]  # worth from the middle plane, pcm; halved: every cell cut in two
+tip_2cm = 23.6
+tip_2cm_halved = 23.6
+tip_2cm_change_percent = 0.40
+tip_2cm_fixed_mesh = 40.9
+tip_10cm = 117.0
+tip_10cm_halved = 117.3
+tip_10cm_change_percent = 0.29
+tip_10cm_fixed_mesh = 151.4
+
+[half_inserted]  # worth, pcm
+from_out_and_full_tables = -1608
+from_half_table = -1612
+difference_percent = -0.27
+
+[at_rest]
+largest_change_with_rod_held = 4.95e-08
+delayed_fraction_pcm = 655
+generation_time_s = 1.536e-03
+step_m = 0.02
+step_worth_pcm = 23.6
+power_after_1s = 1.0449
+point_kinetics_after_1s = 1.0455
+difference_percent = -0.06
+
+[flowing]
+delayed_neutrons_lost_pcm = 128
+largest_change_with_rod_held = 7.54e-08
+
+[movement]  # tip from the middle up by 0.1 m in 2.0 s, then held
+power_at_end_of_movement = 1.3011
+time_step_halving_percent = -0.001
+space_mesh_halving_percent = 0.046
+time_s = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+power = [1.0964, 1.3011, 1.4813, 1.6256, 1.7726, 1.9272, 2.0912, 2.2657, 2.4519, 2.6507, 2.8629, 3.0895]

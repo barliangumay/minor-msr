@@ -1,0 +1,34 @@
+# CNRS multi-physics benchmark for fast molten salt reactors, in the units of the paper.
+# Source: Tiberga et al. (2020), Annals of Nuclear Energy 142, 107428, CC BY 4.0,
+# https://zenodo.org/records/3714160 (tables 2 and A.16 to A.23).
+# Scattering is P0, from the row group to the column group.
+uncertainty = "none_stated"
+
+length_m = 2.0
+density_kg_m3 = 2000.0
+kinematic_viscosity_m2_s = 2.5e-2
+volumetric_heat_capacity_J_m3_K = 6.15e6
+thermal_expansion_1_K = 2.0e-4
+prandtl = 3.075e5
+schmidt = 2.0e8
+reference_temperature_K = 900.0
+
+total_cm = [1.65512e-1, 2.17253e-1, 3.18009e-1, 2.42093e-1, 2.50351e-1, 2.72159e-1]
+fission_cm = [1.11309e-3, 1.08682e-3, 1.52219e-3, 2.58190e-3, 5.36326e-3, 1.44917e-2]
+diffusion_cm = [2.80064, 1.84021, 1.13110, 1.44786, 1.39750, 1.28252]
+scatter_cm = [
+    [1.08476e-1, 5.23316e-2, 4.01805e-3, 1.09869e-4, 2.53290e-5, 3.78334e-6],
+    [0.0, 1.83666e-1, 3.19138e-2, 2.34218e-5, 2.25259e-6, 2.00405e-7],
+    [0.0, 0.0, 2.98293e-1, 1.63470e-2, 1.70575e-5, 1.24625e-6],
+    [0.0, 0.0, 0.0, 2.17472e-1, 1.90243e-2, 1.36858e-8],
+    [0.0, 0.0, 0.0, 0.0, 2.27173e-1, 1.05885e-2],
+    [0.0, 0.0, 0.0, 0.0, 0.0, 2.37826e-1],
+]
+nu = [2.85517, 2.54532, 2.43328, 2.43127, 2.43330, 2.43330]
+chi_prompt = [3.53812e-1, 5.23642e-1, 1.21033e-1, 1.35457e-3, 1.51226e-4, 7.37236e-6]
+chi_delayed = [4.30325e-3, 3.87734e-1, 5.81848e-1, 2.27947e-2, 2.89130e-3, 4.28935e-4]
+energy_per_fission_J = 3.240722e-11
+inverse_velocity_s_cm = [4.00367e-10, 7.39846e-10, 2.61748e-9, 6.69270e-9, 1.55845e-8, 4.24462e-8]
+
+decay_1_s = [1.24667e-2, 2.82917e-2, 4.25244e-2, 1.33042e-1, 2.92467e-1, 6.66488e-1, 1.63478, 3.55460]
+beta = [2.33102e-4, 1.03262e-3, 6.81878e-4, 1.37726e-3, 2.14493e-3, 6.40917e-4, 6.05805e-4, 1.66016e-4]

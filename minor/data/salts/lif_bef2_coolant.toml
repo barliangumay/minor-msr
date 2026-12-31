@@ -1,0 +1,69 @@
+name = "FLiBe coolant salt, LiF-BeF2 (66-34 mol%)"
+
+[sources]
+TM-2316 = "Cantor (ed.), Physical Properties of Molten-Salt Reactor Fuel, Coolant, and Flush Salts, ORNL-TM-2316, 1968, https://www.osti.gov/servlets/purl/4492893"
+
+# uncertainty is relative (0.01 = 1%), except liquidus, which is in K.
+# T_min: liquidus. T_max: 700 C, chosen by MINOR; the report states no range for most values.
+
+[liquidus]
+value = 731.15
+unit = "K"
+uncertainty = 1.0
+source = "TM-2316, p. 18"
+
+[heat_of_fusion]
+value = 447.7e3          # 107 +- 3 cal/g, measured
+unit = "J/kg"
+uncertainty = 0.03
+source = "TM-2316, p. 25"
+
+[density]
+# rho [g/cm^3] = 2.214 - 4.2e-4 * T[C]
+form = "linear"
+a = 2328.723             # 2214 + 0.42 * 273.15
+b = -0.42
+unit = "kg/m^3"
+T_min = 731.15
+T_max = 973.15
+uncertainty = 0.02
+source = "TM-2316, p. 28"
+
+[viscosity]
+form = "arrhenius"
+a = 1.16e-4              # 0.116 cP
+b = 3755.0
+unit = "Pa s"
+T_min = 731.15
+T_max = 973.15
+uncertainty = 0.15
+source = "TM-2316, p. 8"
+
+[heat_capacity]
+form = "constant"
+a = 2384.9               # 0.57 cal/(g K)
+unit = "J/(kg K)"
+T_min = 731.15
+T_max = 973.15
+uncertainty = 0.03
+source = "TM-2316, p. 22"
+
+[conductivity]
+form = "constant"
+a = 1.0                  # 0.010 W/(cm C)
+unit = "W/(m K)"
+T_min = 731.15
+T_max = 973.15
+uncertainty = 0.1
+source = "TM-2316, p. 11"
+
+[vapor_pressure]
+# log10 P [torr] = 9.04 - 10500/T; a factor of ten, 500 to 700 C
+form = "antoine"
+a = 11.1649              # 9.04 + log10(133.322), torr to Pa
+b = 10500.0
+unit = "Pa"
+T_min = 773.15
+T_max = 973.15
+uncertainty = 9.0
+source = "TM-2316, p. 33"

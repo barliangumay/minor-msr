@@ -1,0 +1,160 @@
+# Written by containment.py. m, kg, s, K, Pa, Sv.
+
+[hall]
+volume = 3499.4
+floor = 232.35
+walls = 990.1
+
+[spill.loop]
+volume = 18.397
+mass = 33683
+hot = 866.5
+pipe_length = 40
+
+[spill.drops_0_percent]
+peak_pressure = 41552
+gas_peak = 441.57
+wall_peak = 365.77
+floor_peak = 677.76
+peak_time = 947
+salt_end = 368.72
+gas_end = 341.29
+balance = 1
+of_salt_heat = 0.61294
+
+[spill.drops_1_percent]
+peak_pressure = 43801
+gas_peak = 448.52
+wall_peak = 367.88
+floor_peak = 677.94
+peak_time = 576
+salt_end = 368.37
+gas_end = 341.31
+balance = 1
+of_salt_heat = 0.61388
+
+[spill.drops_2_percent]
+peak_pressure = 74115
+gas_peak = 542.21
+wall_peak = 370.03
+floor_peak = 678.01
+peak_time = 0
+salt_end = 368.02
+gas_end = 341.34
+balance = 1
+of_salt_heat = 0.61483
+
+[spill.drops_5_percent]
+peak_pressure = 1.8529e+05
+gas_peak = 885.79
+wall_peak = 376.74
+floor_peak = 677.7
+peak_time = 0
+salt_end = 366.94
+gas_end = 341.42
+balance = 1
+of_salt_heat = 0.61763
+
+[spill.brick_50_mm]
+peak_pressure = 74115
+gas_peak = 542.21
+wall_peak = 400.44
+floor_peak = 384.56
+peak_time = 0
+salt_end = 343.32
+gas_end = 341.18
+balance = 1
+of_salt_heat = 0.64024
+
+[spill.brick_100_mm]
+peak_pressure = 74115
+gas_peak = 542.21
+wall_peak = 403
+floor_peak = 361.81
+peak_time = 0
+salt_end = 342
+gas_end = 341.84
+balance = 1
+of_salt_heat = 0.64159
+
+[spill.brick_150_mm]
+peak_pressure = 74115
+gas_peak = 542.21
+wall_peak = 403.97
+floor_peak = 350.46
+peak_time = 0
+salt_end = 341.66
+gas_end = 342.46
+balance = 1
+of_salt_heat = 0.64195
+
+[spill.one_loop_of_two]
+peak_pressure = 39094
+gas_peak = 433.97
+wall_peak = 344.4
+floor_peak = 628.82
+peak_time = 163
+salt_end = 337.63
+gas_end = 327.99
+balance = 1
+of_salt_heat = 0.64608
+
+[dose.spread]
+seconds_per_m3 = 0.0023444
+
+[dose.tank_and_bed_a.leak_0.5_percent]
+two_hours = 0.062239
+thirty_days = 0.22082
+
+[dose.tank_and_bed_a.leak_0.1_percent]
+two_hours = 0.01245
+thirty_days = 0.044459
+
+[dose.bed_a.leak_0.5_percent]
+two_hours = 0.014782
+thirty_days = 0.098571
+
+[dose.bed_a.leak_0.1_percent]
+two_hours = 0.0029569
+thirty_days = 0.019967
+
+[dose.tank.leak_0.5_percent]
+two_hours = 0.047457
+thirty_days = 0.12225
+
+[dose.tank.leak_0.1_percent]
+two_hours = 0.0094927
+thirty_days = 0.024492
+
+[dose.valves_closed]
+share_of_the_tank = 0.25674
+two_hours = 0.0024372
+thirty_days = 0.0062882
+
+[reinforcement]
+round = 0.0042659
+upwards = 0.0021329
+
+[vessel_leak.gap_150_mm]
+level = 0.56703
+top_of_the_core = 2.2925
+over_the_core = -1.7255
+gap_volume_to_the_core_top = 16.613
+
+[vessel_leak.gap_100_mm]
+level = 1.3322
+top_of_the_core = 2.2925
+over_the_core = -0.96035
+gap_volume_to_the_core_top = 10.981
+
+[vessel_leak.gap_75_mm]
+level = 1.8211
+top_of_the_core = 2.2925
+over_the_core = -0.47143
+gap_volume_to_the_core_top = 8.2005
+
+[vessel_leak.gap_50_mm]
+level = 2.3459
+top_of_the_core = 2.2925
+over_the_core = 0.053429
+gap_volume_to_the_core_top = 5.4435

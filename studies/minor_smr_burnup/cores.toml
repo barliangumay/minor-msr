@@ -1,0 +1,87 @@
+# Written by cores.py. cm, m^3, MW/m^3, kg, years, K, m/s, 1/K.
+target_keff = 1.0504
+designs_within_limits = 5847
+
+[design.compact]
+salt_fraction = 0.3536
+diameter = 355
+pitch = 1.525
+enrichment = 0.06661
+core_volume = 35.13
+power_density = 7.772
+salt_volume = 16.83
+u235_mass = 117.3
+graphite_life = 16.78
+graphite_temperature = 1003
+wall_temperature = 1002
+hottest_channel = 1
+channel_diameter = 1.024
+web = 0.5018
+velocity = 0.2473
+reynolds = 608.8
+salt_coefficient = -4.461e-05
+total_coefficient = -7.996e-05
+temperature_margin = 19
+at_range_end = []
+
+[doubt.compact]  # K, one at a time
+salt_conductivity_doubt = 13.9
+graphite_conductivity_doubt = 0.12
+channel_flow_doubt = 12.9
+power_peak_doubt = 0.187
+
+[design.balanced]
+salt_fraction = 0.2695
+diameter = 403.4
+pitch = 1.8
+enrichment = 0.05958
+core_volume = 51.57
+power_density = 5.293
+salt_volume = 18.89
+u235_mass = 117.7
+graphite_life = 22.3
+graphite_temperature = 1003
+wall_temperature = 1002
+hottest_channel = 1
+channel_diameter = 1.054
+web = 0.7453
+velocity = 0.2652
+reynolds = 672.4
+salt_coefficient = -4.113e-05
+total_coefficient = -8.262e-05
+temperature_margin = 19.1
+at_range_end = []
+
+[doubt.balanced]  # K, one at a time
+salt_conductivity_doubt = 14.1
+graphite_conductivity_doubt = 0.157
+channel_flow_doubt = 12.8
+power_peak_doubt = 0.747
+
+[design.long_life]
+salt_fraction = 0.1877
+diameter = 458.5
+pitch = 2.123
+enrichment = 0.05767
+core_volume = 75.72
+power_density = 3.606
+salt_volume = 19.94
+u235_mass = 120.3
+graphite_life = 30.07
+graphite_temperature = 1003
+wall_temperature = 1002
+hottest_channel = 1
+channel_diameter = 1.038
+web = 1.085
+velocity = 0.3069
+reynolds = 766.1
+salt_coefficient = -4.252e-05
+total_coefficient = -8.961e-05
+temperature_margin = 19
+at_range_end = []
+
+[doubt.long_life]  # K, one at a time
+salt_conductivity_doubt = 14.1
+graphite_conductivity_doubt = 0.212
+channel_flow_doubt = 12.7
+power_peak_doubt = 1.12

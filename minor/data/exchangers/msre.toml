@@ -1,0 +1,137 @@
+# Primary heat exchanger of the MSRE, as designed
+# Its conductivities are three to six times those measured later (ORNL-TM-2316). They are right for
+# repeating the design calculation only.
+# SI values converted from the units of the report, given in the comments.
+name = "Primary heat exchanger of the MSRE, as designed"
+source = "TM-728, table 5.9 and sec. 5.5.2"  # of geometry, duty and reported values
+uncertainty = "not_reported"
+
+[sources]
+TM-728 = "Robertson, MSRE Design and Operations Report Part I, ORNL-TM-728, 1965, https://www.osti.gov/servlets/purl/4654707"
+ORNL-4541 = "Robertson (ed.), Conceptual Design Study of a Single-Fluid Molten-Salt Breeder Reactor, ORNL-4541, 1971, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4541.pdf"
+
+[geometry]
+tubes = 159
+outer = 0.0127
+wall = 0.0010668
+pitch = 0.019685
+length = 3.7197
+# length: of the 254 ft^2 that count, not of the whole tube
+shell = 0.4064
+baffle_spacing = 0.30479999999999996
+wall_conductivity = 20.2  # Hastelloy N at 880 K, ORNL-4541 table S.1
+layout = "segmental"
+passes = 2
+correction = 0.96  # U-tubes in one shell pass, sec. 5.5.2.1
+
+[tube_side]  # 1025 to 1100 F; the flow follows from the heat
+salt = "coolant"
+inlet = 824.82
+outlet = 866.48
+reported_flow = 103.08  # kg/s
+
+[shell_side]  # 1225 to 1175 F; the flow follows from the heat
+salt = "fuel"
+inlet = 935.93
+outlet = 908.15
+reported_flow = 162.51  # kg/s
+
+[reported]
+heat = 10000000.0
+fouling = 1.601e-05  # 10 % of the resistance, sec. 5.5.2.1
+area = 22.28  # 259 ft^2 is 8 % above the calculated need
+overall = 6246.1  # 1100 Btu/(h ft^2 F)
+tube_coefficient = 27823  # 4900
+shell_coefficient = 18170  # 3200
+tube_drop = 1.9995e+05  # 29 psi, bends included
+shell_drop = 1.5168e+05  # 22 psi estimated for the bundle
+
+[salts.fuel]
+name = "MSRE fuel salt as assumed by its designers"
+
+[salts.fuel.liquidus]
+value = 722.04  # 840 F
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-728, table 2.1"
+
+[salts.fuel.density]  # 134 lb/ft^3
+form = "constant"
+a = 2146.47
+unit = "kg/m^3"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-728, table 2.1"
+
+[salts.fuel.viscosity]  # 20 lb/(ft h)
+form = "constant"
+a = 0.00826758
+unit = "Pa s"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-728, table 2.1"
+
+[salts.fuel.heat_capacity]  # 0.47 Btu/(lb F)
+form = "constant"
+a = 1967.8
+unit = "J/(kg K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-728, table 2.1"
+
+[salts.fuel.conductivity]  # 3.2 Btu/(h ft F)
+form = "constant"
+a = 5.53835
+unit = "W/(m K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-728, table 2.1"
+
+[salts.coolant]
+name = "MSRE coolant salt as assumed by its designers"
+
+[salts.coolant.liquidus]
+value = 727.59  # 850 F
+unit = "K"
+uncertainty = "not_reported"
+source = "TM-728, table 2.1"
+
+[salts.coolant.density]  # 120 lb/ft^3
+form = "constant"
+a = 1922.22
+unit = "kg/m^3"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-728, table 2.1"
+
+[salts.coolant.viscosity]  # 24 lb/(ft h)
+form = "constant"
+a = 0.00992109
+unit = "Pa s"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-728, table 2.1"
+
+[salts.coolant.heat_capacity]  # 0.53 Btu/(lb F)
+form = "constant"
+a = 2219
+unit = "J/(kg K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-728, table 2.1"
+
+[salts.coolant.conductivity]  # 3.5 Btu/(h ft F)
+form = "constant"
+a = 6.05757
+unit = "W/(m K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "TM-728, table 2.1"

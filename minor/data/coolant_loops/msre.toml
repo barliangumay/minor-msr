@@ -1,0 +1,44 @@
+# Coolant loop of the MSRE at 10 MW, pump to exchanger to radiator to pump
+# SI values converted from the units of the report, given in the comments. The volume of the pipes is
+# what the parts with known sizes leave of the whole; how it splits over the three lines is not given.
+name = "Coolant loop of the MSRE"
+
+[sources]
+TM-728 = "Robertson, MSRE Design and Operations Report Part I, ORNL-TM-728, 1965, https://www.osti.gov/servlets/purl/4654707"
+assumed = "assumption of MINOR"
+
+[system]
+volume = 1.24594             # 44 ft^3, sec. 9.1
+flow = 0.0536274             # m^3/s, 850 gpm, table 8.1
+head = 23.7744               # m, 78 ft, table 8.1
+hot = 866.483                # K, 1100 F, sec. 8.4.3
+cold = 824.817               # K, 1025 F, sec. 8.4.3
+source = "TM-728"
+uncertainty = "not_reported"
+
+[pump]
+volume = 0.116099            # 4.1 ft^3 in the bowl and volute, table 8.1
+source = "TM-728"
+uncertainty = "not_reported"
+
+[pipe]
+share_to_exchanger = 0.4     # of the pipe volume, line 200, which goes round the reactor cell
+share_to_radiator = 0.4      # line 201, the same
+share_to_pump = 0.2          # line 202, inside the coolant cell
+source = "assumed"
+uncertainty = "not_reported"
+
+[radiator]
+tubes = 120
+outer = 0.01905              # 3/4 in
+wall = 0.0018288             # 0.072 in
+length = 9.144               # 30 ft
+drop = 137895.0              # 20 psi, sec. 8.2
+air = 366.48                 # K, 200 F: mean of air that warms by 200 F to 300 F
+source = "TM-728"
+uncertainty = "not_reported"
+
+[exchanger]
+drop = 199948.0              # 29 psi, bends included, table 5.9
+source = "TM-728"
+uncertainty = "not_reported"

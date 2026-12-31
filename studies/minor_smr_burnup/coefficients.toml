@@ -1,0 +1,749 @@
+# Written by coefficients.py. 1/K, [mean, standard error from the neutron statistics];
+# spread: standard error from the scatter of the seeds.
+
+[[case]]
+core = "compact_purge20"
+year = 5.5
+seeds = 3
+salt_coefficient = [-1.419e-05, 3.5e-06]
+salt_coefficient_spread = 3.1e-06
+total_coefficient = [-4.365e-05, 3.7e-06]
+total_coefficient_spread = 4.9e-06
+
+[[case]]
+core = "compact_purge20"
+year = 16.5
+seeds = 6
+salt_coefficient = [-1.158e-05, 2.6e-06]
+salt_coefficient_spread = 1.3e-06
+total_coefficient = [-4.141e-05, 2.5e-06]
+total_coefficient_spread = 2.1e-06
+
+[[case]]
+core = "compact_purge20"
+year = 30.0
+seeds = 3
+salt_coefficient = [-1.51e-05, 3.8e-06]
+salt_coefficient_spread = 4.2e-06
+total_coefficient = [-4.033e-05, 3.7e-06]
+total_coefficient_spread = 8.4e-07
+
+[[case]]
+core = "balanced_purge10"
+year = 5.5
+seeds = 3
+salt_coefficient = [-1.575e-05, 3.9e-06]
+salt_coefficient_spread = 4.3e-06
+total_coefficient = [-3.615e-05, 3.6e-06]
+total_coefficient_spread = 4.7e-06
+
+[[case]]
+core = "balanced_purge10"
+year = 16.5
+seeds = 6
+salt_coefficient = [-1.548e-05, 2.7e-06]
+salt_coefficient_spread = 4.4e-06
+total_coefficient = [-4.402e-05, 2.8e-06]
+total_coefficient_spread = 2.8e-06
+
+[[case]]
+core = "balanced_purge10"
+year = 30.0
+seeds = 3
+salt_coefficient = [-1.813e-05, 3.9e-06]
+salt_coefficient_spread = 3.6e-06
+total_coefficient = [-4.467e-05, 3.8e-06]
+total_coefficient_spread = 4.2e-06
+
+[[case]]
+core = "long_life_purge10"
+year = 5.5
+seeds = 3
+salt_coefficient = [-1.845e-05, 3.4e-06]
+salt_coefficient_spread = 4.4e-06
+total_coefficient = [-3.39e-05, 3.4e-06]
+total_coefficient_spread = 9.4e-07
+
+[[case]]
+core = "long_life_purge10"
+year = 16.5
+seeds = 6
+salt_coefficient = [-1.972e-05, 2.5e-06]
+salt_coefficient_spread = 5.9e-06
+total_coefficient = [-3.526e-05, 2.5e-06]
+total_coefficient_spread = 4.9e-06
+
+[[case]]
+core = "long_life_purge10"
+year = 30.0
+seeds = 3
+salt_coefficient = [-1.757e-05, 3.4e-06]
+salt_coefficient_spread = 1.7e-06
+total_coefficient = [-3.77e-05, 3.4e-06]
+total_coefficient_spread = 2.2e-06
+
+[[case]]
+core = "long_life_purge10_circuit"
+year = 5.5
+seeds = 3
+salt_coefficient = [-1.73e-05, 3.4e-06]
+salt_coefficient_spread = 1.5e-06
+total_coefficient = [-3.49e-05, 3.5e-06]
+total_coefficient_spread = 2.1e-06
+
+[[case]]
+core = "long_life_purge10_circuit"
+year = 16.5
+seeds = 6
+salt_coefficient = [-1.961e-05, 2.5e-06]
+salt_coefficient_spread = 3.2e-06
+total_coefficient = [-3.965e-05, 2.5e-06]
+total_coefficient_spread = 3.8e-06
+
+[[case]]
+core = "long_life_purge10_circuit"
+year = 30.0
+seeds = 3
+salt_coefficient = [-1.875e-05, 3.6e-06]
+salt_coefficient_spread = 3.4e-06
+total_coefficient = [-3.836e-05, 3.7e-06]
+total_coefficient_spread = 1.7e-06
+
+[[case]]
+core = "long_life_purge10_vessel2"
+year = 0.0
+seeds = 3
+salt_coefficient = [-4.85e-05, 3.1e-06]
+salt_coefficient_spread = 5.2e-06
+total_coefficient = [-8.514e-05, 3.4e-06]
+total_coefficient_spread = 5.1e-06
+
+[[case]]
+core = "long_life_purge10_vessel2"
+year = 1.0
+seeds = 3
+salt_coefficient = [-3.624e-05, 3.3e-06]
+salt_coefficient_spread = 3.2e-07
+total_coefficient = [-2.857e-05, 3.4e-06]
+total_coefficient_spread = 4.7e-06
+
+[[case]]
+core = "long_life_purge10_vessel2"
+year = 5.5
+seeds = 3
+salt_coefficient = [-1.674e-05, 3.6e-06]
+salt_coefficient_spread = 2.6e-06
+total_coefficient = [-3.348e-05, 3.5e-06]
+total_coefficient_spread = 1.5e-06
+
+[[case]]
+core = "long_life_purge10_vessel2"
+year = 16.5
+seeds = 6
+salt_coefficient = [-1.472e-05, 2.5e-06]
+salt_coefficient_spread = 3.1e-06
+total_coefficient = [-3.417e-05, 2.4e-06]
+total_coefficient_spread = 4.3e-06
+
+[[case]]
+core = "long_life_purge10_vessel2"
+year = 30.0
+seeds = 3
+salt_coefficient = [-1.584e-05, 3.5e-06]
+salt_coefficient_spread = 4.9e-06
+total_coefficient = [-3.063e-05, 3.6e-06]
+total_coefficient_spread = 3.4e-06
+
+[[run]]
+core = "compact_purge20"
+year = 16.5
+seed = 201
+salt_coefficient = -9.84e-06
+salt_coefficient_sigma = 6.41e-06
+total_coefficient = -3.93e-05
+total_coefficient_sigma = 6.9e-06
+
+[[run]]
+core = "compact_purge20"
+year = 16.5
+seed = 202
+salt_coefficient = -1.69e-05
+salt_coefficient_sigma = 6.17e-06
+total_coefficient = -4.25e-05
+total_coefficient_sigma = 5.64e-06
+
+[[run]]
+core = "compact_purge20"
+year = 16.5
+seed = 203
+salt_coefficient = -1.07e-05
+salt_coefficient_sigma = 6.88e-06
+total_coefficient = -4.8e-05
+total_coefficient_sigma = 6.28e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 16.5
+seed = 201
+salt_coefficient = -2.04e-05
+salt_coefficient_sigma = 7e-06
+total_coefficient = -5.05e-05
+total_coefficient_sigma = 7.62e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 16.5
+seed = 202
+salt_coefficient = -1.89e-05
+salt_coefficient_sigma = 6.66e-06
+total_coefficient = -3.91e-05
+total_coefficient_sigma = 5.86e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 16.5
+seed = 203
+salt_coefficient = 2.69e-06
+salt_coefficient_sigma = 6.16e-06
+total_coefficient = -3.33e-05
+total_coefficient_sigma = 6.57e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 16.5
+seed = 201
+salt_coefficient = -4.33e-06
+salt_coefficient_sigma = 6.1e-06
+total_coefficient = -1.97e-05
+total_coefficient_sigma = 6.27e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 16.5
+seed = 202
+salt_coefficient = -1.93e-05
+salt_coefficient_sigma = 5.61e-06
+total_coefficient = -4.02e-05
+total_coefficient_sigma = 5.97e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 16.5
+seed = 203
+salt_coefficient = -1.15e-05
+salt_coefficient_sigma = 6.72e-06
+total_coefficient = -2.52e-05
+total_coefficient_sigma = 6.71e-06
+
+[[run]]
+core = "compact_purge20"
+year = 30.0
+seed = 201
+salt_coefficient = -2.17e-05
+salt_coefficient_sigma = 7.72e-06
+total_coefficient = -4.2e-05
+total_coefficient_sigma = 6.75e-06
+
+[[run]]
+core = "compact_purge20"
+year = 30.0
+seed = 202
+salt_coefficient = -7.41e-06
+salt_coefficient_sigma = 6.44e-06
+total_coefficient = -3.96e-05
+total_coefficient_sigma = 6.42e-06
+
+[[run]]
+core = "compact_purge20"
+year = 30.0
+seed = 203
+salt_coefficient = -1.62e-05
+salt_coefficient_sigma = 5.62e-06
+total_coefficient = -3.94e-05
+total_coefficient_sigma = 6.27e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 30.0
+seed = 201
+salt_coefficient = -2.53e-05
+salt_coefficient_sigma = 6.66e-06
+total_coefficient = -4.69e-05
+total_coefficient_sigma = 6.28e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 30.0
+seed = 202
+salt_coefficient = -1.44e-05
+salt_coefficient_sigma = 6.82e-06
+total_coefficient = -3.66e-05
+total_coefficient_sigma = 7.01e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 30.0
+seed = 203
+salt_coefficient = -1.47e-05
+salt_coefficient_sigma = 6.56e-06
+total_coefficient = -5.05e-05
+total_coefficient_sigma = 6.21e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 30.0
+seed = 201
+salt_coefficient = -1.71e-05
+salt_coefficient_sigma = 5.72e-06
+total_coefficient = -3.96e-05
+total_coefficient_sigma = 5.96e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 30.0
+seed = 202
+salt_coefficient = -1.48e-05
+salt_coefficient_sigma = 6.27e-06
+total_coefficient = -3.34e-05
+total_coefficient_sigma = 5.82e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 30.0
+seed = 203
+salt_coefficient = -2.08e-05
+salt_coefficient_sigma = 5.87e-06
+total_coefficient = -4.01e-05
+total_coefficient_sigma = 5.73e-06
+
+[[run]]
+core = "compact_purge20"
+year = 5.5
+seed = 201
+salt_coefficient = -2.03e-05
+salt_coefficient_sigma = 6.062e-06
+total_coefficient = -4.473e-05
+total_coefficient_sigma = 6.45e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 5.5
+seed = 201
+salt_coefficient = -1.08e-05
+salt_coefficient_sigma = 6.762e-06
+total_coefficient = -4.107e-05
+total_coefficient_sigma = 6.066e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 5.5
+seed = 201
+salt_coefficient = -2.58e-05
+salt_coefficient_sigma = 5.531e-06
+total_coefficient = -3.541e-05
+total_coefficient_sigma = 5.313e-06
+
+[[run]]
+core = "compact_purge20"
+year = 5.5
+seed = 202
+salt_coefficient = -1.19e-05
+salt_coefficient_sigma = 5.905e-06
+total_coefficient = -3.473e-05
+total_coefficient_sigma = 6.209e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 5.5
+seed = 202
+salt_coefficient = -1.219e-05
+salt_coefficient_sigma = 6.716e-06
+total_coefficient = -2.675e-05
+total_coefficient_sigma = 6.377e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 5.5
+seed = 202
+salt_coefficient = -1.899e-05
+salt_coefficient_sigma = 6.54e-06
+total_coefficient = -3.412e-05
+total_coefficient_sigma = 6.399e-06
+
+[[run]]
+core = "compact_purge20"
+year = 5.5
+seed = 203
+salt_coefficient = -1.037e-05
+salt_coefficient_sigma = 6.024e-06
+total_coefficient = -5.15e-05
+total_coefficient_sigma = 6.375e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 5.5
+seed = 203
+salt_coefficient = -2.427e-05
+salt_coefficient_sigma = 6.954e-06
+total_coefficient = -4.062e-05
+total_coefficient_sigma = 6.4e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 5.5
+seed = 203
+salt_coefficient = -1.056e-05
+salt_coefficient_sigma = 5.745e-06
+total_coefficient = -3.218e-05
+total_coefficient_sigma = 5.891e-06
+
+[[run]]
+core = "compact_purge20"
+year = 16.5
+seed = 204
+salt_coefficient = -9.432e-06
+salt_coefficient_sigma = 6.633e-06
+total_coefficient = -3.344e-05
+total_coefficient_sigma = 6.203e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 16.5
+seed = 204
+salt_coefficient = -2.189e-05
+salt_coefficient_sigma = 6.966e-06
+total_coefficient = -5.138e-05
+total_coefficient_sigma = 7.359e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 16.5
+seed = 204
+salt_coefficient = -8.541e-06
+salt_coefficient_sigma = 6.233e-06
+total_coefficient = -3.318e-05
+total_coefficient_sigma = 6.106e-06
+
+[[run]]
+core = "compact_purge20"
+year = 16.5
+seed = 205
+salt_coefficient = -9.004e-06
+salt_coefficient_sigma = 6.225e-06
+total_coefficient = -4.507e-05
+total_coefficient_sigma = 6.086e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 16.5
+seed = 205
+salt_coefficient = -7.866e-06
+salt_coefficient_sigma = 6.73e-06
+total_coefficient = -4.361e-05
+total_coefficient_sigma = 6.997e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 16.5
+seed = 205
+salt_coefficient = -3.551e-05
+salt_coefficient_sigma = 6.133e-06
+total_coefficient = -3.994e-05
+total_coefficient_sigma = 5.548e-06
+
+[[run]]
+core = "compact_purge20"
+year = 16.5
+seed = 206
+salt_coefficient = -1.363e-05
+salt_coefficient_sigma = 6.588e-06
+total_coefficient = -4.016e-05
+total_coefficient_sigma = 6.285e-06
+
+[[run]]
+core = "balanced_purge10"
+year = 16.5
+seed = 206
+salt_coefficient = -2.65e-05
+salt_coefficient_sigma = 6.324e-06
+total_coefficient = -4.625e-05
+total_coefficient_sigma = 6.068e-06
+
+[[run]]
+core = "long_life_purge10"
+year = 16.5
+seed = 206
+salt_coefficient = -3.911e-05
+salt_coefficient_sigma = 6.525e-06
+total_coefficient = -5.333e-05
+total_coefficient_sigma = 6.323e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 5.5
+seed = 201
+salt_coefficient = -1.983e-05
+salt_coefficient_sigma = 5.623e-06
+total_coefficient = -3.244e-05
+total_coefficient_sigma = 6.083e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 5.5
+seed = 202
+salt_coefficient = -1.748e-05
+salt_coefficient_sigma = 5.783e-06
+total_coefficient = -3.913e-05
+total_coefficient_sigma = 6.211e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 5.5
+seed = 203
+salt_coefficient = -1.458e-05
+salt_coefficient_sigma = 6.215e-06
+total_coefficient = -3.313e-05
+total_coefficient_sigma = 5.766e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 16.5
+seed = 201
+salt_coefficient = -2.288e-05
+salt_coefficient_sigma = 6.542e-06
+total_coefficient = -5.299e-05
+total_coefficient_sigma = 6.323e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 16.5
+seed = 202
+salt_coefficient = -2.57e-05
+salt_coefficient_sigma = 5.777e-06
+total_coefficient = -4.586e-05
+total_coefficient_sigma = 6.049e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 16.5
+seed = 203
+salt_coefficient = -3.022e-05
+salt_coefficient_sigma = 6.254e-06
+total_coefficient = -4.227e-05
+total_coefficient_sigma = 6.113e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 16.5
+seed = 204
+salt_coefficient = -1.51e-05
+salt_coefficient_sigma = 5.522e-06
+total_coefficient = -3.497e-05
+total_coefficient_sigma = 6.413e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 16.5
+seed = 205
+salt_coefficient = -9.867e-06
+salt_coefficient_sigma = 6.528e-06
+total_coefficient = -2.736e-05
+total_coefficient_sigma = 5.945e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 16.5
+seed = 206
+salt_coefficient = -1.392e-05
+salt_coefficient_sigma = 6.242e-06
+total_coefficient = -3.446e-05
+total_coefficient_sigma = 6.049e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 30
+seed = 201
+salt_coefficient = -1.489e-05
+salt_coefficient_sigma = 6.122e-06
+total_coefficient = -3.507e-05
+total_coefficient_sigma = 6.659e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 30
+seed = 202
+salt_coefficient = -1.573e-05
+salt_coefficient_sigma = 6.553e-06
+total_coefficient = -4.046e-05
+total_coefficient_sigma = 5.985e-06
+
+[[run]]
+core = "long_life_purge10_circuit"
+year = 30
+seed = 203
+salt_coefficient = -2.563e-05
+salt_coefficient_sigma = 5.767e-06
+total_coefficient = -3.956e-05
+total_coefficient_sigma = 6.311e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 1.0
+seed = 201
+salt_coefficient = -3.576e-05
+salt_coefficient_sigma = 6.014e-06
+total_coefficient = -2.144e-05
+total_coefficient_sigma = 5.727e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 1.0
+seed = 202
+salt_coefficient = -3.685e-05
+salt_coefficient_sigma = 5.933e-06
+total_coefficient = -3.731e-05
+total_coefficient_sigma = 5.99e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 1.0
+seed = 203
+salt_coefficient = -3.61e-05
+salt_coefficient_sigma = 5.104e-06
+total_coefficient = -2.696e-05
+total_coefficient_sigma = 5.75e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 30.0
+seed = 201
+salt_coefficient = -7.496e-06
+salt_coefficient_sigma = 6.01e-06
+total_coefficient = -3.391e-05
+total_coefficient_sigma = 6.433e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 30.0
+seed = 202
+salt_coefficient = -1.57e-05
+salt_coefficient_sigma = 5.546e-06
+total_coefficient = -2.386e-05
+total_coefficient_sigma = 6.036e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 30.0
+seed = 203
+salt_coefficient = -2.433e-05
+salt_coefficient_sigma = 6.469e-06
+total_coefficient = -3.411e-05
+total_coefficient_sigma = 6.204e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 16.5
+seed = 201
+salt_coefficient = -1.585e-05
+salt_coefficient_sigma = 6.088e-06
+total_coefficient = -3.172e-05
+total_coefficient_sigma = 5.677e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 16.5
+seed = 202
+salt_coefficient = -1.445e-05
+salt_coefficient_sigma = 6.054e-06
+total_coefficient = -3.646e-05
+total_coefficient_sigma = 6.547e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 16.5
+seed = 203
+salt_coefficient = -1.517e-06
+salt_coefficient_sigma = 5.527e-06
+total_coefficient = -2.119e-05
+total_coefficient_sigma = 5.453e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 16.5
+seed = 204
+salt_coefficient = -1.485e-05
+salt_coefficient_sigma = 6.406e-06
+total_coefficient = -2.603e-05
+total_coefficient_sigma = 5.453e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 16.5
+seed = 205
+salt_coefficient = -1.656e-05
+salt_coefficient_sigma = 5.687e-06
+total_coefficient = -5.095e-05
+total_coefficient_sigma = 5.895e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 16.5
+seed = 206
+salt_coefficient = -2.509e-05
+salt_coefficient_sigma = 6.587e-06
+total_coefficient = -3.869e-05
+total_coefficient_sigma = 6.597e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 5.5
+seed = 201
+salt_coefficient = -2.142e-05
+salt_coefficient_sigma = 5.477e-06
+total_coefficient = -3.095e-05
+total_coefficient_sigma = 5.969e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 5.5
+seed = 202
+salt_coefficient = -1.227e-05
+salt_coefficient_sigma = 6.54e-06
+total_coefficient = -3.615e-05
+total_coefficient_sigma = 6.245e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 5.5
+seed = 203
+salt_coefficient = -1.654e-05
+salt_coefficient_sigma = 6.429e-06
+total_coefficient = -3.335e-05
+total_coefficient_sigma = 5.865e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 0.0
+seed = 201
+salt_coefficient = -5.839e-05
+salt_coefficient_sigma = 5.656e-06
+total_coefficient = -9.311e-05
+total_coefficient_sigma = 5.878e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 0.0
+seed = 202
+salt_coefficient = -4.611e-05
+salt_coefficient_sigma = 5.352e-06
+total_coefficient = -8.653e-05
+total_coefficient_sigma = 5.595e-06
+
+[[run]]
+core = "long_life_purge10_vessel2"
+year = 0.0
+seed = 203
+salt_coefficient = -4.1e-05
+salt_coefficient_sigma = 5.294e-06
+total_coefficient = -7.577e-05
+total_coefficient_sigma = 6.19e-06

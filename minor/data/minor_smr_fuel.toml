@@ -1,0 +1,52 @@
+# MINOR-SMR: what goes in and out of the fuel salt while it burns.
+
+[sources]
+TM-7207 = "Engel et al., Conceptual Design Characteristics of a Denatured Molten-Salt Reactor with Once-Through Fueling, ORNL/TM-7207, 1980, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-7207.pdf"
+ORNL-4541 = "Robertson (ed.), Conceptual Design Study of a Single-Fluid Molten-Salt Breeder Reactor, ORNL-4541, 1971, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4541.pdf"
+TM-4308 = "Cantor, Density and Viscosity of Several Molten Fluoride Mixtures, ORNL-TM-4308, 1973, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-4308.pdf"
+TM-2335 = "Fredricksen, Gilpatrick, Barton, Solubility of Cerium Trifluoride in Molten Mixtures of LiF, BeF2, and ThF4, ORNL-TM-2335, 1969, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-2335.pdf"
+assumed = "a choice of this project, without a source"
+
+# Molar volumes at 550 and 700 C, linear between, cm^3. Their sum is within 2 % of measured mixtures.
+[molar_volume]
+source = "TM-4308, p. 13 to 15"
+temperatures = [823.15, 973.15]
+LiF = [13.24, 13.77]
+BeF2 = [24.0, 24.2]
+ZrF4 = [46.0, 48.0]
+UF4 = [45.1, 46.1]
+
+[quantities.feed_enrichment]
+# "20 % enriched" in that design; here a little below the limit of low-enriched uranium.
+value = 0.1975
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-7207, sec. 3.1.6.1 (20 %)"
+
+[quantities.feed_uranium_fraction]
+# UF4 in the LiF-UF4 melt that is added; liquidus 490 C, used many times in the MSRE.
+value = 0.27
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-7207, sec. 3.3.3 (liquid LiF-UF4, 490 C)"
+
+[quantities.gas_removal_time]
+value = 50
+unit = "s"
+uncertainty = "not_reported"
+source = "TM-7207, table 8"
+
+[quantities.metal_removal_time]
+value = 8640
+unit = "s"
+uncertainty = "not_reported"
+source = "TM-7207, table 8 (2.4 h)"
+
+[quantities.trifluoride_limit]
+# CeF3 in LiF-BeF2-ThF4 (67.8-25.2-7.0), the nearest to this salt: 1.05 % at 600 C and a heat of
+# solution of 14 530 cal/mol, taken to the coldest salt at 838.7 K. Whether all trifluorides
+# together keep to the limit of one is assumed, as in TM-7207 (1.3 % for its salt).
+value = 0.0075
+unit = "1"
+uncertainty = "not_reported"
+source = "TM-2335, table 1"

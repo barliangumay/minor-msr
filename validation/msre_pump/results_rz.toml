@@ -1,0 +1,45 @@
+# Written by run_rz.py. Mean absolute difference from the benchmark, pcm.
+
+[mean_error_pcm]
+startup = 23.41
+coastdown = 11.90
+
+[bias_pcm]
+startup = 20.27
+coastdown = 11.81
+
+[finer_grid.mean_error_pcm]
+startup = 23.18
+coastdown = 11.83
+
+[finer_grid.bias_pcm]
+startup = 20.00
+coastdown = 11.73
+
+[half_time_step.mean_error_pcm]
+startup = 23.41
+coastdown = 11.90
+
+[half_time_step.bias_pcm]
+startup = 20.27
+coastdown = 11.81
+
+[flow_1_s_later.mean_error_pcm]
+startup = 18.82
+coastdown = 14.60
+
+[flow_1_s_later.bias_pcm]
+startup = 15.63
+coastdown = 14.58
+
+[flow_2_s_later.mean_error_pcm]
+startup = 15.80
+coastdown = 17.35
+
+[flow_2_s_later.bias_pcm]
+startup = 10.97
+coastdown = 17.35
+
+[computed_pcm]  # every fourth measured time
+startup = [0.0, 67.9, 214.8, 253.7, 248.9, 228.5, 212.4, 214.8, 224.4, 230.1, 229.4, 225.1]
+coastdown = [224.9, 193.9, 136.3, 101.7, 81.5, 68.4, 58.9, 51.7, 46.1, 41.5, 37.7, 34.5, 31.9, 29.6, 27.7, 26.0, 24.6, 23.4, 22.4]

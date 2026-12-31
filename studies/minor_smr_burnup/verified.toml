@@ -1,0 +1,32 @@
+# Written by verify.py. [mean, standard error] over five seeds; units as in results.toml.
+target_keff = 1.0504
+
+[compact]
+keff = [1.0517, 0.00079]
+salt_coefficient = [-4.9394e-05, 3e-06]
+total_coefficient = [-7.5109e-05, 4.7e-06]
+power_peak = [1.967, 0.011]
+fast_flux = [9.4994e+12, 7.2e+10]
+graphite_life = 17.17
+graphite_temperature = 1002
+fitted_graphite_life = 16.78
+
+[balanced]
+keff = [1.0512, 0.00054]
+salt_coefficient = [-4.5177e-05, 2.2e-06]
+total_coefficient = [-7.6956e-05, 6.1e-06]
+power_peak = [2.1499, 0.021]
+fast_flux = [1.0607e+13, 1.2e+11]
+graphite_life = 22.57
+graphite_temperature = 1002
+fitted_graphite_life = 22.3
+
+[long_life]
+keff = [1.0515, 0.00064]
+salt_coefficient = [-4.9723e-05, 4.3e-06]
+total_coefficient = [-8.821e-05, 2.3e-06]
+power_peak = [2.315, 0.022]
+fast_flux = [1.1765e+13, 1.2e+11]
+graphite_life = 29.88
+graphite_temperature = 1003
+fitted_graphite_life = 30.07

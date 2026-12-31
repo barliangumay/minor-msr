@@ -1,0 +1,70 @@
+name = "MSRE fuel salt, LiF-BeF2-ZrF4-UF4 (65-29.1-5-0.9 mol%)"
+
+[sources]
+ORNL-4865 = "Compere et al., Fission Product Behavior in the Molten Salt Reactor Experiment, ORNL-4865, 1975, table 2.1, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4865.pdf"
+TM-728 = "Robertson, MSRE Design and Operations Report Part I, ORNL-TM-728, 1965, table 2.1, https://www.osti.gov/servlets/purl/4654707"
+TM-2316 = "Cantor (ed.), Physical Properties of Molten-Salt Reactor Fuel, Coolant, and Flush Salts, ORNL-TM-2316, 1968, https://www.osti.gov/servlets/purl/4492893"
+
+# WARNING: ORNL-4865 table 2.1 is titled "fuel salt", but its viscosity, heat capacity and
+# conductivity equal those of the LiF-BeF2 66-34 coolant salt (L2B) in ORNL-TM-2316.
+# Only density and liquidus temperature are therefore taken from that table.
+# The composition above is from TM-728 table 2.1 (p. 8).
+# uncertainty is relative (0.01 = 1%), except liquidus, which is in K.
+# T_min/T_max: chosen by MINOR (500 to 700 C); the sources state no validity range.
+
+[liquidus]
+value = 707.15          # 434 C
+unit = "K"
+uncertainty = 3.0
+source = "ORNL-4865, p. 8"
+
+[heat_of_fusion]
+# SUBSTITUTE: TM-2316 lists no value for this salt. That of the flush salt LiF-BeF2 66-34,
+# measured 107 +- 3 cal/g, taken per mole (33.1 g/mol against 41.7 g/mol here): 84.9 cal/g.
+value = 355.0e3
+unit = "J/kg"
+uncertainty = 0.25      # assumed by MINOR for the substitution
+source = "TM-2316, p. 25"
+
+[density]
+# rho [g/cm^3] = 2.575 - 5.13e-4 * T[C]
+form = "linear"         # a + b*T
+a = 2715.14             # 2575 + 0.513 * 273.15
+b = -0.513
+unit = "kg/m^3"
+T_min = 773.15
+T_max = 973.15
+uncertainty = 0.01
+source = "ORNL-4865, p. 8"
+
+[viscosity]
+# Value at 1200 F: 20 lb/(ft h), TM-728. The temperature dependence (3755 K) is BORROWED from
+# the coolant salt (TM-2316 p. 8), a substitute until a fuel salt correlation exists.
+form = "arrhenius"      # a * exp(b/T)
+a = 1.408366e-04
+b = 3755.0
+unit = "Pa s"
+T_min = 773.15
+T_max = 973.15
+uncertainty = "not_reported"
+source = "TM-728, p. 8"
+
+[heat_capacity]
+form = "constant"
+a = 1967.8              # 0.47 Btu/(lb F)
+unit = "J/(kg K)"
+T_min = 773.15
+T_max = 973.15
+uncertainty = "not_reported"
+source = "TM-728, p. 8"
+
+[conductivity]
+# SUBSTITUTE value from the coolant salt. TM-728 gives 3.2 Btu/(h ft F) = 5.5 W/(m K), far
+# above the TM-2316 estimates for fluoride fuel salts (0.7 to 1.1), so it is not used.
+form = "constant"
+a = 1.0                 # 0.010 W/(cm C)
+unit = "W/(m K)"
+T_min = 773.15
+T_max = 973.15
+uncertainty = 0.25      # TM-2316 uncertainty for fuel salt conductivity
+source = "TM-2316, p. 11"

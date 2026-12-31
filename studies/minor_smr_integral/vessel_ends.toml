@@ -1,0 +1,92 @@
+# Written by vessel_ends.py. m, kg, K, Pa, m^2.
+
+[head.depth_25_percent.at_978_K]
+crown = 5.971
+bend_factor = 1.3563
+needed = 0.082024
+
+[head.depth_25_percent.at_850_K]
+crown = 5.971
+bend_factor = 1.3563
+needed = 0.022619
+
+[head.depth_40_percent.at_978_K]
+crown = 4.0743
+bend_factor = 1.3563
+needed = 0.056922
+
+[head.depth_40_percent.at_850_K]
+crown = 4.0743
+bend_factor = 1.3563
+needed = 0.016387
+
+[head.depth_50_percent.at_978_K]
+crown = 3.5124
+bend_factor = 1.3563
+needed = 0.049485
+
+[head.depth_50_percent.at_850_K]
+crown = 3.5124
+bend_factor = 1.3563
+needed = 0.014541
+
+[head_after_a_drain]
+crown = 5.971
+bend_factor = 1.3563
+needed = 0.028157
+pressure = 1.5106e+05
+
+[cover]
+needed = 0.062741
+weight_as_pressure = 37954
+
+[edge.salt_level]
+bending = 8.7063e+07
+hoop = 6.5144e+07
+equivalent = 1.0247e+08
+three_times_allowed = 3.3174e+08
+settles_in = 0.10529
+
+[edge.under_the_flange]
+bending = 1.1968e+08
+hoop = 7.1749e+07
+equivalent = 1.4088e+08
+three_times_allowed = 3.7232e+08
+settles_in = 0.10529
+
+[edge.salt_level_wall_40_mm]
+bending = 8.0969e+07
+hoop = 5.5259e+07
+equivalent = 9.2507e+07
+
+[flange]
+hanging = 6.8006e+05
+stress = 1.0109e+07
+allowed = 1.2411e+08
+
+[opening]
+lost = 0.012304
+spare = 0.00014644
+to_add = 0.012157
+head_wall = 0.083
+
+[wall_59_mm]
+load = 2.1137e+07
+allowed_long = 5.4921e+07
+allowed_hot = 2.0512e+07
+share_30_years_890_K = 0.00022901
+share_100_h_978_K = 4.3298e-05
+
+[wall_51_mm]
+load = 2.4748e+07
+allowed_long = 5.4921e+07
+allowed_hot = 2.0512e+07
+share_30_years_890_K = 0.00045213
+share_100_h_978_K = 8.0428e-05
+
+[wall_40_mm]
+load = 3.1937e+07
+allowed_long = 5.4921e+07
+allowed_hot = 2.0512e+07
+share_30_years_890_K = 0.0014843
+share_100_h_978_K = 0.00023736

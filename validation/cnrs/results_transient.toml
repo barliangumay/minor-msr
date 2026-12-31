@@ -1,0 +1,8 @@
+# Written by run_transient.py: 100 x 100 cells, 200 steps per period.
+# distance: at each frequency, [MINOR to the mean of the codes, farthest code],
+# relative to the mean. phase in degrees.
+frequency_Hz = [0.0125, 0.025, 0.05, 0.1, 0.2, 0.4, 0.8]
+gain = [0.8554, 0.8285, 0.7414, 0.5130, 0.2809, 0.1351, 0.0653]
+gain_distance = [[5.029e-03, 8.937e-03], [7.957e-03, 8.561e-03], [6.700e-03, 1.074e-02], [3.911e-03, 1.540e-02], [4.197e-03, 2.133e-02], [6.403e-03, 2.941e-02], [9.349e-03, 3.606e-02]]
+phase_shift = [-11.2454, -19.5840, -36.7059, -58.5578, -76.9761, -85.7963, -88.7611]
+phase_shift_distance = [[1.119e-01, 1.373e-01], [8.179e-02, 1.051e-01], [6.192e-03, 7.155e-02], [3.753e-03, 4.727e-02], [9.040e-03, 2.937e-02], [5.798e-03, 3.820e-02], [4.474e-03, 1.514e-02]]

@@ -1,0 +1,7 @@
+# Written by run.py. Xe-135 poison fraction in percent at 7.5 MW.
+no_bubbles = 1.430
+stripping_10 = [0.749, 0.552, 0.458]  # void 0.1, 0.2, 0.3 %
+stripping_50 = [0.370, 0.228, 0.173]  # void 0.1, 0.2, 0.3 %
+stripping_100 = [0.292, 0.171, 0.125]  # void 0.1, 0.2, 0.3 %
+figure_21 = [1.430, 0.498, 0.368, 0.288]
+figure_21_report_graphite = [1.289, 0.431, 0.327, 0.265]

@@ -1,0 +1,44 @@
+# Written by groove_salt.py. m^3, Pa, m, kg. Shares of the value before.
+salt = 0.51695
+loss = 31063
+fuel = 23.945
+fuel_before = 23.428
+outside = 6.4335
+longer_round = 0.022065
+pump_head = 33.306
+pump_head_before = 31.888
+first_load = 0.022065
+fed_more = 25.494
+fed_more_share = 0.0019771
+limits = 28
+limits_met = 28
+
+[checks]  # value now, value before, limit
+tube_drop = [5.7027e+05, 5.7027e+05, 8.756e+05]
+coolant_drop = [1.2666e+05, 1.2666e+05, 7.929e+05]
+pump_head = [33.306, 31.888, 45.72]
+riser_speed = [4.8902, 4.8902, 5.86]
+return_speed = [5.094, 5.094, 5.86]
+wall_needed = [0.058379, 0.058379, 0.059]
+wall_stress = [1.5051e+07, 1.5041e+07, 2.413e+07]
+graphite_without_power = [1004.7, 1005.1, 1023.1]
+concrete_warm = [316.16, 316.16, 338.7]
+concrete_wall = [2.0793, 2.0793, 2.2]
+concrete_deck = [1.7659, 1.7659, 1.9]
+tank_fits = [2.4969, 2.4801, 3.3439]
+tank_temperature = [973.73, 974.21, 1033]
+air_passage = [2.8452, 2.8452, 5.28]
+drain_time = [275.11, 269.17, 600]
+gap_speed = [1.9615, 1.9615, 2.59]
+plate_needed = [0.038787, 0.038787, 0.05]
+support_stress = [1.8169e+07, 1.8169e+07, 2.413e+07]
+graphite_without_power_one_cooler_lost = [1007, 1007.3, 1023.1]
+concrete_warm_one_cooler_lost = [326.09, 326.09, 338.7]
+tank_temperature_one_cooler_lost = [974.89, 975.44, 1033]
+lower_head = [0.082024, 0.082024, 0.083]
+wave_in_the_tank = [0.40502, 0.40321, 0.42353]
+held_graphite_in_the_earthquake = [2.362e+07, 2.362e+07, 2.413e+07]
+vessel_in_the_earthquake = [2.3301e+07, 2.3244e+07, 1.4559e+08]
+way_of_the_foot = [0.0019327, 0.0019275, 0.05]
+module_in_the_earthquake = [6.6652e+07, 6.6652e+07, 1.4559e+08]
+core_covered_after_a_vessel_leak = [2.2925, 2.2925, 2.4005]

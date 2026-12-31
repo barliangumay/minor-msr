@@ -1,0 +1,131 @@
+# MSRE fuel loop as a line, in flow order from the core inlet. SI units are in the key names.
+# fission_fraction: share of all fissions that happen in the part (ORNL-TM-730, table 3.3, fuel C;
+# rise_m: height gained along the flow, from the INL SAM model of the MSRE. No key: level.
+# Elhareef calls the heads plenums). Parts without the key have none.
+name = "MSRE"
+
+# 1200 gpm at 48.5 ft of salt (ORNL-TM-728)
+[pump]
+head_m = 14.78
+uncertainty = "not_reported"  # quoted as 48.5 and 49 ft
+source = "TM-728"
+
+# How the head is lost at 1200 gpm. The rest of the pump head (bends, distributor pipe) has a
+# constant loss coefficient.
+[[losses]]
+name = "reactor_vessel"  # 9.2 ft on the full scale model, as the flow squared from 200 gpm up
+head_m = 2.80
+law = "constant"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.3.3.3"
+
+[[losses]]
+name = "heat_exchanger_bundle"  # 22 psi estimated for the shell side
+head_m = 6.90
+law = "tube_bank"
+# table 5.9: 1/2 in. tubes, 0.775 in. triangular pitch, 12 in. baffle pitch, 16 in. shell;
+# flow area between the tubes at the middle of the shell 0.044 m^2
+reynolds = 5900
+pitch_ratio = 1.55
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.5.2.1"
+
+[[losses]]
+name = "heat_exchanger_ends"  # 25 to 30 psi measured for the exchanger, less the bundle
+head_m = 1.72
+law = "constant"
+uncertainty = "not_reported"
+source = "TM-728, sec. 5.5.2.2"
+
+[[losses]]
+name = "pipes"  # Blasius friction of the 8.99 m of 5 in. sched-40 pipe (inside 0.1282 m)
+head_m = 1.83
+law = "pipe"
+reynolds = 2.0e5
+uncertainty = "not_reported"
+source = "TM-728, sec. 2"
+
+[sources]
+TM-728 = "Robertson, MSRE Design and Operations Report Part I Description of Reactor Design, ORNL-TM-728, 1965, https://www.osti.gov/biblio/4654707"
+VTB = "Idaho National Laboratory, Virtual Test Bed, SAM model of the MSRE primary loop, https://github.com/idaholab/virtual_test_bed/blob/main/msr/msre/steady_state/msre_loop_1d.i"
+TM-730 = "Haubenreich et al., MSRE Design and Operations Report Part III, Nuclear Analysis, ORNL-TM-730, 1964, https://www.osti.gov/servlets/purl/4114686"
+ELHAREEF = "Elhareef et al., A Reactor Transient Benchmark for MSRE Pump Transient Tests, Nucl. Sci. Eng. 199 (2025), https://www.osti.gov/pages/servlets/purl/17010327"
+
+[[parts]]
+name = "core"
+rise_m = 1.7272
+fission_fraction = 0.891
+length_m = 1.67
+volume_m3 = 0.7086
+uncertainty = "not_reported"
+source = "ELHAREEF, table IV"
+
+[[parts]]
+name = "upper_plenum"
+rise_m = 0.4346
+fission_fraction = 0.056
+length_m = 0.35
+volume_m3 = 0.2973
+uncertainty = "not_reported"
+source = "ELHAREEF, table IV"
+
+[[parts]]
+name = "line_100_horizontal"
+length_m = 1.83
+volume_m3 = 0.0236
+uncertainty = "not_reported"
+source = "ELHAREEF, table IV"
+
+[[parts]]
+name = "line_100_vertical"
+rise_m = 0.8128
+length_m = 0.81
+volume_m3 = 0.0365
+uncertainty = "not_reported"
+source = "ELHAREEF, table IV"
+
+[[parts]]
+name = "pump"
+length_m = 0.57
+volume_m3 = 0.0255
+uncertainty = "not_reported"
+source = "ELHAREEF, table IV"
+
+[[parts]]
+name = "line_101"
+length_m = 1.7
+volume_m3 = 0.022
+uncertainty = "not_reported"
+source = "ELHAREEF, table IV"
+
+[[parts]]
+name = "heat_exchanger"
+length_m = 2.44
+volume_m3 = 0.1729
+uncertainty = "not_reported"
+source = "ELHAREEF, table IV"
+
+[[parts]]
+name = "line_102"
+rise_m = -1.2474
+length_m = 4.65
+volume_m3 = 0.06
+uncertainty = "not_reported"
+source = "ELHAREEF, table IV"
+
+[[parts]]
+name = "downcomer"
+rise_m = -1.7272
+fission_fraction = 0.029
+length_m = 6.28
+volume_m3 = 0.2751
+uncertainty = "not_reported"
+source = "ELHAREEF, table IV"
+
+[[parts]]
+name = "lower_plenum"
+fission_fraction = 0.024
+length_m = 0.34
+volume_m3 = 0.2834
+uncertainty = "not_reported"
+source = "ELHAREEF, table IV"

@@ -1,0 +1,128 @@
+# Written by scheme.py: atoms over those with infinitely short steps, and the change of
+# keff in pcm that all differences in the salt together make.
+
+[[step]]
+year = 0.05
+midpoint_fissions = 1.0012
+run_keff_pcm = 2
+run_U235 = 1.0000
+run_U238 = 1.0000
+run_Pu239 = 1.0001
+run_Pu241 = 1.0052
+run_Sm149 = 0.9946
+run_Cs137 = 1.0006
+midpoint_keff_pcm = 2
+midpoint_U235 = 1.0000
+midpoint_U238 = 1.0000
+midpoint_Pu239 = 1.0007
+midpoint_Pu241 = 1.0060
+midpoint_Sm149 = 0.9951
+midpoint_Cs137 = 1.0013
+
+[[step]]
+year = 0.15
+midpoint_fissions = 1.0000
+run_keff_pcm = -16
+run_U235 = 0.9999
+run_U238 = 1.0000
+run_Pu239 = 0.9966
+run_Pu241 = 0.9991
+run_Sm149 = 0.9947
+run_Cs137 = 1.0011
+midpoint_keff_pcm = -2
+midpoint_U235 = 1.0000
+midpoint_U238 = 1.0000
+midpoint_Pu239 = 0.9995
+midpoint_Pu241 = 1.0003
+midpoint_Sm149 = 0.9962
+midpoint_Cs137 = 1.0005
+
+[[step]]
+year = 0.3
+midpoint_fissions = 1.0013
+run_keff_pcm = -42
+run_U235 = 0.9998
+run_U238 = 1.0000
+run_Pu239 = 0.9935
+run_Pu241 = 0.9973
+run_Sm149 = 0.9910
+run_Cs137 = 1.0011
+midpoint_keff_pcm = -17
+midpoint_U235 = 0.9999
+midpoint_U238 = 1.0000
+midpoint_Pu239 = 0.9979
+midpoint_Pu241 = 0.9995
+midpoint_Sm149 = 0.9932
+midpoint_Cs137 = 1.0011
+
+[[step]]
+year = 0.6
+midpoint_fissions = 1.0051
+run_keff_pcm = -100
+run_U235 = 0.9994
+run_U238 = 1.0001
+run_Pu239 = 0.9883
+run_Pu241 = 0.9911
+run_Sm149 = 0.9829
+run_Cs137 = 1.0012
+midpoint_keff_pcm = -90
+midpoint_U235 = 0.9990
+midpoint_U238 = 1.0000
+midpoint_Pu239 = 0.9938
+midpoint_Pu241 = 0.9989
+midpoint_Sm149 = 0.9881
+midpoint_Cs137 = 1.0034
+
+[[step]]
+year = 1
+midpoint_fissions = 1.0116
+run_keff_pcm = -135
+run_U235 = 0.9989
+run_U238 = 1.0002
+run_Pu239 = 0.9835
+run_Pu241 = 0.9861
+run_Sm149 = 0.9699
+run_Cs137 = 1.0008
+midpoint_keff_pcm = -212
+midpoint_U235 = 0.9968
+midpoint_U238 = 1.0000
+midpoint_Pu239 = 0.9873
+midpoint_Pu241 = 0.9975
+midpoint_Sm149 = 0.9776
+midpoint_Cs137 = 1.0070
+
+[[step]]
+year = 1.5
+midpoint_fissions = 1.0126
+run_keff_pcm = -145
+run_U235 = 0.9982
+run_U238 = 1.0003
+run_Pu239 = 0.9813
+run_Pu241 = 0.9854
+run_Sm149 = 0.9652
+run_Cs137 = 1.0004
+midpoint_keff_pcm = -286
+midpoint_U235 = 0.9946
+midpoint_U238 = 0.9999
+midpoint_Pu239 = 0.9839
+midpoint_Pu241 = 0.9976
+midpoint_Sm149 = 0.9738
+midpoint_Cs137 = 1.0090
+
+[[step]]
+year = 2.2
+midpoint_fissions = 1.0205
+run_keff_pcm = -252
+run_U235 = 0.9975
+run_U238 = 1.0004
+run_Pu239 = 0.9779
+run_Pu241 = 0.9664
+run_Sm149 = 0.9392
+run_Cs137 = 1.0000
+midpoint_keff_pcm = -430
+midpoint_U235 = 0.9915
+midpoint_U238 = 0.9998
+midpoint_Pu239 = 0.9774
+midpoint_Pu241 = 0.9901
+midpoint_Sm149 = 0.9562
+midpoint_Cs137 = 1.0130

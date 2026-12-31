@@ -1,0 +1,73 @@
+name = "Fluoroborate coolant salt, NaBF4-NaF (92-8 mol%)"
+
+[sources]
+TM-2316 = "Cantor (ed.), Physical Properties of Molten-Salt Reactor Fuel, Coolant, and Flush Salts, ORNL-TM-2316, 1968, https://www.osti.gov/servlets/purl/4492893"
+TM-5325 = "Kelmers et al., Evaluation of Alternate Secondary (and Tertiary) Coolants for the Molten-Salt Breeder Reactor, ORNL/TM-5325, 1976, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-5325.pdf"
+
+# Viscosity and conductivity are the measured values of TM-5325. TM-2316 only estimated them:
+# 0.04 exp(3000/T) cP and 0.52 W/(m K), each to 50 %.
+# uncertainty is relative (0.01 = 1%), except liquidus, which is in K.
+# T_min: liquidus. T_max: 700 C, chosen by MINOR; the report states no range for most values.
+
+[liquidus]
+value = 658.15
+unit = "K"
+uncertainty = 1.0
+source = "TM-2316, p. 18"
+
+[heat_of_fusion]
+value = 129.7e3          # 31 cal/g
+unit = "J/kg"
+uncertainty = 0.03       # +- 1 cal/g; the second digit is hard to read in the scan
+source = "TM-2316, p. 25"
+
+[density]
+# rho [g/cm^3] = 2.27 - 7.4e-4 * T[C]
+form = "linear"
+a = 2472.131             # 2270 + 0.74 * 273.15
+b = -0.74
+unit = "kg/m^3"
+T_min = 658.15
+T_max = 973.15
+uncertainty = 0.05
+source = "TM-2316, p. 28"
+
+[viscosity]
+# through 1.91 cP at 454 C and 1.07 cP at 621 C
+form = "arrhenius"
+a = 8.58328e-05
+b = 2256.0
+unit = "Pa s"
+T_min = 658.15
+T_max = 973.15
+uncertainty = "not_reported"
+source = "TM-5325, table 1.1"
+
+[heat_capacity]
+form = "constant"
+a = 1506.2               # 0.360 cal/(g K)
+unit = "J/(kg K)"
+T_min = 658.15
+T_max = 973.15
+uncertainty = 0.02
+source = "TM-2316, p. 22"
+
+[conductivity]
+form = "constant"
+a = 0.4
+unit = "W/(m K)"
+T_min = 658.15
+T_max = 973.15
+uncertainty = "not_reported"
+source = "TM-5325, table 1.1"
+
+[vapor_pressure]
+# BF3 above the melt: log10 P [torr] = 9.024 - 5920/T, 400 to 700 C
+form = "antoine"
+a = 11.1489              # 9.024 + log10(133.322), torr to Pa
+b = 5920.0
+unit = "Pa"
+T_min = 673.15
+T_max = 973.15
+uncertainty = 0.1
+source = "TM-2316, p. 33"

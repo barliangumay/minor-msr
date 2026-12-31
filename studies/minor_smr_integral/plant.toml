@@ -1,0 +1,78 @@
+# Written by plant.py. K, s, kg/s. The steam starts to fall 10 s after the pumps stop unless named.
+[all_pumps_full_steam]
+core_inlet = 841.92
+core_outlet = 938.75
+flow = 1374.9
+lowest_fuel = 683.56
+above_liquidus = -23.589
+highest_fuel = 999.68
+freezes_at = 61.5
+final_flow_share = 0.022752
+final_flow_stopped_pump = 10.427
+final_power_MW = 22.444
+[all_pumps]
+core_inlet = 841.92
+core_outlet = 938.75
+flow = 1374.9
+lowest_fuel = 748.62
+above_liquidus = 41.474
+highest_fuel = 999.67
+freezes_at = inf
+final_flow_share = 0.027418
+final_flow_stopped_pump = 12.565
+final_power_MW = 22.635
+[all_pumps_fast_coast]
+core_inlet = 841.92
+core_outlet = 938.75
+flow = 1374.9
+lowest_fuel = 726.87
+above_liquidus = 19.72
+highest_fuel = 998.45
+freezes_at = inf
+final_flow_share = 0.025181
+final_flow_stopped_pump = 11.54
+final_power_MW = 19.626
+[all_pumps_fast_coast_steam_10_s_late]
+core_inlet = 841.92
+core_outlet = 938.75
+flow = 1374.9
+lowest_fuel = 709.61
+above_liquidus = 2.46
+highest_fuel = 998.45
+freezes_at = inf
+final_flow_share = 0.023956
+final_flow_stopped_pump = 10.979
+final_power_MW = 19.571
+[all_pumps_steam_30_s_late]
+core_inlet = 841.92
+core_outlet = 938.75
+flow = 1374.9
+lowest_fuel = 707.15
+above_liquidus = 0
+highest_fuel = 999.68
+freezes_at = 65
+final_flow_share = 0.024561
+final_flow_stopped_pump = 11.256
+final_power_MW = 22.47
+[one_pump]
+core_inlet = 841.92
+core_outlet = 938.75
+flow = 1374.9
+lowest_fuel = 831.21
+above_liquidus = 124.06
+highest_fuel = 950.71
+freezes_at = inf
+final_flow_share = 0.86495
+final_flow_stopped_pump = -124.59
+final_power_MW = 270
+[one_pump_valve_stuck_open]
+core_inlet = 841.92
+core_outlet = 938.75
+flow = 1374.9
+lowest_fuel = 823.98
+above_liquidus = 116.83
+highest_fuel = 961.9
+freezes_at = inf
+final_flow_share = 0.72337
+final_flow_stopped_pump = -564
+final_power_MW = 259.24

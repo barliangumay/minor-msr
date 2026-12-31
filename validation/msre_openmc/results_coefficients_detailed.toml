@@ -1,0 +1,6 @@
+# Written by coefficients_detailed.py: [mean, standard error between seeds]
+seeds = [1, 2, 3, 4, 5]
+keff = [1.0276, 0.00014]
+fuel_temperature_coefficient_per_K = [-7.0986e-05, 1.9e-06]
+graphite_temperature_coefficient_per_K = [-5.1411e-05, 1.2e-06]
+isothermal_coefficient_per_K = [-0.0001224, 3.1e-06]

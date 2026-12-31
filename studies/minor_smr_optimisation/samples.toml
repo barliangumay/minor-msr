@@ -1,0 +1,2313 @@
+# Written by sample.py. Lengths in cm, coefficients in 1/K.
+
+[[core]]
+stage = "first"
+number = 1
+salt_fraction = 0.26929
+diameter = 413.309
+pitch = 15.4859
+enrichment = 0.111531
+keff = 1.33961
+keff_sigma = 0.00202598
+salt_coefficient = -3.0939e-05
+salt_coefficient_sigma = 7.68353e-06
+total_coefficient = -4.4221e-05
+total_coefficient_sigma = 7.62242e-06
+power_peak = 2.2435
+power_radial = 1.6576
+fast_flux = 8.5387e+12
+
+[[core]]
+stage = "first"
+number = 2
+salt_fraction = 0.187305
+diameter = 277.45
+pitch = 8.44505
+enrichment = 0.165673
+keff = 1.36215
+keff_sigma = 0.00190226
+salt_coefficient = -1.80622e-05
+salt_coefficient_sigma = 6.96928e-06
+total_coefficient = -4.24477e-05
+total_coefficient_sigma = 6.797e-06
+power_peak = 1.91703
+power_radial = 1.48704
+fast_flux = 7.38539e+12
+
+[[core]]
+stage = "first"
+number = 0
+salt_fraction = 0.118944
+diameter = 362.828
+pitch = 8.2978
+enrichment = 0.0227335
+keff = 0.548721
+keff_sigma = 0.0013041
+salt_coefficient = -0.000185332
+salt_coefficient_sigma = 3.04684e-05
+total_coefficient = -0.000374515
+total_coefficient_sigma = 2.99915e-05
+power_peak = 2.24792
+power_radial = 1.69101
+fast_flux = 2.21061e+13
+
+[[core]]
+stage = "first"
+number = 4
+salt_fraction = 0.277304
+diameter = 599.935
+pitch = 13.5273
+enrichment = 0.0454945
+keff = 1.04591
+keff_sigma = 0.00171222
+salt_coefficient = -4.88102e-05
+salt_coefficient_sigma = 1.16496e-05
+total_coefficient = -6.97021e-05
+total_coefficient_sigma = 1.09237e-05
+power_peak = 2.37388
+power_radial = 1.74698
+fast_flux = 1.1568e+13
+
+[[core]]
+stage = "first"
+number = 3
+salt_fraction = 0.112675
+diameter = 378.896
+pitch = 11.2821
+enrichment = 0.0194175
+keff = 0.489562
+keff_sigma = 0.000910118
+salt_coefficient = -0.000314924
+salt_coefficient_sigma = 2.79636e-05
+total_coefficient = -0.000505915
+total_coefficient_sigma = 3.07078e-05
+power_peak = 2.32281
+power_radial = 1.73398
+fast_flux = 2.53003e+13
+
+[[core]]
+stage = "first"
+number = 6
+salt_fraction = 0.266184
+diameter = 340.888
+pitch = 12.6776
+enrichment = 0.142423
+keff = 1.37485
+keff_sigma = 0.00248065
+salt_coefficient = -2.52743e-05
+salt_coefficient_sigma = 8.35646e-06
+total_coefficient = -3.85217e-05
+total_coefficient_sigma = 8.15898e-06
+power_peak = 2.06571
+power_radial = 1.53258
+fast_flux = 7.72589e+12
+
+[[core]]
+stage = "first"
+number = 8
+salt_fraction = 0.256255
+diameter = 529.894
+pitch = 4.10762
+enrichment = 0.188393
+keff = 1.47245
+keff_sigma = 0.0017713
+salt_coefficient = -1.9701e-05
+salt_coefficient_sigma = 5.97929e-06
+total_coefficient = -2.97597e-05
+total_coefficient_sigma = 5.62701e-06
+power_peak = 2.29527
+power_radial = 1.73414
+fast_flux = 8.11446e+12
+
+[[core]]
+stage = "first"
+number = 7
+salt_fraction = 0.219538
+diameter = 242.453
+pitch = 14.9941
+enrichment = 0.0932873
+keff = 1.15223
+keff_sigma = 0.0019367
+salt_coefficient = -7.99503e-05
+salt_coefficient_sigma = 1.0622e-05
+total_coefficient = -0.000107225
+total_coefficient_sigma = 1.05822e-05
+power_peak = 1.73307
+power_radial = 1.37986
+fast_flux = 8.44126e+12
+
+[[core]]
+stage = "first"
+number = 5
+salt_fraction = 0.0802718
+diameter = 387.546
+pitch = 5.83731
+enrichment = 0.0520029
+keff = 0.818956
+keff_sigma = 0.00121232
+salt_coefficient = -0.000134271
+salt_coefficient_sigma = 1.45365e-05
+total_coefficient = -0.000240657
+total_coefficient_sigma = 1.42569e-05
+power_peak = 2.29862
+power_radial = 1.71468
+fast_flux = 1.50679e+13
+
+[[core]]
+stage = "first"
+number = 11
+salt_fraction = 0.220024
+diameter = 300.093
+pitch = 11.1259
+enrichment = 0.0857868
+keff = 1.17281
+keff_sigma = 0.00172048
+salt_coefficient = -2.76128e-05
+salt_coefficient_sigma = 8.92618e-06
+total_coefficient = -6.44274e-05
+total_coefficient_sigma = 9.49557e-06
+power_peak = 1.93871
+power_radial = 1.543
+fast_flux = 8.71062e+12
+
+[[core]]
+stage = "first"
+number = 9
+salt_fraction = 0.114906
+diameter = 296.564
+pitch = 14.8245
+enrichment = 0.0182252
+keff = 0.424344
+keff_sigma = 0.00111766
+salt_coefficient = -0.000339643
+salt_coefficient_sigma = 3.76904e-05
+total_coefficient = -0.000641879
+total_coefficient_sigma = 4.35053e-05
+power_peak = 2.14596
+power_radial = 1.64651
+fast_flux = 2.70868e+13
+
+[[core]]
+stage = "first"
+number = 10
+salt_fraction = 0.12758
+diameter = 552.799
+pitch = 10.7249
+enrichment = 0.0217795
+keff = 0.611766
+keff_sigma = 0.000977332
+salt_coefficient = -0.000154287
+salt_coefficient_sigma = 2.17257e-05
+total_coefficient = -0.000211412
+total_coefficient_sigma = 2.19416e-05
+power_peak = 2.32177
+power_radial = 1.7331
+fast_flux = 1.97593e+13
+
+[[core]]
+stage = "first"
+number = 12
+salt_fraction = 0.272152
+diameter = 397.187
+pitch = 6.67757
+enrichment = 0.101145
+keff = 1.27475
+keff_sigma = 0.00162957
+salt_coefficient = -2.09077e-05
+salt_coefficient_sigma = 7.53267e-06
+total_coefficient = -5.50966e-05
+total_coefficient_sigma = 8.5744e-06
+power_peak = 2.02866
+power_radial = 1.54113
+fast_flux = 8.49372e+12
+
+[[core]]
+stage = "first"
+number = 14
+salt_fraction = 0.236119
+diameter = 290.475
+pitch = 4.21286
+enrichment = 0.0611685
+keff = 1.0137
+keff_sigma = 0.00189111
+salt_coefficient = -3.02322e-05
+salt_coefficient_sigma = 1.27961e-05
+total_coefficient = -9.88734e-05
+total_coefficient_sigma = 1.35446e-05
+power_peak = 1.94046
+power_radial = 1.53768
+fast_flux = 9.834e+12
+
+[[core]]
+stage = "first"
+number = 13
+salt_fraction = 0.2824
+diameter = 444.287
+pitch = 5.19437
+enrichment = 0.0335843
+keff = 0.853852
+keff_sigma = 0.00174001
+salt_coefficient = -4.97521e-05
+salt_coefficient_sigma = 1.66546e-05
+total_coefficient = -7.78336e-05
+total_coefficient_sigma = 1.63811e-05
+power_peak = 2.1636
+power_radial = 1.64062
+fast_flux = 1.29179e+13
+
+[[core]]
+stage = "first"
+number = 15
+salt_fraction = 0.287606
+diameter = 320.823
+pitch = 10.9251
+enrichment = 0.0346567
+keff = 0.837982
+keff_sigma = 0.00140258
+salt_coefficient = -8.92844e-05
+salt_coefficient_sigma = 1.69743e-05
+total_coefficient = -0.00016791
+total_coefficient_sigma = 1.4785e-05
+power_peak = 2.05934
+power_radial = 1.59004
+fast_flux = 1.27194e+13
+
+[[core]]
+stage = "first"
+number = 17
+salt_fraction = 0.205464
+diameter = 456.718
+pitch = 6.4165
+enrichment = 0.143909
+keff = 1.41882
+keff_sigma = 0.00195675
+salt_coefficient = -2.7095e-05
+salt_coefficient_sigma = 7.00014e-06
+total_coefficient = -4.21183e-05
+total_coefficient_sigma = 6.49894e-06
+power_peak = 2.2246
+power_radial = 1.68287
+fast_flux = 8.25884e+12
+
+[[core]]
+stage = "first"
+number = 16
+salt_fraction = 0.134051
+diameter = 585.793
+pitch = 5.5929
+enrichment = 0.0663534
+keff = 1.12774
+keff_sigma = 0.00174046
+salt_coefficient = -5.77182e-05
+salt_coefficient_sigma = 1.07724e-05
+total_coefficient = -9.44176e-05
+total_coefficient_sigma = 9.31146e-06
+power_peak = 2.53932
+power_radial = 1.8201
+fast_flux = 1.2075e+13
+
+[[core]]
+stage = "first"
+number = 18
+salt_fraction = 0.0726835
+diameter = 410.583
+pitch = 14.0707
+enrichment = 0.0706255
+keff = 0.946289
+keff_sigma = 0.00172588
+salt_coefficient = -0.000106534
+salt_coefficient_sigma = 1.35917e-05
+total_coefficient = -0.000170369
+total_coefficient_sigma = 1.37833e-05
+power_peak = 2.40618
+power_radial = 1.75683
+fast_flux = 1.37432e+13
+
+[[core]]
+stage = "first"
+number = 19
+salt_fraction = 0.246546
+diameter = 588.982
+pitch = 15.596
+enrichment = 0.0762606
+keff = 1.25501
+keff_sigma = 0.00177256
+salt_coefficient = -3.94406e-05
+salt_coefficient_sigma = 8.99031e-06
+total_coefficient = -3.80185e-05
+total_coefficient_sigma = 7.87979e-06
+power_peak = 2.49653
+power_radial = 1.83911
+fast_flux = 1.04066e+13
+
+[[core]]
+stage = "first"
+number = 22
+salt_fraction = 0.152982
+diameter = 279.234
+pitch = 11.9729
+enrichment = 0.181518
+keff = 1.38392
+keff_sigma = 0.00165322
+salt_coefficient = -2.22787e-05
+salt_coefficient_sigma = 7.79242e-06
+total_coefficient = -4.37988e-05
+total_coefficient_sigma = 6.82094e-06
+power_peak = 2.00712
+power_radial = 1.56865
+fast_flux = 7.71203e+12
+
+[[core]]
+stage = "first"
+number = 20
+salt_fraction = 0.163835
+diameter = 329.464
+pitch = 8.82778
+enrichment = 0.0415713
+keff = 0.853232
+keff_sigma = 0.00136045
+salt_coefficient = -0.000109753
+salt_coefficient_sigma = 1.46233e-05
+total_coefficient = -0.000216012
+total_coefficient_sigma = 1.54876e-05
+power_peak = 2.23042
+power_radial = 1.65074
+fast_flux = 1.37874e+13
+
+[[core]]
+stage = "first"
+number = 21
+salt_fraction = 0.178274
+diameter = 499.995
+pitch = 10.5763
+enrichment = 0.0159985
+keff = 0.533947
+keff_sigma = 0.00104617
+salt_coefficient = -0.000132793
+salt_coefficient_sigma = 2.98712e-05
+total_coefficient = -0.000236582
+total_coefficient_sigma = 2.62897e-05
+power_peak = 2.35237
+power_radial = 1.68992
+fast_flux = 2.40651e+13
+
+[[core]]
+stage = "first"
+number = 24
+salt_fraction = 0.211965
+diameter = 236.698
+pitch = 6.56426
+enrichment = 0.153005
+keff = 1.29212
+keff_sigma = 0.00186726
+salt_coefficient = -1.91091e-05
+salt_coefficient_sigma = 7.35186e-06
+total_coefficient = -4.9884e-05
+total_coefficient_sigma = 8.1382e-06
+power_peak = 1.85368
+power_radial = 1.48526
+fast_flux = 7.53101e+12
+
+[[core]]
+stage = "first"
+number = 23
+salt_fraction = 0.191409
+diameter = 204.717
+pitch = 14.5093
+enrichment = 0.02714
+keff = 0.566871
+keff_sigma = 0.00124052
+salt_coefficient = -0.000299643
+salt_coefficient_sigma = 2.61679e-05
+total_coefficient = -0.000475294
+total_coefficient_sigma = 2.87347e-05
+power_peak = 1.70807
+power_radial = 1.385
+fast_flux = 1.63101e+13
+
+[[core]]
+stage = "first"
+number = 25
+salt_fraction = 0.250082
+diameter = 360.034
+pitch = 8.59342
+enrichment = 0.116255
+keff = 1.31809
+keff_sigma = 0.00215799
+salt_coefficient = -4.53237e-05
+salt_coefficient_sigma = 7.97129e-06
+total_coefficient = -4.94165e-05
+total_coefficient_sigma = 8.73735e-06
+power_peak = 2.08534
+power_radial = 1.61218
+fast_flux = 8.33259e+12
+
+[[core]]
+stage = "first"
+number = 27
+salt_fraction = 0.226397
+diameter = 324.237
+pitch = 15.7083
+enrichment = 0.173578
+keff = 1.43082
+keff_sigma = 0.00195093
+salt_coefficient = -2.42637e-05
+salt_coefficient_sigma = 6.14435e-06
+total_coefficient = -3.80724e-05
+total_coefficient_sigma = 6.71926e-06
+power_peak = 2.08247
+power_radial = 1.59992
+fast_flux = 7.78761e+12
+
+[[core]]
+stage = "first"
+number = 26
+salt_fraction = 0.142245
+diameter = 209.057
+pitch = 8.10339
+enrichment = 0.0355523
+keff = 0.612084
+keff_sigma = 0.00114782
+salt_coefficient = -0.000232747
+salt_coefficient_sigma = 2.25293e-05
+total_coefficient = -0.0004431
+total_coefficient_sigma = 1.95669e-05
+power_peak = 1.87629
+power_radial = 1.50161
+fast_flux = 1.57978e+13
+
+[[core]]
+stage = "first"
+number = 28
+salt_fraction = 0.109423
+diameter = 520.893
+pitch = 8.89988
+enrichment = 0.0546968
+keff = 0.987315
+keff_sigma = 0.00191308
+salt_coefficient = -7.73529e-05
+salt_coefficient_sigma = 1.16159e-05
+total_coefficient = -0.00012649
+total_coefficient_sigma = 1.31426e-05
+power_peak = 2.48069
+power_radial = 1.74648
+fast_flux = 1.35733e+13
+
+[[core]]
+stage = "first"
+number = 29
+salt_fraction = 0.172952
+diameter = 416.814
+pitch = 10.1578
+enrichment = 0.0211189
+keff = 0.616439
+keff_sigma = 0.00114337
+salt_coefficient = -0.000139542
+salt_coefficient_sigma = 2.02407e-05
+total_coefficient = -0.000228583
+total_coefficient_sigma = 2.49832e-05
+power_peak = 2.42136
+power_radial = 1.75577
+fast_flux = 2.15233e+13
+
+[[core]]
+stage = "first"
+number = 30
+salt_fraction = 0.275535
+diameter = 469.149
+pitch = 9.10814
+enrichment = 0.0243859
+keff = 0.739966
+keff_sigma = 0.00131997
+salt_coefficient = -4.83544e-05
+salt_coefficient_sigma = 1.81059e-05
+total_coefficient = -0.000120954
+total_coefficient_sigma = 1.78189e-05
+power_peak = 2.30491
+power_radial = 1.69831
+fast_flux = 1.62314e+13
+
+[[core]]
+stage = "first"
+number = 31
+salt_fraction = 0.124152
+diameter = 368.733
+pitch = 11.7642
+enrichment = 0.0728218
+keff = 1.08157
+keff_sigma = 0.00150266
+salt_coefficient = -7.40966e-05
+salt_coefficient_sigma = 9.71694e-06
+total_coefficient = -0.000122101
+total_coefficient_sigma = 9.64649e-06
+power_peak = 2.17237
+power_radial = 1.63018
+fast_flux = 1.1194e+13
+
+[[core]]
+stage = "first"
+number = 32
+salt_fraction = 0.145895
+diameter = 563.762
+pitch = 9.84422
+enrichment = 0.16346
+keff = 1.48508
+keff_sigma = 0.00182563
+salt_coefficient = -1.66371e-05
+salt_coefficient_sigma = 6.39942e-06
+total_coefficient = -3.47096e-05
+total_coefficient_sigma = 5.89414e-06
+power_peak = 2.41402
+power_radial = 1.7763
+fast_flux = 8.77722e+12
+
+[[core]]
+stage = "first"
+number = 33
+salt_fraction = 0.0907056
+diameter = 256.265
+pitch = 6.17536
+enrichment = 0.194389
+keff = 1.29474
+keff_sigma = 0.00202388
+salt_coefficient = -4.24011e-05
+salt_coefficient_sigma = 8.37628e-06
+total_coefficient = -9.22803e-05
+total_coefficient_sigma = 7.93941e-06
+power_peak = 2.01839
+power_radial = 1.57899
+fast_flux = 8.4554e+12
+
+[[core]]
+stage = "first"
+number = 34
+salt_fraction = 0.156104
+diameter = 245.681
+pitch = 12.5352
+enrichment = 0.125898
+keff = 1.22414
+keff_sigma = 0.00184971
+salt_coefficient = -4.98392e-05
+salt_coefficient_sigma = 8.94426e-06
+total_coefficient = -0.000103066
+total_coefficient_sigma = 8.99343e-06
+power_peak = 1.87755
+power_radial = 1.48033
+fast_flux = 8.31115e+12
+
+[[core]]
+stage = "first"
+number = 35
+salt_fraction = 0.246876
+diameter = 508.678
+pitch = 13.1896
+enrichment = 0.0306037
+keff = 0.852562
+keff_sigma = 0.00137126
+salt_coefficient = -0.000101899
+salt_coefficient_sigma = 1.44317e-05
+total_coefficient = -0.000117116
+total_coefficient_sigma = 1.41142e-05
+power_peak = 2.44199
+power_radial = 1.75639
+fast_flux = 1.50464e+13
+
+[[core]]
+stage = "first"
+number = 36
+salt_fraction = 0.162752
+diameter = 213.265
+pitch = 11.664
+enrichment = 0.106907
+keff = 1.11362
+keff_sigma = 0.00158417
+salt_coefficient = -6.85734e-05
+salt_coefficient_sigma = 1.02595e-05
+total_coefficient = -0.000129746
+total_coefficient_sigma = 9.85607e-06
+power_peak = 1.99971
+power_radial = 1.61171
+fast_flux = 8.85941e+12
+
+[[core]]
+stage = "first"
+number = 39
+salt_fraction = 0.291056
+diameter = 232.563
+pitch = 12.8431
+enrichment = 0.0697194
+keff = 1.03923
+keff_sigma = 0.00175048
+salt_coefficient = -4.34056e-05
+salt_coefficient_sigma = 1.13813e-05
+total_coefficient = -9.56102e-05
+total_coefficient_sigma = 1.24752e-05
+power_peak = 1.91368
+power_radial = 1.56576
+fast_flux = 8.84667e+12
+
+[[core]]
+stage = "first"
+number = 37
+salt_fraction = 0.0605484
+diameter = 404.398
+pitch = 12.0005
+enrichment = 0.0288002
+keff = 0.498912
+keff_sigma = 0.00101125
+salt_coefficient = -0.000369126
+salt_coefficient_sigma = 2.97983e-05
+total_coefficient = -0.000562916
+total_coefficient_sigma = 3.0054e-05
+power_peak = 2.41806
+power_radial = 1.76552
+fast_flux = 2.73247e+13
+
+[[core]]
+stage = "first"
+number = 38
+salt_fraction = 0.137917
+diameter = 503.362
+pitch = 5.72764
+enrichment = 0.0162098
+keff = 0.494999
+keff_sigma = 0.00108513
+salt_coefficient = -0.000188009
+salt_coefficient_sigma = 3.10449e-05
+total_coefficient = -0.000300644
+total_coefficient_sigma = 3.07892e-05
+power_peak = 2.34827
+power_radial = 1.75775
+fast_flux = 2.51814e+13
+
+[[core]]
+stage = "first"
+number = 40
+salt_fraction = 0.0856378
+diameter = 576.291
+pitch = 13.44
+enrichment = 0.0396588
+keff = 0.792731
+keff_sigma = 0.00147478
+salt_coefficient = -0.000160057
+salt_coefficient_sigma = 1.56765e-05
+total_coefficient = -0.000204711
+total_coefficient_sigma = 1.57207e-05
+power_peak = 2.6612
+power_radial = 1.86404
+fast_flux = 1.84192e+13
+
+[[core]]
+stage = "first"
+number = 42
+salt_fraction = 0.241321
+diameter = 334.931
+pitch = 14.3447
+enrichment = 0.0787356
+keff = 1.17789
+keff_sigma = 0.00177198
+salt_coefficient = -4.03168e-05
+salt_coefficient_sigma = 9.68072e-06
+total_coefficient = -5.44307e-05
+total_coefficient_sigma = 8.4899e-06
+power_peak = 2.02831
+power_radial = 1.56949
+fast_flux = 8.8536e+12
+
+[[core]]
+stage = "first"
+number = 41
+salt_fraction = 0.103929
+diameter = 425.566
+pitch = 6.84109
+enrichment = 0.028326
+keff = 0.635531
+keff_sigma = 0.00116254
+salt_coefficient = -0.000174679
+salt_coefficient_sigma = 2.34365e-05
+total_coefficient = -0.00024808
+total_coefficient_sigma = 2.05526e-05
+power_peak = 2.22737
+power_radial = 1.6656
+fast_flux = 1.90158e+13
+
+[[core]]
+stage = "first"
+number = 44
+salt_fraction = 0.207542
+diameter = 434.729
+pitch = 15.0453
+enrichment = 0.0596397
+keff = 1.10705
+keff_sigma = 0.00152984
+salt_coefficient = -5.88378e-05
+salt_coefficient_sigma = 8.49618e-06
+total_coefficient = -7.85831e-05
+total_coefficient_sigma = 9.82636e-06
+power_peak = 2.29706
+power_radial = 1.6882
+fast_flux = 1.07485e+13
+
+[[core]]
+stage = "first"
+number = 43
+salt_fraction = 0.120019
+diameter = 309.904
+pitch = 5.01332
+enrichment = 0.02335
+keff = 0.524204
+keff_sigma = 0.00120047
+salt_coefficient = -0.000253553
+salt_coefficient_sigma = 2.99311e-05
+total_coefficient = -0.000430504
+total_coefficient_sigma = 3.12896e-05
+power_peak = 2.1222
+power_radial = 1.63705
+fast_flux = 2.14779e+13
+
+[[core]]
+stage = "first"
+number = 45
+salt_fraction = 0.0747373
+diameter = 444.862
+pitch = 7.59606
+enrichment = 0.0192211
+keff = 0.422964
+keff_sigma = 0.00119375
+salt_coefficient = -0.000389989
+salt_coefficient_sigma = 4.02607e-05
+total_coefficient = -0.000545866
+total_coefficient_sigma = 4.26152e-05
+power_peak = 2.3982
+power_radial = 1.79319
+fast_flux = 3.07233e+13
+
+[[core]]
+stage = "first"
+number = 46
+salt_fraction = 0.130353
+diameter = 572.016
+pitch = 4.80091
+enrichment = 0.019976
+keff = 0.578628
+keff_sigma = 0.00101287
+salt_coefficient = -0.00013447
+salt_coefficient_sigma = 2.29909e-05
+total_coefficient = -0.000299387
+total_coefficient_sigma = 2.58078e-05
+power_peak = 2.54875
+power_radial = 1.81012
+fast_flux = 2.41739e+13
+
+[[core]]
+stage = "first"
+number = 47
+salt_fraction = 0.185444
+diameter = 475.222
+pitch = 13.0445
+enrichment = 0.0150874
+keff = 0.516362
+keff_sigma = 0.00102838
+salt_coefficient = -0.000209665
+salt_coefficient_sigma = 2.79378e-05
+total_coefficient = -0.000372142
+total_coefficient_sigma = 2.87309e-05
+power_peak = 2.39365
+power_radial = 1.73971
+fast_flux = 2.55682e+13
+
+[[core]]
+stage = "first"
+number = 48
+salt_fraction = 0.157935
+diameter = 376.522
+pitch = 9.5472
+enrichment = 0.0390431
+keff = 0.84797
+keff_sigma = 0.0017236
+salt_coefficient = -0.000102269
+salt_coefficient_sigma = 1.57745e-05
+total_coefficient = -0.000171855
+total_coefficient_sigma = 1.66364e-05
+power_peak = 2.25985
+power_radial = 1.68559
+fast_flux = 1.44345e+13
+
+[[core]]
+stage = "first"
+number = 49
+salt_fraction = 0.065751
+diameter = 480.718
+pitch = 7.30408
+enrichment = 0.0911252
+keff = 1.07433
+keff_sigma = 0.00137255
+salt_coefficient = -8.39552e-05
+salt_coefficient_sigma = 9.2925e-06
+total_coefficient = -0.000119102
+total_coefficient_sigma = 9.93943e-06
+power_peak = 2.49574
+power_radial = 1.82906
+fast_flux = 1.26376e+13
+
+[[core]]
+stage = "first"
+number = 50
+salt_fraction = 0.0988462
+diameter = 392.287
+pitch = 15.9577
+enrichment = 0.0250174
+keff = 0.563688
+keff_sigma = 0.00109823
+salt_coefficient = -0.000262844
+salt_coefficient_sigma = 2.63769e-05
+total_coefficient = -0.000362707
+total_coefficient_sigma = 2.27564e-05
+power_peak = 2.29716
+power_radial = 1.76221
+fast_flux = 2.15573e+13
+
+[[core]]
+stage = "first"
+number = 51
+salt_fraction = 0.101437
+diameter = 555.744
+pitch = 7.6878
+enrichment = 0.0265636
+keff = 0.64569
+keff_sigma = 0.00131466
+salt_coefficient = -0.000148002
+salt_coefficient_sigma = 2.12137e-05
+total_coefficient = -0.000244302
+total_coefficient_sigma = 2.0939e-05
+power_peak = 2.44832
+power_radial = 1.77797
+fast_flux = 2.03879e+13
+
+[[core]]
+stage = "first"
+number = 52
+salt_fraction = 0.262891
+diameter = 217.704
+pitch = 7.96772
+enrichment = 0.0493503
+keff = 0.865427
+keff_sigma = 0.0016029
+salt_coefficient = -9.03008e-05
+salt_coefficient_sigma = 1.62534e-05
+total_coefficient = -0.000163944
+total_coefficient_sigma = 1.4666e-05
+power_peak = 1.75859
+power_radial = 1.42117
+fast_flux = 1.04841e+13
+
+[[core]]
+stage = "first"
+number = 53
+salt_fraction = 0.298774
+diameter = 353.748
+pitch = 10.4719
+enrichment = 0.13666
+keff = 1.35222
+keff_sigma = 0.00210362
+salt_coefficient = -1.3129e-05
+salt_coefficient_sigma = 7.57019e-06
+total_coefficient = -1.95251e-05
+total_coefficient_sigma = 7.60994e-06
+power_peak = 2.03604
+power_radial = 1.55294
+fast_flux = 7.70132e+12
+
+[[core]]
+stage = "first"
+number = 56
+salt_fraction = 0.0951456
+diameter = 271.956
+pitch = 13.6995
+enrichment = 0.131831
+keff = 1.17267
+keff_sigma = 0.00215449
+salt_coefficient = -5.18167e-05
+salt_coefficient_sigma = 1.00856e-05
+total_coefficient = -0.000103864
+total_coefficient_sigma = 9.98602e-06
+power_peak = 2.06019
+power_radial = 1.62313
+fast_flux = 9.21196e+12
+
+[[core]]
+stage = "first"
+number = 55
+salt_fraction = 0.194473
+diameter = 578.659
+pitch = 9.77116
+enrichment = 0.031544
+keff = 0.850787
+keff_sigma = 0.00159011
+salt_coefficient = -9.39857e-05
+salt_coefficient_sigma = 1.5922e-05
+total_coefficient = -0.000131552
+total_coefficient_sigma = 1.48992e-05
+power_peak = 2.28988
+power_radial = 1.75526
+fast_flux = 1.41944e+13
+
+[[core]]
+stage = "first"
+number = 54
+salt_fraction = 0.0793676
+diameter = 314.281
+pitch = 15.1963
+enrichment = 0.0488234
+keff = 0.731629
+keff_sigma = 0.00129538
+salt_coefficient = -0.00020428
+salt_coefficient_sigma = 1.73781e-05
+total_coefficient = -0.000331935
+total_coefficient_sigma = 1.89539e-05
+power_peak = 2.15218
+power_radial = 1.62612
+fast_flux = 1.61752e+13
+
+[[core]]
+stage = "first"
+number = 57
+salt_fraction = 0.087321
+diameter = 261.969
+pitch = 14.2072
+enrichment = 0.157752
+keff = 1.21294
+keff_sigma = 0.00149718
+salt_coefficient = -6.81969e-05
+salt_coefficient_sigma = 8.12559e-06
+total_coefficient = -9.62042e-05
+total_coefficient_sigma = 9.51542e-06
+power_peak = 2.18423
+power_radial = 1.70794
+fast_flux = 8.7593e+12
+
+[[core]]
+stage = "first"
+number = 59
+salt_fraction = 0.284144
+diameter = 511.911
+pitch = 7.08704
+enrichment = 0.120811
+keff = 1.35951
+keff_sigma = 0.0017816
+salt_coefficient = -1.19191e-05
+salt_coefficient_sigma = 7.68703e-06
+total_coefficient = -3.77977e-05
+total_coefficient_sigma = 7.46305e-06
+power_peak = 2.3693
+power_radial = 1.74282
+fast_flux = 9.03125e+12
+
+[[core]]
+stage = "first"
+number = 60
+salt_fraction = 0.29419
+diameter = 548.43
+pitch = 13.9132
+enrichment = 0.109898
+keff = 1.35546
+keff_sigma = 0.00206415
+salt_coefficient = -4.04231e-06
+salt_coefficient_sigma = 7.63197e-06
+total_coefficient = -2.00335e-05
+total_coefficient_sigma = 7.6488e-06
+power_peak = 2.22032
+power_radial = 1.72399
+fast_flux = 8.43698e+12
+
+[[core]]
+stage = "first"
+number = 58
+salt_fraction = 0.149987
+diameter = 491.724
+pitch = 12.249
+enrichment = 0.0178158
+keff = 0.552106
+keff_sigma = 0.00112411
+salt_coefficient = -0.00027505
+salt_coefficient_sigma = 2.64662e-05
+total_coefficient = -0.000330881
+total_coefficient_sigma = 2.51626e-05
+power_peak = 2.45397
+power_radial = 1.80881
+fast_flux = 2.37444e+13
+
+[[core]]
+stage = "first"
+number = 61
+salt_fraction = 0.236911
+diameter = 223.757
+pitch = 4.59019
+enrichment = 0.0993311
+keff = 1.12889
+keff_sigma = 0.00151703
+salt_coefficient = -5.43936e-05
+salt_coefficient_sigma = 9.39499e-06
+total_coefficient = -0.000106143
+total_coefficient_sigma = 1.0605e-05
+power_peak = 1.81386
+power_radial = 1.44134
+fast_flux = 8.1761e+12
+
+[[core]]
+stage = "first"
+number = 62
+salt_fraction = 0.227526
+diameter = 284.079
+pitch = 6.03553
+enrichment = 0.0437322
+keff = 0.875878
+keff_sigma = 0.0016442
+salt_coefficient = -0.000100496
+salt_coefficient_sigma = 1.40561e-05
+total_coefficient = -0.000185747
+total_coefficient_sigma = 1.65785e-05
+power_peak = 1.96021
+power_radial = 1.52183
+fast_flux = 1.18556e+13
+
+[[core]]
+stage = "first"
+number = 63
+salt_fraction = 0.175877
+diameter = 250.255
+pitch = 5.4631
+enrichment = 0.0379212
+keff = 0.740425
+keff_sigma = 0.00137659
+salt_coefficient = -0.000129595
+salt_coefficient_sigma = 1.95708e-05
+total_coefficient = -0.000273052
+total_coefficient_sigma = 1.86046e-05
+power_peak = 1.99201
+power_radial = 1.55606
+fast_flux = 1.41964e+13
+
+[[core]]
+stage = "first"
+number = 64
+salt_fraction = 0.068993
+diameter = 539.86
+pitch = 7.37964
+enrichment = 0.0582682
+keff = 0.897074
+keff_sigma = 0.00167989
+salt_coefficient = -9.01881e-05
+salt_coefficient_sigma = 1.45437e-05
+total_coefficient = -0.000171524
+total_coefficient_sigma = 1.40405e-05
+power_peak = 2.54348
+power_radial = 1.76147
+fast_flux = 1.60113e+13
+
+[[core]]
+stage = "first"
+number = 65
+salt_fraction = 0.200429
+diameter = 428.843
+pitch = 11.4854
+enrichment = 0.063029
+keff = 1.11837
+keff_sigma = 0.00179163
+salt_coefficient = -2.75581e-05
+salt_coefficient_sigma = 9.81582e-06
+total_coefficient = -6.30066e-05
+total_coefficient_sigma = 9.63969e-06
+power_peak = 2.2474
+power_radial = 1.67029
+fast_flux = 1.0436e+13
+
+[[core]]
+stage = "first"
+number = 66
+salt_fraction = 0.231254
+diameter = 347.428
+pitch = 4.41919
+enrichment = 0.0878636
+keff = 1.19729
+keff_sigma = 0.00165162
+salt_coefficient = -4.37951e-05
+salt_coefficient_sigma = 8.40782e-06
+total_coefficient = -7.82468e-05
+total_coefficient_sigma = 9.52824e-06
+power_peak = 2.03124
+power_radial = 1.61236
+fast_flux = 8.93929e+12
+
+[[core]]
+stage = "first"
+number = 67
+salt_fraction = 0.181403
+diameter = 535.839
+pitch = 10.2173
+enrichment = 0.0820269
+keff = 1.252
+keff_sigma = 0.00196913
+salt_coefficient = -2.57134e-05
+salt_coefficient_sigma = 8.66366e-06
+total_coefficient = -5.75301e-05
+total_coefficient_sigma = 8.44439e-06
+power_peak = 2.48442
+power_radial = 1.77103
+fast_flux = 1.06328e+13
+
+[[core]]
+stage = "first"
+number = 69
+salt_fraction = 0.198186
+diameter = 488.634
+pitch = 12.4142
+enrichment = 0.0461962
+keff = 1.00515
+keff_sigma = 0.00133857
+salt_coefficient = -7.06475e-05
+salt_coefficient_sigma = 1.11467e-05
+total_coefficient = -9.45549e-05
+total_coefficient_sigma = 1.15556e-05
+power_peak = 2.37029
+power_radial = 1.69526
+fast_flux = 1.26375e+13
+
+[[core]]
+stage = "first"
+number = 68
+salt_fraction = 0.168883
+diameter = 527.541
+pitch = 4.8624
+enrichment = 0.0172425
+keff = 0.552887
+keff_sigma = 0.00104458
+salt_coefficient = -0.000189867
+salt_coefficient_sigma = 2.42466e-05
+total_coefficient = -0.000215627
+total_coefficient_sigma = 2.60443e-05
+power_peak = 2.40834
+power_radial = 1.82634
+fast_flux = 2.31269e+13
+
+[[core]]
+stage = "first"
+number = 70
+salt_fraction = 0.215288
+diameter = 454.425
+pitch = 9.39605
+enrichment = 0.0321162
+keff = 0.843981
+keff_sigma = 0.00149944
+salt_coefficient = -0.000114055
+salt_coefficient_sigma = 1.53387e-05
+total_coefficient = -0.000207516
+total_coefficient_sigma = 1.53158e-05
+power_peak = 2.35643
+power_radial = 1.73453
+fast_flux = 1.47793e+13
+
+[[core]]
+stage = "first"
+number = 71
+salt_fraction = 0.259466
+diameter = 464.842
+pitch = 9.27052
+enrichment = 0.0525521
+keff = 1.06826
+keff_sigma = 0.00190702
+salt_coefficient = -5.188e-05
+salt_coefficient_sigma = 1.07439e-05
+total_coefficient = -9.40792e-05
+total_coefficient_sigma = 1.20265e-05
+power_peak = 2.39751
+power_radial = 1.76333
+fast_flux = 1.16213e+13
+
+[[core]]
+stage = "narrow"
+number = 2
+salt_fraction = 0.276526
+diameter = 252.629
+pitch = 3.11408
+enrichment = 0.128262
+keff = 1.23297
+keff_sigma = 0.00215645
+salt_coefficient = -2.79454e-05
+salt_coefficient_sigma = 9.39856e-06
+total_coefficient = -6.92038e-05
+total_coefficient_sigma = 9.50352e-06
+power_peak = 1.75263
+power_radial = 1.44493
+fast_flux = 7.32529e+12
+
+[[core]]
+stage = "narrow"
+number = 0
+salt_fraction = 0.254619
+diameter = 390.188
+pitch = 2.80779
+enrichment = 0.0607138
+keff = 1.06701
+keff_sigma = 0.00169484
+salt_coefficient = -5.816e-05
+salt_coefficient_sigma = 9.68697e-06
+total_coefficient = -8.04134e-05
+total_coefficient_sigma = 1.12744e-05
+power_peak = 2.1847
+power_radial = 1.6594
+fast_flux = 1.07325e+13
+
+[[core]]
+stage = "narrow"
+number = 1
+salt_fraction = 0.243547
+diameter = 369.534
+pitch = 3.29147
+enrichment = 0.0460943
+keff = 0.944475
+keff_sigma = 0.00202974
+salt_coefficient = -6.64536e-05
+salt_coefficient_sigma = 1.65019e-05
+total_coefficient = -0.000117411
+total_coefficient_sigma = 1.68004e-05
+power_peak = 2.08398
+power_radial = 1.64546
+fast_flux = 1.15304e+13
+
+[[core]]
+stage = "narrow"
+number = 3
+salt_fraction = 0.395021
+diameter = 494.225
+pitch = 3.38806
+enrichment = 0.117298
+keff = 1.26666
+keff_sigma = 0.0020723
+salt_coefficient = -4.16184e-05
+salt_coefficient_sigma = 8.56154e-06
+total_coefficient = -5.90101e-05
+total_coefficient_sigma = 9.11262e-06
+power_peak = 2.24094
+power_radial = 1.62009
+fast_flux = 8.88985e+12
+
+[[core]]
+stage = "narrow"
+number = 5
+salt_fraction = 0.30498
+diameter = 331.185
+pitch = 1.97253
+enrichment = 0.0763605
+keff = 1.10367
+keff_sigma = 0.00176842
+salt_coefficient = -3.99768e-05
+salt_coefficient_sigma = 1.12326e-05
+total_coefficient = -6.85668e-05
+total_coefficient_sigma = 1.23601e-05
+power_peak = 1.9784
+power_radial = 1.55797
+fast_flux = 9.24813e+12
+
+[[core]]
+stage = "narrow"
+number = 4
+salt_fraction = 0.0698631
+diameter = 523.47
+pitch = 3.73758
+enrichment = 0.0635662
+keff = 0.932842
+keff_sigma = 0.00141871
+salt_coefficient = -9.9556e-05
+salt_coefficient_sigma = 1.19459e-05
+total_coefficient = -0.000188156
+total_coefficient_sigma = 1.21227e-05
+power_peak = 2.46952
+power_radial = 1.80104
+fast_flux = 1.48868e+13
+
+[[core]]
+stage = "narrow"
+number = 7
+salt_fraction = 0.385457
+diameter = 530.084
+pitch = 2.68684
+enrichment = 0.0947345
+keff = 1.20884
+keff_sigma = 0.0015041
+salt_coefficient = -2.08751e-05
+salt_coefficient_sigma = 9.26568e-06
+total_coefficient = -4.68365e-05
+total_coefficient_sigma = 7.6264e-06
+power_peak = 2.25739
+power_radial = 1.65374
+fast_flux = 9.42838e+12
+
+[[core]]
+stage = "narrow"
+number = 6
+salt_fraction = 0.102521
+diameter = 555.099
+pitch = 1.6848
+enrichment = 0.0681882
+keff = 1.06483
+keff_sigma = 0.00175279
+salt_coefficient = -3.83581e-05
+salt_coefficient_sigma = 1.1551e-05
+total_coefficient = -0.000100195
+total_coefficient_sigma = 1.13014e-05
+power_peak = 2.33435
+power_radial = 1.72394
+fast_flux = 1.1763e+13
+
+[[core]]
+stage = "narrow"
+number = 8
+salt_fraction = 0.177561
+diameter = 466.576
+pitch = 3.16871
+enrichment = 0.0558968
+keff = 1.04431
+keff_sigma = 0.00179096
+salt_coefficient = -6.96281e-05
+salt_coefficient_sigma = 1.19195e-05
+total_coefficient = -0.000110767
+total_coefficient_sigma = 1.04859e-05
+power_peak = 2.2223
+power_radial = 1.69751
+fast_flux = 1.15066e+13
+
+[[core]]
+stage = "narrow"
+number = 10
+salt_fraction = 0.327633
+diameter = 453.647
+pitch = 3.91721
+enrichment = 0.0832787
+keff = 1.19458
+keff_sigma = 0.0018317
+salt_coefficient = -3.99275e-05
+salt_coefficient_sigma = 9.41691e-06
+total_coefficient = -5.43414e-05
+total_coefficient_sigma = 9.7488e-06
+power_peak = 2.29283
+power_radial = 1.67573
+fast_flux = 9.90415e+12
+
+[[core]]
+stage = "narrow"
+number = 9
+salt_fraction = 0.191948
+diameter = 573.298
+pitch = 2.28414
+enrichment = 0.0401338
+keff = 0.923648
+keff_sigma = 0.00179724
+salt_coefficient = -4.27552e-05
+salt_coefficient_sigma = 1.38923e-05
+total_coefficient = -9.21757e-05
+total_coefficient_sigma = 1.38903e-05
+power_peak = 2.5176
+power_radial = 1.798
+fast_flux = 1.44226e+13
+
+[[core]]
+stage = "narrow"
+number = 11
+salt_fraction = 0.15329
+diameter = 288.262
+pitch = 3.55638
+enrichment = 0.0795194
+keff = 1.07416
+keff_sigma = 0.00154123
+salt_coefficient = -7.81777e-05
+salt_coefficient_sigma = 9.37946e-06
+total_coefficient = -0.000140258
+total_coefficient_sigma = 1.0721e-05
+power_peak = 2.05414
+power_radial = 1.58522
+fast_flux = 1.01422e+13
+
+[[core]]
+stage = "narrow"
+number = 13
+salt_fraction = 0.212621
+diameter = 409.987
+pitch = 1.74797
+enrichment = 0.0517346
+keff = 0.991658
+keff_sigma = 0.00152038
+salt_coefficient = -4.83817e-05
+salt_coefficient_sigma = 1.19536e-05
+total_coefficient = -0.000104297
+total_coefficient_sigma = 1.15968e-05
+power_peak = 2.2369
+power_radial = 1.67011
+fast_flux = 1.18357e+13
+
+[[core]]
+stage = "narrow"
+number = 12
+salt_fraction = 0.0808436
+diameter = 565.1
+pitch = 2.99882
+enrichment = 0.0319454
+keff = 0.66562
+keff_sigma = 0.00117994
+salt_coefficient = -0.000153555
+salt_coefficient_sigma = 1.94122e-05
+total_coefficient = -0.000224518
+total_coefficient_sigma = 1.94124e-05
+power_peak = 2.59795
+power_radial = 1.84955
+fast_flux = 2.13879e+13
+
+[[core]]
+stage = "narrow"
+number = 14
+salt_fraction = 0.0887632
+diameter = 596.894
+pitch = 3.67807
+enrichment = 0.037721
+keff = 0.775359
+keff_sigma = 0.00170099
+salt_coefficient = -0.000120958
+salt_coefficient_sigma = 1.86736e-05
+total_coefficient = -0.000231783
+total_coefficient_sigma = 1.79669e-05
+power_peak = 2.63409
+power_radial = 1.80723
+fast_flux = 1.89872e+13
+
+[[core]]
+stage = "narrow"
+number = 16
+salt_fraction = 0.348635
+diameter = 309.122
+pitch = 1.84884
+enrichment = 0.044515
+keff = 0.887945
+keff_sigma = 0.0016567
+salt_coefficient = -8.16065e-05
+salt_coefficient_sigma = 1.53615e-05
+total_coefficient = -0.000148902
+total_coefficient_sigma = 1.69788e-05
+power_peak = 1.89112
+power_radial = 1.54007
+fast_flux = 1.08283e+13
+
+[[core]]
+stage = "narrow"
+number = 17
+salt_fraction = 0.287954
+diameter = 474.135
+pitch = 2.57792
+enrichment = 0.149998
+keff = 1.3711
+keff_sigma = 0.00203788
+salt_coefficient = -2.37047e-05
+salt_coefficient_sigma = 7.72827e-06
+total_coefficient = -2.68942e-05
+total_coefficient_sigma = 7.18092e-06
+power_peak = 2.21674
+power_radial = 1.61735
+fast_flux = 8.30723e+12
+
+[[core]]
+stage = "narrow"
+number = 15
+salt_fraction = 0.225849
+diameter = 349.02
+pitch = 1.54093
+enrichment = 0.035878
+keff = 0.811476
+keff_sigma = 0.00166299
+salt_coefficient = -0.000112227
+salt_coefficient_sigma = 1.63362e-05
+total_coefficient = -0.000191042
+total_coefficient_sigma = 1.74221e-05
+power_peak = 2.09852
+power_radial = 1.6326
+fast_flux = 1.34727e+13
+
+[[core]]
+stage = "narrow"
+number = 18
+salt_fraction = 0.26769
+diameter = 353.321
+pitch = 2.17508
+enrichment = 0.101282
+keff = 1.22024
+keff_sigma = 0.00179534
+salt_coefficient = -1.27776e-05
+salt_coefficient_sigma = 9.4386e-06
+total_coefficient = -4.46952e-05
+total_coefficient_sigma = 9.17284e-06
+power_peak = 2.06016
+power_radial = 1.60277
+fast_flux = 8.62057e+12
+
+[[core]]
+stage = "narrow"
+number = 19
+salt_fraction = 0.129862
+diameter = 296.572
+pitch = 2.03055
+enrichment = 0.135985
+keff = 1.25902
+keff_sigma = 0.00162002
+salt_coefficient = -3.4755e-05
+salt_coefficient_sigma = 7.86241e-06
+total_coefficient = -7.94074e-05
+total_coefficient_sigma = 7.73586e-06
+power_peak = 2.00158
+power_radial = 1.54885
+fast_flux = 8.45477e+12
+
+[[core]]
+stage = "narrow"
+number = 20
+salt_fraction = 0.162102
+diameter = 501.036
+pitch = 3.84862
+enrichment = 0.0508922
+keff = 1.00672
+keff_sigma = 0.00178624
+salt_coefficient = -6.49685e-05
+salt_coefficient_sigma = 1.17964e-05
+total_coefficient = -0.000106193
+total_coefficient_sigma = 1.19101e-05
+power_peak = 2.44116
+power_radial = 1.78896
+fast_flux = 1.29083e+13
+
+[[core]]
+stage = "narrow"
+number = 21
+salt_fraction = 0.13976
+diameter = 437.522
+pitch = 2.95015
+enrichment = 0.107651
+keff = 1.2741
+keff_sigma = 0.00196226
+salt_coefficient = -3.09086e-05
+salt_coefficient_sigma = 9.00048e-06
+total_coefficient = -4.77137e-05
+total_coefficient_sigma = 8.77046e-06
+power_peak = 2.36602
+power_radial = 1.7717
+fast_flux = 1.01878e+13
+
+[[core]]
+stage = "narrow"
+number = 23
+salt_fraction = 0.339675
+diameter = 268.911
+pitch = 2.41082
+enrichment = 0.0887496
+keff = 1.10938
+keff_sigma = 0.00203414
+salt_coefficient = -2.01891e-05
+salt_coefficient_sigma = 1.16523e-05
+total_coefficient = -6.28487e-05
+total_coefficient_sigma = 1.16271e-05
+power_peak = 1.78576
+power_radial = 1.44287
+fast_flux = 8.28502e+12
+
+[[core]]
+stage = "narrow"
+number = 22
+salt_fraction = 0.361724
+diameter = 412.265
+pitch = 2.49614
+enrichment = 0.0333717
+keff = 0.826084
+keff_sigma = 0.00166176
+salt_coefficient = -8.7626e-05
+salt_coefficient_sigma = 1.75776e-05
+total_coefficient = -0.000149377
+total_coefficient_sigma = 1.75913e-05
+power_peak = 2.15879
+power_radial = 1.61194
+fast_flux = 1.31907e+13
+
+[[core]]
+stage = "near"
+number = 1
+salt_fraction = 0.382285
+diameter = 359.945
+pitch = 1.96084
+enrichment = 0.0706385
+keff = 1.07133
+keff_sigma = 0.00197928
+salt_coefficient = -4.94856e-05
+salt_coefficient_sigma = 1.20371e-05
+total_coefficient = -9.65722e-05
+total_coefficient_sigma = 1.2704e-05
+power_peak = 1.97172
+power_radial = 1.55105
+fast_flux = 9.40389e+12
+
+[[core]]
+stage = "near"
+number = 2
+salt_fraction = 0.347987
+diameter = 366.645
+pitch = 1.72392
+enrichment = 0.0677865
+keff = 1.0598
+keff_sigma = 0.00180145
+salt_coefficient = -1.19461e-07
+salt_coefficient_sigma = 1.15536e-05
+total_coefficient = -4.20744e-05
+total_coefficient_sigma = 1.12104e-05
+power_peak = 2.04824
+power_radial = 1.58389
+fast_flux = 9.91767e+12
+
+[[core]]
+stage = "near"
+number = 0
+salt_fraction = 0.337928
+diameter = 308.953
+pitch = 1.54093
+enrichment = 0.0715547
+keff = 1.05628
+keff_sigma = 0.00183693
+salt_coefficient = -3.23388e-05
+salt_coefficient_sigma = 1.122e-05
+total_coefficient = -8.38462e-05
+total_coefficient_sigma = 1.21472e-05
+power_peak = 1.8801
+power_radial = 1.50339
+fast_flux = 9.05383e+12
+
+[[core]]
+stage = "near"
+number = 4
+salt_fraction = 0.356955
+diameter = 422.652
+pitch = 1.93416
+enrichment = 0.0666824
+keff = 1.07962
+keff_sigma = 0.00167638
+salt_coefficient = -3.79024e-05
+salt_coefficient_sigma = 1.10449e-05
+total_coefficient = -7.67722e-05
+total_coefficient_sigma = 1.21291e-05
+power_peak = 2.09404
+power_radial = 1.63234
+fast_flux = 9.83846e+12
+
+[[core]]
+stage = "near"
+number = 3
+salt_fraction = 0.27544
+diameter = 393.984
+pitch = 1.89313
+enrichment = 0.0606903
+keff = 1.05302
+keff_sigma = 0.00147637
+salt_coefficient = -2.74186e-05
+salt_coefficient_sigma = 1.00245e-05
+total_coefficient = -5.44373e-05
+total_coefficient_sigma = 1.09499e-05
+power_peak = 2.11236
+power_radial = 1.57349
+fast_flux = 1.03142e+13
+
+[[core]]
+stage = "near"
+number = 5
+salt_fraction = 0.180247
+diameter = 420.605
+pitch = 2.04962
+enrichment = 0.0621993
+keff = 1.06671
+keff_sigma = 0.00196093
+salt_coefficient = -6.42519e-05
+salt_coefficient_sigma = 1.31465e-05
+total_coefficient = -0.000103313
+total_coefficient_sigma = 1.18202e-05
+power_peak = 2.32465
+power_radial = 1.71687
+fast_flux = 1.16409e+13
+
+[[core]]
+stage = "near"
+number = 6
+salt_fraction = 0.18575
+diameter = 409.334
+pitch = 2.08371
+enrichment = 0.0623137
+keff = 1.06299
+keff_sigma = 0.0014971
+salt_coefficient = -2.40635e-05
+salt_coefficient_sigma = 1.09167e-05
+total_coefficient = -0.00010629
+total_coefficient_sigma = 1.00213e-05
+power_peak = 2.25917
+power_radial = 1.67155
+fast_flux = 1.14386e+13
+
+[[core]]
+stage = "near"
+number = 8
+salt_fraction = 0.359121
+diameter = 414.167
+pitch = 2.12324
+enrichment = 0.0643059
+keff = 1.06713
+keff_sigma = 0.00177608
+salt_coefficient = -5.15139e-05
+salt_coefficient_sigma = 1.13107e-05
+total_coefficient = -6.47277e-05
+total_coefficient_sigma = 1.19064e-05
+power_peak = 2.09656
+power_radial = 1.61106
+fast_flux = 1.0097e+13
+
+[[core]]
+stage = "near"
+number = 7
+salt_fraction = 0.161511
+diameter = 403.384
+pitch = 2.46244
+enrichment = 0.0599217
+keff = 1.02779
+keff_sigma = 0.00157027
+salt_coefficient = -3.16143e-05
+salt_coefficient_sigma = 1.09076e-05
+total_coefficient = -7.66068e-05
+total_coefficient_sigma = 1.08551e-05
+power_peak = 2.08098
+power_radial = 1.61489
+fast_flux = 1.0731e+13
+
+[[core]]
+stage = "near"
+number = 9
+salt_fraction = 0.339675
+diameter = 433.63
+pitch = 2.31033
+enrichment = 0.0578271
+keff = 1.04536
+keff_sigma = 0.00183674
+salt_coefficient = -4.91909e-05
+salt_coefficient_sigma = 1.24129e-05
+total_coefficient = -9.93764e-05
+total_coefficient_sigma = 1.09474e-05
+power_peak = 2.2799
+power_radial = 1.68029
+fast_flux = 1.11708e+13
+
+[[core]]
+stage = "near"
+number = 10
+salt_fraction = 0.280675
+diameter = 468.875
+pitch = 2.11156
+enrichment = 0.0576464
+keff = 1.05961
+keff_sigma = 0.00210555
+salt_coefficient = -2.89792e-05
+salt_coefficient_sigma = 1.22222e-05
+total_coefficient = -5.51427e-05
+total_coefficient_sigma = 1.35283e-05
+power_peak = 2.29683
+power_radial = 1.74946
+fast_flux = 1.1452e+13
+
+[[core]]
+stage = "near"
+number = 11
+salt_fraction = 0.115484
+diameter = 488.026
+pitch = 2.56837
+enrichment = 0.0613629
+keff = 1.02495
+keff_sigma = 0.00180709
+salt_coefficient = -5.96707e-05
+salt_coefficient_sigma = 1.1378e-05
+total_coefficient = -0.000103122
+total_coefficient_sigma = 1.22469e-05
+power_peak = 2.52711
+power_radial = 1.82402
+fast_flux = 1.36204e+13
+
+[[core]]
+stage = "tight"
+number = 0
+salt_fraction = 0.441524
+diameter = 283.323
+pitch = 1.54495
+enrichment = 0.122909
+keff = 1.16608
+keff_sigma = 0.00229466
+salt_coefficient = -3.76664e-05
+salt_coefficient_sigma = 1.16632e-05
+total_coefficient = -6.9677e-05
+total_coefficient_sigma = 1.11547e-05
+power_peak = 1.71272
+power_radial = 1.44152
+fast_flux = 7.37571e+12
+
+[[core]]
+stage = "tight"
+number = 2
+salt_fraction = 0.358465
+diameter = 381.167
+pitch = 1.49904
+enrichment = 0.148543
+keff = 1.29173
+keff_sigma = 0.00214691
+salt_coefficient = -1.78727e-05
+salt_coefficient_sigma = 8.85432e-06
+total_coefficient = -3.63209e-05
+total_coefficient_sigma = 8.8015e-06
+power_peak = 1.9792
+power_radial = 1.59264
+fast_flux = 7.85451e+12
+
+[[core]]
+stage = "tight"
+number = 1
+salt_fraction = 0.584613
+diameter = 268.716
+pitch = 1.61967
+enrichment = 0.0940982
+keff = 1.0224
+keff_sigma = 0.00189775
+salt_coefficient = -6.29345e-05
+salt_coefficient_sigma = 1.29631e-05
+total_coefficient = -7.77631e-05
+total_coefficient_sigma = 1.26774e-05
+power_peak = 1.5709
+power_radial = 1.32596
+fast_flux = 7.6199e+12
+
+[[core]]
+stage = "tight"
+number = 5
+salt_fraction = 0.547395
+diameter = 321.717
+pitch = 1.76355
+enrichment = 0.0884876
+keff = 1.04556
+keff_sigma = 0.00157538
+salt_coefficient = -3.80121e-05
+salt_coefficient_sigma = 1.13659e-05
+total_coefficient = -6.23328e-05
+total_coefficient_sigma = 1.28757e-05
+power_peak = 1.62326
+power_radial = 1.39916
+fast_flux = 7.49071e+12
+
+[[core]]
+stage = "tight"
+number = 3
+salt_fraction = 0.417663
+diameter = 311.232
+pitch = 1.39936
+enrichment = 0.0740743
+keff = 1.03987
+keff_sigma = 0.00181197
+salt_coefficient = -3.86118e-05
+salt_coefficient_sigma = 1.11053e-05
+total_coefficient = -7.2756e-05
+total_coefficient_sigma = 1.12017e-05
+power_peak = 1.8154
+power_radial = 1.48799
+fast_flux = 8.80388e+12
+
+[[core]]
+stage = "tight"
+number = 4
+salt_fraction = 0.320886
+diameter = 347.487
+pitch = 1.78178
+enrichment = 0.0509136
+keff = 0.959718
+keff_sigma = 0.00163277
+salt_coefficient = -4.54081e-05
+salt_coefficient_sigma = 1.48692e-05
+total_coefficient = -9.01895e-05
+total_coefficient_sigma = 1.19986e-05
+power_peak = 1.97728
+power_radial = 1.59172
+fast_flux = 1.0425e+13
+
+[[core]]
+stage = "tight"
+number = 6
+salt_fraction = 0.59515
+diameter = 362.231
+pitch = 1.4611
+enrichment = 0.0481221
+keff = 0.854963
+keff_sigma = 0.00184037
+salt_coefficient = -8.75294e-05
+salt_coefficient_sigma = 1.78189e-05
+total_coefficient = -8.58284e-05
+total_coefficient_sigma = 1.7988e-05
+power_peak = 1.77494
+power_radial = 1.38662
+fast_flux = 9.97084e+12
+
+[[core]]
+stage = "tight"
+number = 7
+salt_fraction = 0.495912
+diameter = 242.437
+pitch = 1.32407
+enrichment = 0.0792206
+keff = 0.993407
+keff_sigma = 0.0020291
+salt_coefficient = -8.34515e-05
+salt_coefficient_sigma = 1.49251e-05
+total_coefficient = -9.38019e-05
+total_coefficient_sigma = 1.42299e-05
+power_peak = 1.56319
+power_radial = 1.32576
+fast_flux = 7.70995e+12
+
+[[core]]
+stage = "tight"
+number = 8
+salt_fraction = 0.473334
+diameter = 443.093
+pitch = 1.24003
+enrichment = 0.0665173
+keff = 1.02407
+keff_sigma = 0.00149676
+salt_coefficient = -4.0274e-05
+salt_coefficient_sigma = 1.07366e-05
+total_coefficient = -6.09241e-05
+total_coefficient_sigma = 1.30331e-05
+power_peak = 2.28244
+power_radial = 1.68768
+fast_flux = 1.10551e+13
+
+[[core]]
+stage = "tight"
+number = 9
+salt_fraction = 0.334072
+diameter = 265.269
+pitch = 1.14971
+enrichment = 0.0845243
+keff = 1.08067
+keff_sigma = 0.00190894
+salt_coefficient = -2.9376e-05
+salt_coefficient_sigma = 1.21445e-05
+total_coefficient = -8.01533e-05
+total_coefficient_sigma = 1.19022e-05
+power_peak = 1.78201
+power_radial = 1.43238
+fast_flux = 8.63784e+12
+
+[[core]]
+stage = "tight"
+number = 11
+salt_fraction = 0.555963
+diameter = 406.762
+pitch = 1.13272
+enrichment = 0.102632
+keff = 1.09532
+keff_sigma = 0.00176146
+salt_coefficient = -5.08673e-05
+salt_coefficient_sigma = 1.12472e-05
+total_coefficient = -6.80648e-05
+total_coefficient_sigma = 1.10501e-05
+power_peak = 1.77813
+power_radial = 1.44769
+fast_flux = 8.09305e+12
+
+[[core]]
+stage = "tight"
+number = 10
+salt_fraction = 0.373195
+diameter = 421.896
+pitch = 1.2271
+enrichment = 0.0542604
+keff = 0.992322
+keff_sigma = 0.00213204
+salt_coefficient = -4.68397e-05
+salt_coefficient_sigma = 1.42734e-05
+total_coefficient = -9.03917e-05
+total_coefficient_sigma = 1.34899e-05
+power_peak = 2.21094
+power_radial = 1.61398
+fast_flux = 1.14921e+13
+
+[[core]]
+stage = "tight"
+number = 12
+salt_fraction = 0.460188
+diameter = 343.526
+pitch = 1.20233
+enrichment = 0.111097
+keff = 1.14998
+keff_sigma = 0.00193761
+salt_coefficient = -3.83345e-05
+salt_coefficient_sigma = 1.00688e-05
+total_coefficient = -6.68254e-05
+total_coefficient_sigma = 1.08826e-05
+power_peak = 1.85653
+power_radial = 1.46968
+fast_flux = 7.95956e+12
+
+[[core]]
+stage = "tight"
+number = 13
+salt_fraction = 0.493051
+diameter = 296.755
+pitch = 1.63646
+enrichment = 0.117138
+keff = 1.13423
+keff_sigma = 0.00178666
+salt_coefficient = -4.15617e-05
+salt_coefficient_sigma = 1.04814e-05
+total_coefficient = -4.86395e-05
+total_coefficient_sigma = 1.04496e-05
+power_peak = 1.62618
+power_radial = 1.38094
+fast_flux = 7.08531e+12
+
+[[core]]
+stage = "tight"
+number = 14
+salt_fraction = 0.39341
+diameter = 331.368
+pitch = 1.58961
+enrichment = 0.0636022
+keff = 1.01409
+keff_sigma = 0.00196154
+salt_coefficient = -5.78635e-05
+salt_coefficient_sigma = 1.24167e-05
+total_coefficient = -8.6802e-05
+total_coefficient_sigma = 1.28737e-05
+power_peak = 1.93688
+power_radial = 1.53499
+fast_flux = 9.81713e+12
+
+[[core]]
+stage = "tight"
+number = 15
+salt_fraction = 0.538432
+diameter = 225.334
+pitch = 1.70157
+enrichment = 0.136396
+keff = 1.10773
+keff_sigma = 0.00184061
+salt_coefficient = -4.69254e-05
+salt_coefficient_sigma = 1.13701e-05
+total_coefficient = -5.32722e-05
+total_coefficient_sigma = 1.16069e-05
+power_peak = 1.42641
+power_radial = 1.26004
+fast_flux = 6.55889e+12
+
+[[core]]
+stage = "tight"
+number = 16
+salt_fraction = 0.313083
+diameter = 245.552
+pitch = 1.68881
+enrichment = 0.0565909
+keff = 0.926965
+keff_sigma = 0.00199568
+salt_coefficient = -7.26737e-05
+salt_coefficient_sigma = 1.57137e-05
+total_coefficient = -0.000130302
+total_coefficient_sigma = 1.53669e-05
+power_peak = 1.75407
+power_radial = 1.44028
+fast_flux = 9.68597e+12
+
+[[core]]
+stage = "tight"
+number = 17
+salt_fraction = 0.375278
+diameter = 434.371
+pitch = 1.4205
+enrichment = 0.14969
+keff = 1.29833
+keff_sigma = 0.0022871
+salt_coefficient = -2.84929e-05
+salt_coefficient_sigma = 9.64199e-06
+total_coefficient = -4.78182e-05
+total_coefficient_sigma = 9.7518e-06
+power_peak = 2.07929
+power_radial = 1.58299
+fast_flux = 7.99328e+12
+
+[[core]]
+stage = "tight"
+number = 18
+salt_fraction = 0.520612
+diameter = 393.732
+pitch = 1.35918
+enrichment = 0.0404154
+keff = 0.837131
+keff_sigma = 0.00171639
+salt_coefficient = -8.87665e-05
+salt_coefficient_sigma = 1.81278e-05
+total_coefficient = -0.000144485
+total_coefficient_sigma = 1.89928e-05
+power_peak = 1.91651
+power_radial = 1.5225
+fast_flux = 1.13441e+13
+
+[[core]]
+stage = "tight"
+number = 19
+salt_fraction = 0.420018
+diameter = 377.461
+pitch = 1.27757
+enrichment = 0.0435105
+keff = 0.885338
+keff_sigma = 0.002007
+salt_coefficient = -8.58377e-05
+salt_coefficient_sigma = 1.73803e-05
+total_coefficient = -9.25452e-05
+total_coefficient_sigma = 1.68141e-05
+power_peak = 1.93407
+power_radial = 1.52168
+fast_flux = 1.08078e+13
+
+[[core]]
+stage = "last"
+number = 2
+salt_fraction = 0.362249
+diameter = 360.394
+pitch = 2.16904
+enrichment = 0.0597186
+keff = 1.02502
+keff_sigma = 0.00161562
+salt_coefficient = -7.66208e-05
+salt_coefficient_sigma = 1.21965e-05
+total_coefficient = -8.49952e-05
+total_coefficient_sigma = 1.27851e-05
+power_peak = 1.95512
+power_radial = 1.57829
+fast_flux = 9.69494e+12
+
+[[core]]
+stage = "last"
+number = 0
+salt_fraction = 0.355789
+diameter = 317.223
+pitch = 1.41505
+enrichment = 0.0742265
+keff = 1.07082
+keff_sigma = 0.00199374
+salt_coefficient = -7.00621e-05
+salt_coefficient_sigma = 1.234e-05
+total_coefficient = -9.62899e-05
+total_coefficient_sigma = 1.15985e-05
+power_peak = 1.87975
+power_radial = 1.52672
+fast_flux = 9.06456e+12
+
+[[core]]
+stage = "last"
+number = 1
+salt_fraction = 0.329509
+diameter = 346.611
+pitch = 1.55335
+enrichment = 0.0648996
+keff = 1.04309
+keff_sigma = 0.00207937
+salt_coefficient = -3.3466e-05
+salt_coefficient_sigma = 1.35215e-05
+total_coefficient = -8.37862e-05
+total_coefficient_sigma = 1.34026e-05
+power_peak = 2.02487
+power_radial = 1.58795
+fast_flux = 9.95253e+12
+
+[[core]]
+stage = "last"
+number = 4
+salt_fraction = 0.318093
+diameter = 386.29
+pitch = 2.16642
+enrichment = 0.0552233
+keff = 1.0146
+keff_sigma = 0.00199808
+salt_coefficient = -5.43595e-05
+salt_coefficient_sigma = 1.33744e-05
+total_coefficient = -9.08777e-05
+total_coefficient_sigma = 1.35942e-05
+power_peak = 2.07948
+power_radial = 1.57549
+fast_flux = 1.06238e+13
+
+[[core]]
+stage = "last"
+number = 3
+salt_fraction = 0.21065
+diameter = 431.532
+pitch = 1.96579
+enrichment = 0.0628434
+keff = 1.08325
+keff_sigma = 0.00187269
+salt_coefficient = -5.5649e-05
+salt_coefficient_sigma = 1.13506e-05
+total_coefficient = -0.000103413
+total_coefficient_sigma = 1.02145e-05
+power_peak = 2.27538
+power_radial = 1.67847
+fast_flux = 1.11597e+13
+
+[[core]]
+stage = "last"
+number = 5
+salt_fraction = 0.315297
+diameter = 463.05
+pitch = 1.86715
+enrichment = 0.058206
+keff = 1.05416
+keff_sigma = 0.00169706
+salt_coefficient = -6.57317e-05
+salt_coefficient_sigma = 1.25868e-05
+total_coefficient = -7.03506e-05
+total_coefficient_sigma = 1.13785e-05
+power_peak = 2.31223
+power_radial = 1.74718
+fast_flux = 1.1286e+13
+
+[[core]]
+stage = "last"
+number = 6
+salt_fraction = 0.277065
+diameter = 464.342
+pitch = 1.88752
+enrichment = 0.0581424
+keff = 1.06253
+keff_sigma = 0.00178972
+salt_coefficient = -4.91262e-05
+salt_coefficient_sigma = 1.04834e-05
+total_coefficient = -9.11822e-05
+total_coefficient_sigma = 1.18032e-05
+power_peak = 2.31007
+power_radial = 1.69544
+fast_flux = 1.11038e+13
+
+[[core]]
+stage = "last"
+number = 7
+salt_fraction = 0.127121
+diameter = 485.63
+pitch = 2.5879
+enrichment = 0.0611357
+keff = 1.03838
+keff_sigma = 0.00168331
+salt_coefficient = -3.7746e-05
+salt_coefficient_sigma = 1.04915e-05
+total_coefficient = -0.000111635
+total_coefficient_sigma = 1.22686e-05
+power_peak = 2.38451
+power_radial = 1.78465
+fast_flux = 1.23686e+13

@@ -1,0 +1,137 @@
+# Primary heat exchanger of the MSBR, one of four
+# Its tubes are indented; the smooth tubes of this method do not describe that.
+# SI values converted from the units of the report, given in the comments.
+name = "Primary heat exchanger of the MSBR, one of four"
+source = "ORNL-4541, table 3.15"  # of geometry, duty and reported values
+uncertainty = "not_reported"
+
+[sources]
+ORNL-4541 = "Robertson (ed.), Conceptual Design Study of a Single-Fluid Molten-Salt Breeder Reactor, ORNL-4541, 1971, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4541.pdf"
+
+[geometry]
+tubes = 5803
+outer = 0.009524999999999999
+wall = 0.000889
+pitch = 0.019049999999999997
+length = 7.4371
+shell = 1.71704
+baffle_spacing = 0.28524
+wall_conductivity = 20.2
+layout = "disk_doughnut"
+disk = 1.3767
+doughnut = 1.1506
+
+[tube_side]  # 1300 to 1050 F; the flow follows from the heat
+salt = "fuel"
+inlet = 977.59
+outlet = 838.71
+reported_flow = 2948.4  # kg/s
+
+[shell_side]  # 850 to 1150 F; the flow follows from the heat
+salt = "coolant"
+inlet = 727.59
+outlet = 894.26
+reported_flow = 2242.8  # kg/s
+
+[reported]
+heat = 556500000.0
+fouling = 0.0
+area = 1292.8  # 13,916 ft^2
+overall = 4456.3  # 784.8 Btu/(h ft^2 F)
+tube_drop = 8.9632e+05  # 130 psi
+shell_drop = 7.9772e+05  # 115.7 psi
+tube_volume = 2.036  # 71.9 ft^3
+
+[salts.fuel]
+name = "MSBR fuel salt"
+
+[salts.fuel.liquidus]
+value = 772.04  # 930 F
+unit = "K"
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"
+
+[salts.fuel.density]  # 235.0 - 0.02317 T[F] lb/ft^3
+form = "linear"
+a = 3934.94
+b = -0.668066
+unit = "kg/m^3"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"
+
+[salts.fuel.viscosity]  # 0.2637 exp(7362/T[R]) lb/(ft h)
+form = "arrhenius"
+a = 0.000109008
+b = 4090
+unit = "Pa s"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"
+
+[salts.fuel.heat_capacity]  # 0.324 Btu/(lb F)
+form = "constant"
+a = 1356.52
+unit = "J/(kg K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"
+
+[salts.fuel.conductivity]  # 0.71 Btu/(h ft F)
+form = "constant"
+a = 1.22882
+unit = "W/(m K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"
+
+[salts.coolant]
+name = "MSBR coolant salt, NaBF4-NaF (92-8 mol%)"
+
+[salts.coolant.liquidus]
+value = 658.15  # 725 F
+unit = "K"
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"
+
+[salts.coolant.density]  # 141.4 - 0.0247 T[F] lb/ft^3
+form = "linear"
+a = 2446.88
+b = -0.712181
+unit = "kg/m^3"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"
+
+[salts.coolant.viscosity]  # 0.2121 exp(4032/T[R]) lb/(ft h)
+form = "arrhenius"
+a = 8.76777e-05
+b = 2240
+unit = "Pa s"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"
+
+[salts.coolant.heat_capacity]  # 0.36 Btu/(lb F)
+form = "constant"
+a = 1507.25
+unit = "J/(kg K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"
+
+[salts.coolant.conductivity]  # 0.23 Btu/(h ft F)
+form = "constant"
+a = 0.398069
+unit = "W/(m K)"
+T_min = 720.0
+T_max = 980.0
+uncertainty = "not_reported"
+source = "ORNL-4541, table S.1"

@@ -1,0 +1,15 @@
+# Written by run.py. Each pair is [mean, standard error between seeds].
+openmc_version = "0.16.0"
+particles = 40000
+batches = 150
+inactive = 50
+seeds = [1, 2, 3, 4, 5]
+temperature_step_K = 100.0
+keff = [1.04514, 0.00034]
+generation_time_s = [0.0002721, 1.9e-07]
+beta_effective = [0.006807, 5.5e-05]
+beta_groups = [0.0002147, 0.001238, 0.001171, 0.002659, 0.001062, 0.0004617]
+beta_groups_std = [1e-05, 2.9e-05, 4.3e-05, 3.4e-05, 3e-05, 2.3e-05]
+fuel_temperature_coefficient_per_K = [-6.845e-05, 3.3e-06]
+graphite_temperature_coefficient_per_K = [-4.452e-05, 4.6e-06]
+isothermal_temperature_coefficient_per_K = [-0.000113, 7e-06]

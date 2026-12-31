@@ -1,0 +1,11 @@
+# Written by run.py. Profiles are [distance of MINOR, largest distance of a code] from
+# the mean of the codes, relative to the largest value of that mean.
+cells = 200
+reactivity_pcm = 466.1
+ux_BB = [6.741e-04, 1.234e-03]
+uy_AA = [3.055e-03, 6.051e-03]
+ux_AA = [1.143e-03, 2.255e-03]
+uy_BB = [1.656e-03, 5.067e-03]
+fiss_dens_AA = [2.716e-03, 3.392e-03]
+T_AA = [7.294e-04, 9.240e-04]
+T_BB = [7.500e-04, 8.994e-04]

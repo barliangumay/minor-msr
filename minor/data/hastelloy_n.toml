@@ -1,0 +1,39 @@
+# Hastelloy N (INOR-8) for the strength of the vessel. Metal without irradiation.
+
+[sources]
+HAYNES = "Haynes International, HASTELLOY N alloy, brochure, 2023, https://haynesintl.com/wp-content/uploads/2023/06/n-brochure.pdf"
+ORNL-TM-1017 = "Venard, Tensile and Creep Properties of INOR-8 for the Molten-Salt Reactor Experiment, ORNL-TM-1017, 1965, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-TM-1017.pdf"
+ORNL-4541 = "Robertson (ed.), Conceptual Design Study of a Single-Fluid Molten-Salt Breeder Reactor, ORNL-4541, 1971, https://media.githubusercontent.com/media/openmsr/msr-archive/master/docs/ORNL-4541.pdf"
+
+[allowable]  # psi against degrees F, all material other than bolting; the values at 1100 and 1300 F are also in ORNL-4541, section 3.2.6
+source = "HAYNES, page 8"
+temperature = [800, 900, 1000, 1100, 1200, 1300]
+stress = [18000, 18000, 17000, 13000, 6000, 3500]
+
+[modulus]  # GPa against degrees C
+source = "HAYNES, page 9"
+temperature = [20, 200, 400, 600, 700, 800]
+value = [219, 204, 192, 181, 171, 163]
+
+[conductivity]  # W/(m K) against degrees C
+source = "HAYNES, page 9"
+temperature = [200, 300, 400, 500, 600, 700]
+value = [13.1, 14.4, 16.5, 18.0, 20.3, 23.6]
+
+# Each test: stress in psi, least creep rate in 1/h, hours to rupture (0: not reported). The scan leaves some exponents
+# hard to read; those were settled with the times to 1, 2 and 5 % strain in the same row.
+[creep]
+source = "ORNL-TM-1017, tables 3 to 5"
+593 = [[81000, 7.8e-3, 5.1], [70000, 6.5e-4, 33.5], [61000, 2.2e-4, 140.4], [50000, 2.3e-5, 1040.7], [35000, 2.6e-6, 9818.7],
+       [64000, 6.0e-4, 8.9], [59000, 2.0e-4, 23.5], [55000, 5.0e-5, 78.6], [48500, 5.5e-5, 135.6], [47000, 3.5e-5, 205.5],
+       [42000, 6.0e-6, 885.2], [39000, 3.0e-6, 749.5], [31000, 1.6e-6, 3927.0], [66000, 2.8e-4, 93.4], [63000, 2.1e-4, 122.9],
+       [57000, 3.5e-5, 377.5], [52000, 3.0e-5, 609.4], [50000, 1.8e-5, 786.2], [46000, 1.2e-5, 1615.3]]
+704 = [[52000, 3.5e-2, 6.2], [39000, 3.4e-3, 29.8], [34000, 1.9e-3, 68.3], [31000, 7.8e-4, 160.3], [27500, 3.5e-4, 346.7],
+       [25000, 3.0e-4, 859.7], [22000, 2.6e-4, 526.4], [20000, 9.4e-5, 1707.3], [18000, 5.0e-5, 2682.2], [35000, 2.0e-3, 22.6],
+       [26000, 2.1e-4, 75.7], [23000, 1.3e-4, 135.3], [22000, 1.3e-4, 137.9], [18500, 8.3e-5, 491.2], [16500, 5.1e-5, 680.2],
+       [15000, 4.2e-5, 924.8], [14000, 2.6e-5, 1505.1], [13000, 1.8e-5, 1698.8], [48000, 1.3e-2, 13.2], [39500, 3.2e-3, 53.3],
+       [28500, 5.1e-4, 150.9], [25500, 2.6e-4, 469.3], [20500, 1.1e-4, 1194.6], [20000, 3.7e-5, 1152.1], [19300, 6.8e-5, 1596.7]]
+816 = [[23000, 1.8e-2, 13.9], [15000, 2.8e-3, 93.5], [12500, 1.2e-3, 189.0], [10500, 4.2e-4, 390.9], [8200, 1.5e-4, 909.1],
+       [5600, 1.1e-5, 7593.8], [5600, 9.0e-6, 0], [19000, 6.3e-3, 20.6], [12000, 1.3e-3, 148.6], [10000, 3.9e-4, 358.1],
+       [7200, 5.8e-5, 486.4], [6700, 8.3e-5, 1034.3], [4900, 1.9e-5, 2757.4], [21000, 9.0e-3, 25.2], [16000, 4.3e-3, 52.8],
+       [14000, 1.4e-3, 125.2], [11000, 5.1e-4, 422.8], [8700, 1.8e-4, 834.2], [8000, 1.1e-4, 1429.8], [6300, 2.3e-5, 4896.3]]

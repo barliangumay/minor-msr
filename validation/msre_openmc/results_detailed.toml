@@ -1,0 +1,3 @@
+# Written by detailed.py: [mean, standard error between seeds]
+seeds = [1, 2, 3, 4, 5]
+keff = [1.02744, 0.00037]

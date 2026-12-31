@@ -1,0 +1,360 @@
+# Written by freezing.py. K, MW, s; shares of solid salt in the worst cell.
+
+[fuel_pumps.plain]
+coolant_freezes_at = 106.5
+fuel_freezes_at = 67
+highest_fuel = 1063.61
+at = 900
+highest_core_outlet = 1059.62
+highest_graphite = 1049.81
+lowest_coolant = 654.64
+lowest_fuel = 664.441
+highest_coolant = 866.496
+highest_power = 273.466
+final_fission_power = 58.6259
+final_flow = 0.0626077
+final_flow_loop_b = 0.0626077
+final_core_inlet = 682.04
+final_core_outlet = 1059.62
+final_salt_reactivity = -58.4335
+final_graphite_reactivity = -40.8237
+
+[fuel_pumps.frozen]
+coolant_highest_solid_share = 0.0318779
+coolant_half_solid_at = inf
+coolant_freezes_at = 107
+fuel_highest_solid_share = 0.476717
+fuel_half_solid_at = inf
+fuel_freezes_at = 67
+highest_fuel = 1081.06
+at = 900
+highest_core_outlet = 1074.77
+highest_graphite = 1065.41
+lowest_coolant = 658.15
+lowest_fuel = 707.15
+highest_coolant = 866.496
+highest_power = 273.466
+final_fission_power = 65.6241
+final_flow = 0.0644023
+final_flow_loop_b = 0.0644023
+final_core_inlet = 707.15
+final_core_outlet = 1074.77
+final_salt_reactivity = -50.4456
+final_graphite_reactivity = -39.2088
+
+[fuel_pumps_scram.plain]
+coolant_freezes_at = 97
+fuel_freezes_at = 63.5
+highest_fuel = 957.68
+at = 302.5
+highest_core_outlet = 948.51
+highest_graphite = 953.426
+lowest_coolant = 650.183
+lowest_fuel = 652.274
+highest_coolant = 866.496
+highest_power = 273.085
+final_fission_power = 7.24907e-06
+final_flow = 0.0336929
+final_flow_loop_b = 0.0336929
+final_core_inlet = 663.49
+final_core_outlet = 929.842
+final_salt_reactivity = 97.2711
+final_graphite_reactivity = 111.002
+
+[fuel_pumps_scram.frozen]
+coolant_highest_solid_share = 0.0932343
+coolant_half_solid_at = inf
+coolant_freezes_at = 97
+fuel_highest_solid_share = 1
+fuel_half_solid_at = 113.5
+fuel_freezes_at = 63.5
+highest_fuel = 957.429
+at = 297.5
+highest_core_outlet = 948.51
+highest_graphite = 953.426
+lowest_coolant = 658.15
+lowest_fuel = 696.749
+highest_coolant = 866.496
+highest_power = 273.085
+final_fission_power = 7.47868e-06
+final_flow = 0.0335847
+final_flow_loop_b = 0.0335847
+final_core_inlet = 707.15
+final_core_outlet = 929.645
+final_salt_reactivity = 142.359
+final_graphite_reactivity = 148.447
+
+[one_fuel_pump.plain]
+coolant_freezes_at = 79.5
+fuel_freezes_at = 63
+highest_fuel = 982.815
+at = 60
+highest_core_outlet = 981.787
+highest_graphite = 969.496
+lowest_coolant = 648.02
+lowest_fuel = 659.821
+highest_coolant = 896.227
+highest_power = 273.299
+final_fission_power = 149.772
+final_flow = 0.508134
+final_flow_loop_b = -0.0432184
+final_core_inlet = 849.08
+final_core_outlet = 965.537
+final_salt_reactivity = -23.6648
+final_graphite_reactivity = -12.7793
+
+[one_fuel_pump.frozen]
+coolant_highest_solid_share = 0.131483
+coolant_half_solid_at = inf
+coolant_freezes_at = 79.5
+fuel_highest_solid_share = 0.953681
+fuel_half_solid_at = 112
+fuel_freezes_at = 63
+highest_fuel = 982.815
+at = 60
+highest_core_outlet = 981.787
+highest_graphite = 970.302
+lowest_coolant = 658.15
+lowest_fuel = 707.15
+highest_coolant = 896.224
+highest_power = 273.299
+final_fission_power = 153.864
+final_flow = 0.504346
+final_flow_loop_b = -0.0497713
+final_core_inlet = 847.034
+final_core_outlet = 967.499
+final_salt_reactivity = -23.531
+final_graphite_reactivity = -13.0204
+
+[one_fuel_pump_check_valve.plain]
+coolant_freezes_at = 79
+fuel_freezes_at = 58
+highest_fuel = 1064.5
+at = 900
+highest_core_outlet = 980.761
+highest_graphite = 969.116
+lowest_coolant = 644.747
+lowest_fuel = 647.584
+highest_coolant = 895.618
+highest_power = 273.299
+final_fission_power = 143.963
+final_flow = 0.529581
+final_flow_loop_b = -0.00160003
+final_core_inlet = 853.575
+final_core_outlet = 961.062
+final_salt_reactivity = -23.8091
+final_graphite_reactivity = -12.3862
+
+[one_fuel_pump_check_valve.frozen]
+coolant_highest_solid_share = 1
+coolant_half_solid_at = 240
+coolant_freezes_at = 79
+fuel_highest_solid_share = 1
+fuel_half_solid_at = 98.5
+fuel_freezes_at = 58
+highest_fuel = 1064.03
+at = 900
+highest_core_outlet = 980.761
+highest_graphite = 969.12
+lowest_coolant = 644.945
+lowest_fuel = 648.27
+highest_coolant = 895.618
+highest_power = 273.299
+final_fission_power = 143.886
+final_flow = 0.529409
+final_flow_loop_b = -0.00196716
+final_core_inlet = 853.592
+final_core_outlet = 961.055
+final_salt_reactivity = -23.8179
+final_graphite_reactivity = -12.3878
+
+[coolant_pumps.plain]
+coolant_freezes_at = 28.5
+fuel_freezes_at = inf
+highest_fuel = 949.652
+at = 0
+highest_core_outlet = 948.426
+highest_graphite = 953.426
+lowest_coolant = 644.264
+lowest_fuel = 839.512
+highest_coolant = 944.219
+highest_power = 273
+final_fission_power = 40.8776
+final_flow = 1.00469
+final_flow_loop_b = 1.00469
+final_core_inlet = 889.789
+final_core_outlet = 908.634
+final_salt_reactivity = -8.96338
+final_graphite_reactivity = 9.08322
+
+[coolant_pumps.frozen]
+coolant_highest_solid_share = 1
+coolant_half_solid_at = 66.5
+coolant_freezes_at = 28.5
+fuel_highest_solid_share = 0
+fuel_half_solid_at = inf
+fuel_freezes_at = inf
+highest_fuel = 949.652
+at = 0
+highest_core_outlet = 948.426
+highest_graphite = 953.426
+lowest_coolant = 645.581
+lowest_fuel = 839.512
+highest_coolant = 944.23
+highest_power = 273
+final_fission_power = 62.6105
+final_flow = 1.00519
+final_flow_loop_b = 1.00519
+final_core_inlet = 886.126
+final_core_outlet = 911.39
+final_salt_reactivity = -8.12643
+final_graphite_reactivity = 10.9389
+
+[fuel_pumps_runback_after_40.plain]
+coolant_freezes_at = inf
+fuel_freezes_at = inf
+highest_fuel = 1024.11
+at = 900
+highest_core_outlet = 1024.11
+highest_graphite = 1016.4
+lowest_coolant = 677.209
+lowest_fuel = 708.894
+highest_coolant = 866.496
+highest_power = 273.466
+final_fission_power = 52.3404
+final_flow = 0.0500121
+final_flow_loop_b = 0.0500121
+final_core_inlet = 834.068
+final_core_outlet = 1024.11
+final_salt_reactivity = -64.1216
+final_graphite_reactivity = -24.6872
+
+[fuel_pumps_runback_after_40.frozen]
+coolant_highest_solid_share = 0
+coolant_half_solid_at = inf
+coolant_freezes_at = inf
+fuel_highest_solid_share = 0
+fuel_half_solid_at = inf
+fuel_freezes_at = inf
+highest_fuel = 1024.11
+at = 900
+highest_core_outlet = 1024.11
+highest_graphite = 1016.4
+lowest_coolant = 677.209
+lowest_fuel = 708.894
+highest_coolant = 866.496
+highest_power = 273.466
+final_fission_power = 52.3404
+final_flow = 0.0500121
+final_flow_loop_b = 0.0500121
+final_core_inlet = 834.068
+final_core_outlet = 1024.11
+final_salt_reactivity = -64.1216
+final_graphite_reactivity = -24.6872
+
+[fuel_pumps_runback_after_40_coast_1p7.plain]
+coolant_freezes_at = inf
+fuel_freezes_at = 54
+highest_fuel = 1028.03
+at = 900
+highest_core_outlet = 1027.63
+highest_graphite = 1018.74
+lowest_coolant = 673.093
+lowest_fuel = 696.088
+highest_coolant = 866.496
+highest_power = 273.685
+final_fission_power = 53.2142
+final_flow = 0.0509503
+final_flow_loop_b = 0.0509503
+final_core_inlet = 831.946
+final_core_outlet = 1027.63
+final_salt_reactivity = -67.9034
+final_graphite_reactivity = -28.3522
+
+[fuel_pumps_runback_after_40_coast_1p7.frozen]
+coolant_highest_solid_share = 0
+coolant_half_solid_at = inf
+coolant_freezes_at = inf
+fuel_highest_solid_share = 0.108248
+fuel_half_solid_at = inf
+fuel_freezes_at = 54
+highest_fuel = 1028.21
+at = 900
+highest_core_outlet = 1027.81
+highest_graphite = 1018.89
+lowest_coolant = 673.093
+lowest_fuel = 707.15
+highest_coolant = 866.496
+highest_power = 273.685
+final_fission_power = 53.086
+final_flow = 0.0509841
+final_flow_loop_b = 0.0509841
+final_core_inlet = 831.997
+final_core_outlet = 1027.81
+final_salt_reactivity = -67.9981
+final_graphite_reactivity = -28.5385
+
+[fuel_pumps_lift_10.plain]
+coolant_freezes_at = inf
+fuel_freezes_at = 75
+highest_fuel = 1098.74
+at = 900
+highest_core_outlet = 1096.23
+highest_graphite = 1089.72
+lowest_coolant = 659.498
+lowest_fuel = 698.775
+highest_coolant = 866.495
+highest_power = 273.48
+final_fission_power = 105.316
+final_flow = 0.118673
+final_flow_loop_b = 0.118673
+final_core_inlet = 762.621
+final_core_outlet = 1096.23
+final_salt_reactivity = -46.4284
+final_graphite_reactivity = -30.762
+
+[fuel_pumps_lift_10.frozen]
+coolant_highest_solid_share = 0
+coolant_half_solid_at = inf
+coolant_freezes_at = inf
+fuel_highest_solid_share = 0.0531902
+fuel_half_solid_at = inf
+fuel_freezes_at = 75
+highest_fuel = 1099.04
+at = 900
+highest_core_outlet = 1096.53
+highest_graphite = 1089.98
+lowest_coolant = 659.445
+lowest_fuel = 707.15
+highest_coolant = 866.495
+highest_power = 273.48
+final_fission_power = 105.506
+final_flow = 0.118764
+final_flow_loop_b = 0.118764
+final_core_inlet = 762.768
+final_core_outlet = 1096.53
+final_salt_reactivity = -46.419
+final_graphite_reactivity = -30.7644
+
+[fuel_pumps.finer]
+coolant_highest_solid_share = 0.0323881
+coolant_half_solid_at = inf
+coolant_freezes_at = 106.75
+fuel_highest_solid_share = 0.479285
+fuel_half_solid_at = inf
+fuel_freezes_at = 66.75
+highest_fuel = 1080.58
+at = 900
+highest_core_outlet = 1073.41
+highest_graphite = 1065.13
+lowest_coolant = 658.15
+lowest_fuel = 707.15
+highest_coolant = 866.357
+highest_power = 273.407
+final_fission_power = 64.3981
+final_flow = 0.0640521
+final_flow_loop_b = 0.0640521
+final_core_inlet = 707.15
+final_core_outlet = 1073.41
+final_salt_reactivity = -50.6181
+final_graphite_reactivity = -39.7965

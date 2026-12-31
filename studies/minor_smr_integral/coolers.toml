@@ -1,0 +1,58 @@
+# Written by coolers.py. K, W, kg. `working`: coolers left; the design has three.
+
+[[case]]
+working = 3
+side = "air"
+graphite_peak = 1004.2
+graphite_limit = 1023.1
+tank_peak = 974.2
+tank_limit = 1033.0
+gas_cold = 316.6
+gas_cold_limit = 338.7
+heat_in_operation = 1854082.3
+
+[[case]]
+working = 2
+side = "air"
+graphite_peak = 1006.5
+graphite_limit = 1023.1
+tank_peak = 975.5
+tank_limit = 1033.0
+gas_cold = 327.1
+gas_cold_limit = 338.7
+heat_in_operation = 1790935.6
+
+[[case]]
+working = 1
+side = "air"
+graphite_peak = 1017.6
+graphite_limit = 1023.1
+tank_peak = 1000.4
+tank_limit = 1033.0
+gas_cold = 364.9
+gas_cold_limit = 338.7
+heat_in_operation = 1550242.9
+
+[[case]]
+working = 2
+side = "pool"
+graphite_peak = 1019.8
+graphite_limit = 1023.1
+tank_peak = 1002.8
+tank_limit = 1033.0
+gas_cold = 373.2
+gas_cold_limit = 338.7
+heat_in_operation = 1562923.9
+water_for_7_days = 269269.4
+
+[[case]]
+working = 1
+side = "pool"
+graphite_peak = 1023.1
+graphite_limit = 1023.1
+tank_peak = 1009.9
+tank_limit = 1033.0
+gas_cold = 373.5
+gas_cold_limit = 338.7
+heat_in_operation = 1504833.2
+water_for_7_days = 268024.1

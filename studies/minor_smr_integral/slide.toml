@@ -1,0 +1,48 @@
+# Written by slide.py. pcm, cm.
+
+[middle]
+moved = 0
+keff_1 = 1.05423
+keff_1_error = 0.00031
+keff_2 = 1.05369
+keff_2_error = 0.00030
+keff_3 = 1.05375
+keff_3_error = 0.00028
+keff_4 = 1.05323
+keff_4_error = 0.00032
+keff_5 = 1.05372
+keff_5_error = 0.00031
+keff_6 = 1.05396
+keff_6_error = 0.00029
+keff_7 = 1.05381
+keff_7_error = 0.00032
+keff_8 = 1.05459
+keff_8_error = 0.00030
+keff = 1.05388
+error = 0.00011
+
+[aside]
+moved = 1.73
+keff_1 = 1.05391
+keff_1_error = 0.00032
+keff_2 = 1.05342
+keff_2_error = 0.00029
+keff_3 = 1.05365
+keff_3_error = 0.00029
+keff_4 = 1.05396
+keff_4_error = 0.00028
+keff_5 = 1.05375
+keff_5_error = 0.00030
+keff_6 = 1.05342
+keff_6_error = 0.00028
+keff_7 = 1.05357
+keff_7_error = 0.00030
+keff_8 = 1.05326
+keff_8_error = 0.00032
+keff = 1.05362
+error = 0.00010
+
+[change]
+reactivity = -23.5
+error = 14
+two_errors_up = 50.5

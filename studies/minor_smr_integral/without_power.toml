@@ -1,0 +1,138 @@
+# Written by without_power.py. K, kg/s, kg, W, Pa, mol, m^2.
+
+[cooler_6_m2]
+area = 6
+hottest_metal = 987.11
+hottest_metal_at_h = 31.944
+coldest_in_7_days = 784.98
+days_until_it_freezes = 30
+flow_after_an_hour = 20.58
+water_in_7_days = 40654
+lost_in_operation = 79313
+film = 153.7
+
+[cooler_8_m2]
+area = 8
+hottest_metal = 935.48
+hottest_metal_at_h = 25.942
+coldest_in_7_days = 784.33
+days_until_it_freezes = 30
+flow_after_an_hour = 20.847
+water_in_7_days = 42074
+lost_in_operation = 1.0575e+05
+film = 153.7
+
+[cooler_10_m2]
+area = 10
+hottest_metal = 898.12
+hottest_metal_at_h = 20.319
+coldest_in_7_days = 759.48
+days_until_it_freezes = 30
+flow_after_an_hour = 20.991
+water_in_7_days = 43098
+lost_in_operation = 1.3219e+05
+film = 153.7
+
+[cooler_12_m2]
+area = 12
+hottest_metal = 871.29
+hottest_metal_at_h = 14.555
+coldest_in_7_days = 725.82
+days_until_it_freezes = 19.544
+flow_after_an_hour = 21.099
+water_in_7_days = 43886
+lost_in_operation = 1.5863e+05
+film = 153.7
+
+[cooler_15_m2]
+area = 15
+hottest_metal = 844.63
+hottest_metal_at_h = 8.4209
+coldest_in_7_days = 687.13
+days_until_it_freezes = 11.043
+flow_after_an_hour = 21.237
+water_in_7_days = 44792
+lost_in_operation = 1.9828e+05
+film = 153.7
+
+[cooler_20_m2]
+area = 20
+hottest_metal = 822.73
+hottest_metal_at_h = 2.9277
+coldest_in_7_days = 641.21
+days_until_it_freezes = 5.2369
+flow_after_an_hour = 21.393
+water_in_7_days = 45866
+lost_in_operation = 2.6438e+05
+film = 153.7
+
+[cooler_30_m2]
+area = 30
+hottest_metal = 811.89
+hottest_metal_at_h = 0.10555
+coldest_in_7_days = 583.89
+days_until_it_freezes = 1.8819
+flow_after_an_hour = 20.769
+water_in_7_days = 47208
+lost_in_operation = 3.9656e+05
+film = 153.7
+
+[spill_0_percent_drops]
+peak_pressure = 56501
+vapour_mol = 3591.1
+vapour_mol_after_an_hour = 3591.1
+gas_peak = 475.24
+vapour_kg = 243.47
+in_the_hall_g_per_m3 = 69.576
+at_500_m_mg_per_m3 = 0.0066064
+share_of_the_salt = 0.012098
+
+[spill_2_percent_drops]
+peak_pressure = 81761
+vapour_mol = 7107
+vapour_mol_after_an_hour = 7107
+gas_peak = 542.2
+vapour_kg = 481.85
+in_the_hall_g_per_m3 = 137.7
+at_500_m_mg_per_m3 = 0.013074
+share_of_the_salt = 0.023943
+
+[reactor]
+power = 2.73e+08
+heat_on_coils_after_an_hour = 4.462e+05
+
+[coolers_3_power_100]
+tank_wall = 900.06
+gas_in = 581.98
+gas_outlet = 334.14
+watts = 3.9826e+06
+
+[coolers_2_power_100]
+tank_wall = 900.44
+gas_in = 582.24
+gas_outlet = 371.63
+watts = 3.3855e+06
+
+[coolers_2_power_75]
+tank_wall = 866.32
+gas_in = 565.77
+gas_outlet = 360.05
+watts = 3.0178e+06
+
+[coolers_2_power_50]
+tank_wall = 826.73
+gas_in = 547.34
+gas_outlet = 348.76
+watts = 2.6211e+06
+
+[coolers_2_power_25]
+tank_wall = 736.8
+gas_in = 522.34
+gas_outlet = 338.97
+watts = 2.1712e+06
+
+[coolers_2_power_0]
+tank_wall = 400
+gas_in = 494.61
+gas_outlet = 330.47
+watts = 1.7159e+06

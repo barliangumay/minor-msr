@@ -1,0 +1,66 @@
+# Written by pumps_follow.py. K; power over full power. share: part of the change of the steam that the fuel pumps follow. Worst of years 1 and 30, weak and strong feedback.
+
+[share_0]
+wall_moves = 34.23
+power_minus_steam_after_ten_minutes = 0.0162
+fuel_high = 940.53
+graphite_high = 943.84
+fuel_low = 836.76
+coolant_low = 705.49
+coolant_high = 886.66
+power_high = 1.0344
+outlet_end_of_hold = 915.42
+inlet_end_of_hold = 865.34
+generators_end_of_hold = 0.32911
+
+[share_40]
+wall_moves = 33.68
+power_minus_steam_after_ten_minutes = 0.019
+fuel_high = 942.54
+graphite_high = 945.45
+fuel_low = 837.26
+coolant_low = 706.03
+coolant_high = 889.78
+power_high = 1.0344
+outlet_end_of_hold = 926.83
+inlet_end_of_hold = 862.96
+generators_end_of_hold = 0.32713
+
+[share_60]
+wall_moves = 32.09
+power_minus_steam_after_ten_minutes = 0.0199
+fuel_high = 944.66
+graphite_high = 947.24
+fuel_low = 837.37
+coolant_low = 706.14
+coolant_high = 889.05
+power_high = 1.0362
+outlet_end_of_hold = 934.34
+inlet_end_of_hold = 860.43
+generators_end_of_hold = 0.33161
+
+[share_80]
+wall_moves = 28.82
+power_minus_steam_after_ten_minutes = 0.0183
+fuel_high = 954.23
+graphite_high = 954.71
+fuel_low = 837.29
+coolant_low = 706.05
+coolant_high = 881.61
+power_high = 1.0374
+outlet_end_of_hold = 943.83
+inlet_end_of_hold = 856.3
+generators_end_of_hold = 0.35361
+
+[share_100]
+wall_moves = 28.27
+power_minus_steam_after_ten_minutes = 0.00946
+fuel_high = 965.32
+graphite_high = 964.27
+fuel_low = 831.66
+coolant_low = 706.58
+coolant_high = 875.41
+power_high = 1.0318
+outlet_end_of_hold = 956.54
+inlet_end_of_hold = 849.47
+generators_end_of_hold = 0.54424

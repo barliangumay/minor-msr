@@ -1,0 +1,10 @@
+# Written by run_coupled.py. Reactivity in pcm, temperatures in K, flow in m^3/s.
+circulation_loss = 237.3
+circulation_loss_measured = [209.2, 11.1]  # value, sigma
+power_defect_10MW = 420.3
+core_flow = 0.06806
+bypass_flow = 0.00741
+outlet_temperature = 938.09
+max_salt_temperature = 957.35
+max_graphite_temperature = 977.70
+peak_power_density_W_m3 = 6.935e+06

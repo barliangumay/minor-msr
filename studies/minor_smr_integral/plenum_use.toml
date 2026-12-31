@@ -1,0 +1,94 @@
+# Written by plenum_use.py. K, Pa, m, m/s.
+
+[base]
+channel_drop = 2565.1
+lowest = -0.30105
+highest = 0.14274
+plenum_drop = 4881.8
+hottest_outlet = 998.29
+hottest_outlet_even_flow = 1010.6
+at_radius = 0.0564
+edge_outlet = 902
+edge_outlet_even_flow = 884.51
+
+[fine]
+channel_drop = 2565.1
+lowest = -0.29332
+highest = 0.14801
+plenum_drop = 5044.5
+hottest_outlet = 1003.7
+hottest_outlet_even_flow = 1010.6
+at_radius = 0.0022
+edge_outlet = 900.27
+edge_outlet_even_flow = 882.84
+
+[orifices_5_kPa]
+channel_drop = 5000
+lowest = -0.16047
+highest = 0.077864
+plenum_drop = 5090.8
+hottest_outlet = 1006
+hottest_outlet_even_flow = 1010.6
+at_radius = 0.0564
+edge_outlet = 892.11
+edge_outlet_even_flow = 884.51
+
+[orifices_10_kPa]
+channel_drop = 10000
+lowest = -0.086229
+highest = 0.043226
+plenum_drop = 5569.1
+hottest_outlet = 1009.6
+hottest_outlet_even_flow = 1010.6
+at_radius = 0.0043
+edge_outlet = 888.2
+edge_outlet_even_flow = 884.51
+
+[orifices_20_kPa]
+channel_drop = 20000
+lowest = -0.044078
+highest = 0.022597
+plenum_drop = 6660.4
+hottest_outlet = 1010.3
+hottest_outlet_even_flow = 1010.6
+at_radius = 0.0043
+edge_outlet = 886.32
+edge_outlet_even_flow = 884.51
+
+[height_300_mm]
+channel_drop = 2565.1
+lowest = -0.23449
+highest = 0.21817
+plenum_drop = 5102.1
+hottest_outlet = 1000.9
+hottest_outlet_even_flow = 1010.6
+at_radius = 0.0564
+edge_outlet = 898
+edge_outlet_even_flow = 884.51
+
+[rod_hole_50_K_channels_as_designed]
+speed = 0.61314
+share_of_the_flow = 0.059664
+own_drop = 912.52
+left_for_the_hole = 1652.5
+hole_diameter = 0.1021
+
+[rod_hole_50_K_orifices_10_kPa]
+speed = 0.61314
+share_of_the_flow = 0.059664
+own_drop = 912.52
+left_for_the_hole = 9087.5
+hole_diameter = 0.066672
+
+[rod_hole_25_K_channels_as_designed]
+speed = 1.2263
+share_of_the_flow = 0.11933
+own_drop = 3339.7
+left_for_the_hole = -774.6
+
+[rod_hole_25_K_orifices_10_kPa]
+speed = 1.2263
+share_of_the_flow = 0.11933
+own_drop = 3339.7
+left_for_the_hole = 6660.3
+hole_diameter = 0.10191

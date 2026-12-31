@@ -1,0 +1,33 @@
+# Written by stop.py.
+
+[[case]]
+core = "compact"
+corrected = false
+last_run = 3
+aim = 1.0504
+highest_keff_at_4_years = 1.0476
+years_more = 0.89
+
+[[case]]
+core = "compact"
+corrected = true
+last_run = 3
+aim = 1.0504
+highest_keff_at_4_years = 1.0476
+years_more = 0.55
+
+[[case]]
+core = "balanced"
+corrected = false
+last_run = 7.5
+aim = 1.0504
+highest_keff_at_10_years = 1.0415
+years_more = 2
+
+[[case]]
+core = "balanced"
+corrected = true
+last_run = 7.5
+aim = 1.0504
+highest_keff_at_10_years = 1.0415
+years_more = 1.5

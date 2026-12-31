@@ -1,0 +1,53 @@
+# Written by gaps.py. Hand estimates; properties of the metal and graphite are rounded and not sourced.
+[rods]
+cooling_900_to_823_K = 543.7
+xenon = 951.7
+margin = 1000
+need = 2495
+worth_3_rods = 4937
+worth_6_rods = 6510
+worth_6_rods_one_stuck = 5150
+[vessel_wall]
+heat_flux_out_W_m2 = 1.374e+04
+rise_from_heat_loss = 38.78
+rise_from_radiation = 9.739
+stress_heat_loss_MPa = 67.87
+stress_radiation_MPa = 17.04
+allowable_MPa = 24.13
+[expansion]
+gap_design_mm = 6.35
+gap_grows_mm = 14.45
+graphite_free_above_mm = 30.97
+more_salt_beside_m3 = 1.525
+more_salt_above_m3 = 0.7587
+vessel_longer_mm = 88.47
+[graphite]
+weight_t = 234
+lift_t = 283.9
+net_lift_t = 49.87
+force_of_core_drop_t = 3.843
+[tubes]
+coolant_speed = 0.9414
+shedding_Hz = 39.53
+longest_span_m = 0.4805
+fuel_pressure_stress_MPa = 4.246
+[sideways]
+mass_t = 508.7
+force_MN = 1.497
+bending_stress_MPa = 6.064
+with_weight_and_pressure_MPa = 20.58
+frequency_Hz = 16.71
+allowable_MPa = 24.13
+[neutrons]
+vessel_fast_fluence = 6.806e+19
+compared_with = 1e+21
+vessel_thermal_fluence = 1.795e+21
+boron_10_appm = 113.2
+helium_appm_after_30_years = 108.4
+helium_appm_after_3_years = 30.72
+[tritium]
+Ci_a_day_year_0 = 4708
+Ci_a_day_year_1 = 1841
+Ci_a_day_year_5.5 = 605.3
+Ci_a_day_year_10 = 610.9
+Ci_a_day_year_30 = 664.9

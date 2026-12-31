@@ -1,0 +1,10 @@
+# Written by run.py. Reactivity in pcm, temperatures in K. [value, one sigma].
+openmc_version = "0.16.0"
+keff_zero_power = [1.04594, 0.00050]
+keff_10MW = [1.04242, 0.00031]
+power_defect = [323, 54]
+power_defect_diffusion = 409.4
+outlet_temperature = 938.09
+max_zone_salt_temperature = 949.05
+max_zone_graphite_temperature = 971.79
+zone_power_W = [[6.001e+05, 9.017e+05], [1.042e+06, 1.576e+06], [1.056e+06, 1.6e+06], [6.324e+05, 9.88e+05]]  # layers bottom up, [inner, outer] ring

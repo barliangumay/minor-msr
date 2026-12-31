@@ -1,0 +1,16 @@
+# Written by run.py.
+cells = [[39, 59], [78, 118], [156, 236]]
+keff_by_mesh = [1.02929, 1.02762, 1.02695]
+keff_diffusion = 1.02762
+keff_openmc = 1.02756
+fuel_coefficient_per_K = [-7.763e-05, -6.734e-05]  # diffusion, OpenMC one seed
+graphite_coefficient_per_K = [-5.436e-05, -4.902e-05]
+fuel_coefficient_five_seeds_per_K = [-7.0986e-05, 1.9e-06]
+graphite_coefficient_five_seeds_per_K = [-5.1411e-05, 1.2e-06]
+power_rms_difference = 0.08476
+power_max_difference = 0.2807
+peak_power = [2.116, 2.199]  # diffusion, OpenMC
+radial_diffusion = [1.42, 1.508, 1.59, 1.584, 1.488, 1.334, 1.137, 0.907, 0.6504, 0.3947]
+radial_openmc = [1.217, 1.625, 1.6, 1.568, 1.517, 1.314, 1.15, 0.9044, 0.6443, 0.387]
+axial_diffusion = [0.4445, 0.775, 1.023, 1.202, 1.306, 1.33, 1.271, 1.134, 0.9173, 0.5974]
+axial_openmc = [0.4448, 0.7939, 1.041, 1.216, 1.318, 1.338, 1.269, 1.126, 0.9035, 0.5491]
