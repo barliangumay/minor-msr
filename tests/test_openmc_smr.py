@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pytest
 
 from minor.adapters.openmc_msre import load_spec, salt_weight_percent
@@ -106,3 +108,22 @@ def test_profiles_recover_a_known_peak():
     assert found["power_peak"] == pytest.approx(1 / mean, rel=0.01)
     assert found["power_radial"] == pytest.approx(np.sin(1.2) / 1.2 / mean, rel=0.01)
     assert found["fast_flux"] == pytest.approx(5 / mean / 1.602176634e-19, rel=0.01)
+
+
+def test_every_point_of_a_core_with_rods_is_in_one_cell(monkeypatch):
+    """`&=` on a region once put the graphite of the reflector over the rods, and k changed from run to run."""
+    pytest.importorskip("openmc")
+    monkeypatch.syspath_prepend(str(Path(__file__).parent.parent / "studies" / "minor_smr_integral"))
+    from rods import GUIDES, WARM, places
+    from surroundings import model
+
+    spots = places()
+    models = [model(WARM, spots[:count], guides=(spots, *GUIDES[guide])) for guide in GUIDES for count in (0, 5)] + [model(WARM, spots)]
+    models.append(core_model(load_spec(), 0.1, 200, rod=(5.0, -20.0)))
+    for built in models:
+        cells = built.geometry.root_universe.cells.values()
+        for middle in (0.0, spots[0][0]):  # the rod of core_model is on the axis, the first of the six is not
+            for x in (0.0, 5.05, 5.3, 5.55, 5.65, 9.0):
+                for z in (-50.0, 0.1, 50.0):
+                    found = [c.id for c in cells if (middle + x, 0.0, z) in c.region]
+                    assert len(found) == 1, (middle + x, z, found)

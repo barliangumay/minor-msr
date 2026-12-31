@@ -50,6 +50,10 @@ uv run python -c 'from minor.transient import run_transient; print(run_transient
 
 Comments and result files mention the manual, the research papers and files in `docs/`. These are not part of this repository.
 
+## Known issue
+
+Until 31 December 2026 the geometry in `studies/minor_smr_integral/surroundings.py` had an error: the graphite of the reflector also covered the control rods and their guides. k of cases with rods or tubes could come out up to 3500 pcm too high. The code is corrected. These result files in `studies/minor_smr_integral/` were made before the correction and are being calculated again: `rods.toml`, `rods_keff.toml`, `start_up.toml`, `second_shutdown.toml`, the part `[rods]` of `surroundings.toml` and what `gaps.toml` takes from it. Cases without rods are not affected.
+
 ## Teaching notebooks
 
 Start Jupyter from the repository root and open the `notebooks` folder. One notebook per phenomenon, in [notebooks/](notebooks): circulating precursors, temperature feedback, pump trip, heat sink, xenon, decay heat with fuel drain, and the 1D loop.

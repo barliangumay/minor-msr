@@ -68,11 +68,11 @@ def model(temperature, rods=(), around=False, gap=None, layer=0.0, particles=100
                     region = -surface & +z0 & -z1
                     cells.append(openmc.Cell(fill=fills[what], region=region if before is None else region & +before))
                     before = surface
-                space &= +before
+                space = space & +before  # not &=, which would change `inside` too and put the reflector into the rods
         for x, y in () if guides else rods:
             rod = openmc.ZCylinder(x0=x, y0=y, r=RADIUS)
             cells.append(openmc.Cell(fill=absorber, region=-rod & +z0 & -z1))
-            space &= +rod
+            space = space & +rod
         cells.append(openmc.Cell(fill=lattice, region=space))
     else:
         cells.append(openmc.Cell(fill=lattice, region=inside))
