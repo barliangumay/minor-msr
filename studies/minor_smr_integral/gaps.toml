@@ -4,9 +4,9 @@ cooling_900_to_823_K = 543.7
 xenon = 951.7
 margin = 1000
 need = 2495
-worth_3_rods = 4937
-worth_6_rods = 6510
-worth_6_rods_one_stuck = 5150
+worth_3_rods = 5157
+worth_6_rods = 7486
+worth_6_rods_one_stuck = 6783
 [vessel_wall]
 heat_flux_out_W_m2 = 1.374e+04
 rise_from_heat_loss = 38.78

@@ -1,0 +1,2381 @@
+# Written by leak_restart.py. Pa over the atmosphere, kg/s, K, MW, pcm, s. kind: temperature coefficients as they are (0), two standard errors weaker (1) or stronger (-1).
+tank_pressure = 850000
+
+[pressure.both_run]
+fuel_top = 7.6823e+05
+fuel_foot = 2.7844e+05
+coolant_top = 8.5e+05
+coolant_foot = 1.0229e+06
+excess_top = 81773
+excess_foot = 7.4443e+05
+flow = 2.3633
+
+[pressure.coolant_stopped]
+fuel_top = 7.6823e+05
+fuel_foot = 2.7844e+05
+coolant_top = 8.5e+05
+coolant_foot = 9.1732e+05
+excess_top = 81773
+excess_foot = 6.3888e+05
+flow = 2.189
+
+[pressure.fuel_stopped]
+fuel_top = 69938
+fuel_foot = 1.5042e+05
+coolant_top = 8.5e+05
+coolant_foot = 1.0229e+06
+excess_top = 7.8006e+05
+excess_foot = 8.7245e+05
+flow = 2.6871
+
+[pressure.both_stopped]
+fuel_top = 69938
+fuel_foot = 1.5042e+05
+coolant_top = 8.5e+05
+coolant_foot = 9.1732e+05
+excess_top = 7.8006e+05
+excess_foot = 7.669e+05
+flow = 2.5493
+
+[gas]
+flow = 2.6871
+kg_for_40_kPa = 76.569
+seconds_for_40_kPa = 28.495
+pressure_after_1_min = 84226
+pressure_after_10_min = 8.4226e+05
+gas_flow_if_open = 0.9153
+sodium_fluoride_kg = 1193.5
+purge_days_1 = 1.4439
+purge_days_3 = 0.48129
+
+[worth.year_0]
+kg = [0, 1, 3, 10, 30, 100]
+pcm = [0.0, -952.1, -2988.6, -10032.4, -30483.5, -101189.3]
+error = [68.0, 89.4, 88.7, 87.5, 84.4, 75.6]
+pcm_per_kg = -952.12
+pcm_per_kg_error = 89.376
+pcm_a_day_of_a_small_leak = -952.12
+kg_boron_for_1000_pcm = 0.10008
+sodium_of_2000_kg = -1613.7
+sodium_error = 98.3
+
+[worth.year_30]
+kg = [0, 1, 3, 10, 30, 100]
+pcm = [0.0, -698.6, -1881.7, -6237.5, -18132.4, -60253.8]
+error = [67.0, 89.9, 94.0, 91.3, 89.3, 81.3]
+pcm_per_kg = -698.59
+pcm_per_kg_error = 89.939
+pcm_a_day_of_a_small_leak = -698.59
+kg_boron_for_1000_pcm = 0.1364
+sodium_of_2000_kg = -1041.7
+sodium_error = 93.3
+
+[[run]]
+case = "tube"
+year = 0
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 721.66
+coolant_low = 658.15
+coolant_freezes_at = 369
+fuel_end = 735.56
+power_end = 1.2312e-05
+
+[[run]]
+case = "tube"
+year = 0
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 721.66
+coolant_low = 658.15
+coolant_freezes_at = 369
+fuel_end = 735.56
+power_end = 1.2298e-05
+
+[[run]]
+case = "tube"
+year = 1
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 721.66
+coolant_low = 658.15
+coolant_freezes_at = 369
+fuel_end = 735.56
+power_end = 9.5137e-06
+
+[[run]]
+case = "tube"
+year = 1
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 721.66
+coolant_low = 658.15
+coolant_freezes_at = 369
+fuel_end = 735.56
+power_end = 9.5033e-06
+
+[[run]]
+case = "tube"
+year = 5.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 721.66
+coolant_low = 658.15
+coolant_freezes_at = 369
+fuel_end = 735.56
+power_end = 9.5219e-06
+
+[[run]]
+case = "tube"
+year = 5.5
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 721.66
+coolant_low = 658.15
+coolant_freezes_at = 369
+fuel_end = 735.56
+power_end = 9.5112e-06
+
+[[run]]
+case = "tube"
+year = 16.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 721.67
+coolant_low = 658.15
+coolant_freezes_at = 370
+fuel_end = 735.57
+power_end = 1.6099e-05
+
+[[run]]
+case = "tube"
+year = 16.5
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 721.67
+coolant_low = 658.15
+coolant_freezes_at = 370
+fuel_end = 735.57
+power_end = 1.6079e-05
+
+[[run]]
+case = "tube"
+year = 30
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 721.67
+coolant_low = 658.15
+coolant_freezes_at = 370
+fuel_end = 735.57
+power_end = 1.5974e-05
+
+[[run]]
+case = "tube"
+year = 30
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 721.67
+coolant_low = 658.15
+coolant_freezes_at = 370
+fuel_end = 735.57
+power_end = 1.5943e-05
+
+[[run]]
+case = "tube_cut_10_s"
+year = 0
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.21
+coolant_low = 708.47
+fuel_end = 843.85
+power_end = 1.2122e-05
+
+[[run]]
+case = "tube_cut_10_s"
+year = 0
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.21
+coolant_low = 708.47
+fuel_end = 843.85
+power_end = 1.2118e-05
+
+[[run]]
+case = "tube_cut_10_s"
+year = 1
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.12
+coolant_low = 708.47
+fuel_end = 843.81
+power_end = 9.4189e-06
+
+[[run]]
+case = "tube_cut_10_s"
+year = 1
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.12
+coolant_low = 708.47
+fuel_end = 843.81
+power_end = 9.4157e-06
+
+[[run]]
+case = "tube_cut_10_s"
+year = 5.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.12
+coolant_low = 708.47
+fuel_end = 843.81
+power_end = 9.4231e-06
+
+[[run]]
+case = "tube_cut_10_s"
+year = 5.5
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.12
+coolant_low = 708.47
+fuel_end = 843.8
+power_end = 9.4199e-06
+
+[[run]]
+case = "tube_cut_10_s"
+year = 16.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.33
+coolant_low = 708.47
+fuel_end = 843.9
+power_end = 1.5906e-05
+
+[[run]]
+case = "tube_cut_10_s"
+year = 16.5
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.33
+coolant_low = 708.47
+fuel_end = 843.9
+power_end = 1.59e-05
+
+[[run]]
+case = "tube_cut_10_s"
+year = 30
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.32
+coolant_low = 708.47
+fuel_end = 843.9
+power_end = 1.5792e-05
+
+[[run]]
+case = "tube_cut_10_s"
+year = 30
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.32
+coolant_low = 708.47
+fuel_end = 843.9
+power_end = 1.5782e-05
+
+[[run]]
+case = "tube_cut_30_s"
+year = 0
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.42
+coolant_low = 708.35
+fuel_end = 833.48
+power_end = 1.2304e-05
+
+[[run]]
+case = "tube_cut_30_s"
+year = 0
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.42
+coolant_low = 708.35
+fuel_end = 833.48
+power_end = 1.2299e-05
+
+[[run]]
+case = "tube_cut_30_s"
+year = 1
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.39
+coolant_low = 708.35
+fuel_end = 833.44
+power_end = 9.5544e-06
+
+[[run]]
+case = "tube_cut_30_s"
+year = 1
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.39
+coolant_low = 708.35
+fuel_end = 833.44
+power_end = 9.5505e-06
+
+[[run]]
+case = "tube_cut_30_s"
+year = 5.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.39
+coolant_low = 708.35
+fuel_end = 833.44
+power_end = 9.5592e-06
+
+[[run]]
+case = "tube_cut_30_s"
+year = 5.5
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.39
+coolant_low = 708.35
+fuel_end = 833.44
+power_end = 9.5552e-06
+
+[[run]]
+case = "tube_cut_30_s"
+year = 16.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.47
+coolant_low = 708.36
+fuel_end = 833.53
+power_end = 1.6141e-05
+
+[[run]]
+case = "tube_cut_30_s"
+year = 16.5
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.47
+coolant_low = 708.36
+fuel_end = 833.53
+power_end = 1.6133e-05
+
+[[run]]
+case = "tube_cut_30_s"
+year = 30
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.47
+coolant_low = 708.36
+fuel_end = 833.53
+power_end = 1.6024e-05
+
+[[run]]
+case = "tube_cut_30_s"
+year = 30
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.47
+coolant_low = 708.36
+fuel_end = 833.52
+power_end = 1.6012e-05
+
+[[run]]
+case = "tube_shut_10_s_cut_10_s"
+year = 0
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.22
+coolant_low = 708.47
+fuel_end = 843.88
+power_end = 4.5746e-05
+
+[[run]]
+case = "tube_shut_10_s_cut_10_s"
+year = 0
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.22
+coolant_low = 708.47
+fuel_end = 843.88
+power_end = 4.5688e-05
+
+[[run]]
+case = "tube_shut_10_s_cut_10_s"
+year = 1
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.13
+coolant_low = 708.47
+fuel_end = 843.83
+power_end = 3.5207e-05
+
+[[run]]
+case = "tube_shut_10_s_cut_10_s"
+year = 1
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.13
+coolant_low = 708.47
+fuel_end = 843.83
+power_end = 3.5163e-05
+
+[[run]]
+case = "tube_shut_10_s_cut_10_s"
+year = 5.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.13
+coolant_low = 708.47
+fuel_end = 843.83
+power_end = 3.5267e-05
+
+[[run]]
+case = "tube_shut_10_s_cut_10_s"
+year = 5.5
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.13
+coolant_low = 708.47
+fuel_end = 843.83
+power_end = 3.5222e-05
+
+[[run]]
+case = "tube_shut_10_s_cut_10_s"
+year = 16.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.33
+coolant_low = 708.47
+fuel_end = 843.95
+power_end = 5.9823e-05
+
+[[run]]
+case = "tube_shut_10_s_cut_10_s"
+year = 16.5
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.33
+coolant_low = 708.47
+fuel_end = 843.95
+power_end = 5.9735e-05
+
+[[run]]
+case = "tube_shut_10_s_cut_10_s"
+year = 30
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.33
+coolant_low = 708.47
+fuel_end = 843.95
+power_end = 5.9332e-05
+
+[[run]]
+case = "tube_shut_10_s_cut_10_s"
+year = 30
+kind = 1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 821.33
+coolant_low = 708.47
+fuel_end = 843.95
+power_end = 5.92e-05
+
+[[run]]
+case = "fuel_60"
+year = 0
+kind = 0
+fuel_high = 968.57
+graphite_high = 952.18
+power_high = 272.99
+fuel_low = 754.81
+coolant_low = 708.45
+reactivity_high = -2040.5
+power_after = 4.157
+fuel_end = 857.23
+power_end = 0.00034451
+
+[[run]]
+case = "fuel_60"
+year = 0
+kind = -1
+fuel_high = 966.8
+graphite_high = 951.69
+power_high = 272.98
+fuel_low = 754.76
+coolant_low = 708.45
+reactivity_high = -2010.8
+power_after = 4.0219
+fuel_end = 856.7
+power_end = 0.00034676
+
+[[run]]
+case = "fuel_60"
+year = 1
+kind = 0
+fuel_high = 970.87
+graphite_high = 952.73
+power_high = 273.01
+fuel_low = 754.87
+coolant_low = 708.45
+reactivity_high = -2228.9
+power_after = 3.715
+fuel_end = 857.73
+power_end = 0.0002389
+
+[[run]]
+case = "fuel_60"
+year = 1
+kind = -1
+fuel_high = 968.21
+graphite_high = 951.99
+power_high = 272.99
+fuel_low = 754.79
+coolant_low = 708.45
+reactivity_high = -2197.6
+power_after = 3.5384
+fuel_end = 856.94
+power_end = 0.00023881
+
+[[run]]
+case = "fuel_60"
+year = 5.5
+kind = 0
+fuel_high = 983.63
+graphite_high = 955.74
+power_high = 276.49
+fuel_low = 755.19
+coolant_low = 708.45
+reactivity_high = -2276.7
+power_after = 4.3914
+fuel_end = 860.92
+power_end = 0.00025388
+
+[[run]]
+case = "fuel_60"
+year = 5.5
+kind = -1
+fuel_high = 977.21
+graphite_high = 954.26
+power_high = 273.22
+fuel_low = 755.03
+coolant_low = 708.45
+reactivity_high = -2247.9
+power_after = 4.0332
+fuel_end = 859.34
+power_end = 0.00025098
+
+[[run]]
+case = "fuel_60"
+year = 16.5
+kind = 0
+fuel_high = 985.75
+graphite_high = 956.28
+power_high = 278.99
+fuel_low = 755.24
+coolant_low = 708.45
+reactivity_high = -2273.8
+power_after = 4.4949
+fuel_end = 861.41
+power_end = 0.00025608
+
+[[run]]
+case = "fuel_60"
+year = 16.5
+kind = -1
+fuel_high = 980.42
+graphite_high = 955.03
+power_high = 274.3
+fuel_low = 755.11
+coolant_low = 708.45
+reactivity_high = -2253.8
+power_after = 4.2103
+fuel_end = 860.15
+power_end = 0.00025345
+
+[[run]]
+case = "fuel_60"
+year = 30
+kind = 0
+fuel_high = 984.75
+graphite_high = 956.02
+power_high = 277.5
+fuel_low = 755.21
+coolant_low = 708.45
+reactivity_high = -2288.8
+power_after = 4.4339
+fuel_end = 861.17
+power_end = 0.00025176
+
+[[run]]
+case = "fuel_60"
+year = 30
+kind = -1
+fuel_high = 978.03
+graphite_high = 954.45
+power_high = 273.35
+fuel_low = 755.05
+coolant_low = 708.45
+reactivity_high = -2259.4
+power_after = 4.0636
+fuel_end = 859.54
+power_end = 0.00024874
+
+[[run]]
+case = "fuel_300"
+year = 0
+kind = 0
+fuel_high = 976.16
+graphite_high = 957.53
+power_high = 272.99
+fuel_low = 747.07
+coolant_low = 708.45
+reactivity_high = -2010.6
+power_after = 0.039279
+fuel_end = 853.66
+power_end = 1.4721e-05
+
+[[run]]
+case = "fuel_300"
+year = 0
+kind = -1
+fuel_high = 975.42
+graphite_high = 956.87
+power_high = 272.98
+fuel_low = 746.98
+coolant_low = 708.45
+reactivity_high = -1978.6
+power_after = 0.038672
+fuel_end = 853.15
+power_end = 1.4813e-05
+
+[[run]]
+case = "fuel_300"
+year = 1
+kind = 0
+fuel_high = 976.96
+graphite_high = 958.19
+power_high = 273.01
+fuel_low = 747.15
+coolant_low = 708.45
+reactivity_high = -2167.1
+power_after = 0.031595
+fuel_end = 854.16
+power_end = 1.0114e-05
+
+[[run]]
+case = "fuel_300"
+year = 1
+kind = -1
+fuel_high = 975.86
+graphite_high = 957.2
+power_high = 272.99
+fuel_low = 747.03
+coolant_low = 708.45
+reactivity_high = -2124.6
+power_after = 0.030852
+fuel_end = 853.38
+power_end = 1.0094e-05
+
+[[run]]
+case = "fuel_300"
+year = 5.5
+kind = 0
+fuel_high = 983.63
+graphite_high = 962.31
+power_high = 276.49
+fuel_low = 747.64
+coolant_low = 708.45
+reactivity_high = -2264.8
+power_after = 0.033967
+fuel_end = 857.31
+power_end = 1.0893e-05
+
+[[run]]
+case = "fuel_300"
+year = 5.5
+kind = -1
+fuel_high = 979.25
+graphite_high = 960.22
+power_high = 273.22
+fuel_low = 747.41
+coolant_low = 708.45
+reactivity_high = -2233.6
+power_after = 0.032626
+fuel_end = 855.74
+power_end = 1.0709e-05
+
+[[run]]
+case = "fuel_300"
+year = 16.5
+kind = 0
+fuel_high = 985.75
+graphite_high = 962.99
+power_high = 278.99
+fuel_low = 747.71
+coolant_low = 708.45
+reactivity_high = -2261.6
+power_after = 0.034306
+fuel_end = 857.78
+power_end = 1.1013e-05
+
+[[run]]
+case = "fuel_300"
+year = 16.5
+kind = -1
+fuel_high = 980.42
+graphite_high = 961.24
+power_high = 274.3
+fuel_low = 747.53
+coolant_low = 708.45
+reactivity_high = -2240
+power_after = 0.033263
+fuel_end = 856.55
+power_end = 1.0848e-05
+
+[[run]]
+case = "fuel_300"
+year = 30
+kind = 0
+fuel_high = 984.75
+graphite_high = 962.66
+power_high = 277.5
+fuel_low = 747.68
+coolant_low = 708.45
+reactivity_high = -2277.9
+power_after = 0.033988
+fuel_end = 857.55
+power_end = 1.081e-05
+
+[[run]]
+case = "fuel_300"
+year = 30
+kind = -1
+fuel_high = 979.52
+graphite_high = 960.47
+power_high = 273.35
+fuel_low = 747.44
+coolant_low = 708.45
+reactivity_high = -2246
+power_after = 0.032603
+fuel_end = 855.94
+power_end = 1.0617e-05
+
+[[run]]
+case = "fuel_1800"
+year = 0
+kind = 0
+fuel_high = 976.16
+graphite_high = 960.44
+power_high = 272.99
+fuel_low = 747.07
+coolant_low = 708.45
+reactivity_high = -1754.6
+power_after = 1.1305e-10
+fuel_end = 823.35
+power_end = 4.0892e-14
+
+[[run]]
+case = "fuel_1800"
+year = 0
+kind = -1
+fuel_high = 975.42
+graphite_high = 959.6
+power_high = 272.98
+fuel_low = 746.98
+coolant_low = 708.45
+reactivity_high = -1704.1
+power_after = 1.1268e-10
+fuel_end = 823.03
+power_end = 4.1734e-14
+
+[[run]]
+case = "fuel_1800"
+year = 1
+kind = 0
+fuel_high = 976.96
+graphite_high = 961.27
+power_high = 273.01
+fuel_low = 747.15
+coolant_low = 708.45
+reactivity_high = -2093.6
+power_after = 7.8424e-11
+fuel_end = 823.65
+power_end = 2.463e-14
+
+[[run]]
+case = "fuel_1800"
+year = 1
+kind = -1
+fuel_high = 975.86
+graphite_high = 960.01
+power_high = 272.99
+fuel_low = 747.03
+coolant_low = 708.45
+reactivity_high = -2029.5
+power_after = 7.7586e-11
+fuel_end = 823.18
+power_end = 2.486e-14
+
+[[run]]
+case = "fuel_1800"
+year = 5.5
+kind = 0
+fuel_high = 983.63
+graphite_high = 966.44
+power_high = 276.49
+fuel_low = 747.64
+coolant_low = 708.45
+reactivity_high = -2159.2
+power_after = 8.51e-11
+fuel_end = 825.56
+power_end = 2.6418e-14
+
+[[run]]
+case = "fuel_1800"
+year = 5.5
+kind = -1
+fuel_high = 979.25
+graphite_high = 963.87
+power_high = 273.22
+fuel_low = 747.41
+coolant_low = 708.45
+reactivity_high = -2108.6
+power_after = 8.307e-11
+fuel_end = 824.61
+power_end = 2.6465e-14
+
+[[run]]
+case = "fuel_1800"
+year = 16.5
+kind = 0
+fuel_high = 985.75
+graphite_high = 967.23
+power_high = 278.99
+fuel_low = 747.71
+coolant_low = 708.45
+reactivity_high = -2153.1
+power_after = 8.6025e-11
+fuel_end = 825.84
+power_end = 2.666e-14
+
+[[run]]
+case = "fuel_1800"
+year = 16.5
+kind = -1
+fuel_high = 980.42
+graphite_high = 965.19
+power_high = 274.3
+fuel_low = 747.53
+coolant_low = 708.45
+reactivity_high = -2118.3
+power_after = 8.4407e-11
+fuel_end = 825.09
+power_end = 2.6651e-14
+
+[[run]]
+case = "fuel_1800"
+year = 30
+kind = 0
+fuel_high = 984.75
+graphite_high = 966.85
+power_high = 277.5
+fuel_low = 747.68
+coolant_low = 708.45
+reactivity_high = -2181
+power_after = 8.4512e-11
+fuel_end = 825.71
+power_end = 2.6037e-14
+
+[[run]]
+case = "fuel_1800"
+year = 30
+kind = -1
+fuel_high = 979.52
+graphite_high = 964.2
+power_high = 273.35
+fuel_low = 747.44
+coolant_low = 708.45
+reactivity_high = -2129
+power_after = 8.2472e-11
+fuel_end = 824.73
+power_end = 2.6086e-14
+
+[[run]]
+case = "fuel_3600"
+year = 0
+kind = 0
+fuel_high = 976.16
+graphite_high = 960.44
+power_high = 272.99
+fuel_low = 735.48
+coolant_low = 708.45
+reactivity_high = -1481
+power_after = 6.284e-21
+fuel_end = 791.25
+power_end = 2.1809e-24
+
+[[run]]
+case = "fuel_3600"
+year = 0
+kind = -1
+fuel_high = 975.42
+graphite_high = 959.6
+power_high = 272.98
+fuel_low = 735.21
+coolant_low = 708.45
+reactivity_high = -1399.8
+power_after = 6.4042e-21
+fuel_end = 791.13
+power_end = 2.269e-24
+
+[[run]]
+case = "fuel_3600"
+year = 1
+kind = 0
+fuel_high = 976.96
+graphite_high = 961.27
+power_high = 273.01
+fuel_low = 735.74
+coolant_low = 708.45
+reactivity_high = -2032.2
+power_after = 3.5514e-21
+fuel_end = 791.37
+power_end = 1.0977e-24
+
+[[run]]
+case = "fuel_3600"
+year = 1
+kind = -1
+fuel_high = 975.86
+graphite_high = 960.01
+power_high = 272.99
+fuel_low = 735.33
+coolant_low = 708.45
+reactivity_high = -1949.9
+power_after = 3.5596e-21
+fuel_end = 791.18
+power_end = 1.1149e-24
+
+[[run]]
+case = "fuel_3600"
+year = 5.5
+kind = 0
+fuel_high = 983.63
+graphite_high = 966.44
+power_high = 276.49
+fuel_low = 737.32
+coolant_low = 708.45
+reactivity_high = -2047.7
+power_after = 3.9942e-21
+fuel_end = 792.11
+power_end = 1.2357e-24
+
+[[run]]
+case = "fuel_3600"
+year = 5.5
+kind = -1
+fuel_high = 979.25
+graphite_high = 963.87
+power_high = 273.22
+fuel_low = 736.54
+coolant_low = 708.45
+reactivity_high = -1973.1
+power_after = 3.9312e-21
+fuel_end = 791.74
+power_end = 1.232e-24
+
+[[run]]
+case = "fuel_3600"
+year = 16.5
+kind = 0
+fuel_high = 985.75
+graphite_high = 967.23
+power_high = 278.99
+fuel_low = 737.55
+coolant_low = 708.45
+reactivity_high = -2038.6
+power_after = 4.0595e-21
+fuel_end = 792.22
+power_end = 1.2571e-24
+
+[[run]]
+case = "fuel_3600"
+year = 16.5
+kind = -1
+fuel_high = 980.42
+graphite_high = 965.19
+power_high = 274.3
+fuel_low = 736.94
+coolant_low = 708.45
+reactivity_high = -1989.7
+power_after = 4.0009e-21
+fuel_end = 791.93
+power_end = 1.2492e-24
+
+[[run]]
+case = "fuel_3600"
+year = 30
+kind = 0
+fuel_high = 984.75
+graphite_high = 966.85
+power_high = 277.5
+fuel_low = 737.44
+coolant_low = 708.45
+reactivity_high = -2078.8
+power_after = 3.9404e-21
+fuel_end = 792.17
+power_end = 1.2138e-24
+
+[[run]]
+case = "fuel_3600"
+year = 30
+kind = -1
+fuel_high = 979.52
+graphite_high = 964.2
+power_high = 273.35
+fuel_low = 736.64
+coolant_low = 708.45
+reactivity_high = -2000.3
+power_after = 3.877e-21
+fuel_end = 791.79
+power_end = 1.2093e-24
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 0
+kind = 0
+fuel_high = 961.73
+graphite_high = 947.38
+power_high = 272.99
+fuel_low = 814.44
+coolant_low = 708.45
+reactivity_high = 167.6
+power_after = 262.46
+fuel_end = 894.59
+power_end = 1.7082
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 0
+kind = -1
+fuel_high = 960.42
+graphite_high = 947.09
+power_high = 272.98
+fuel_low = 814.42
+coolant_low = 708.45
+reactivity_high = 174.62
+power_after = 270.77
+fuel_end = 893.68
+power_end = 2.2291
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 1
+kind = 0
+fuel_high = 963.4
+graphite_high = 947.84
+power_high = 273.01
+fuel_low = 814.46
+coolant_low = 708.45
+reactivity_high = 134.57
+power_after = 269.91
+fuel_end = 899.65
+power_end = 0.72586
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 1
+kind = -1
+fuel_high = 961.37
+graphite_high = 947.37
+power_high = 277.42
+fuel_low = 814.43
+coolant_low = 708.45
+reactivity_high = 141.21
+power_after = 277.42
+fuel_end = 896.96
+power_end = 0.71608
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 5.5
+kind = 0
+fuel_high = 972
+graphite_high = 949.78
+power_high = 276.49
+fuel_low = 814.57
+coolant_low = 708.45
+reactivity_high = 107.78
+power_after = 251.84
+fuel_end = 905.27
+power_end = 0.63979
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 5.5
+kind = -1
+fuel_high = 967.77
+graphite_high = 948.78
+power_high = 273.22
+fuel_low = 814.53
+coolant_low = 708.45
+reactivity_high = 118.02
+power_after = 243.19
+fuel_end = 901.03
+power_end = 0.71889
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 16.5
+kind = 0
+fuel_high = 973.34
+graphite_high = 950.08
+power_high = 278.99
+fuel_low = 814.59
+coolant_low = 708.45
+reactivity_high = 104.27
+power_after = 260.65
+fuel_end = 905.9
+power_end = 0.61014
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 16.5
+kind = -1
+fuel_high = 969.96
+graphite_high = 949.28
+power_high = 274.3
+fuel_low = 814.55
+coolant_low = 708.45
+reactivity_high = 111.73
+power_after = 238
+fuel_end = 902.67
+power_end = 0.67086
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 30
+kind = 0
+fuel_high = 972.7
+graphite_high = 949.95
+power_high = 277.5
+fuel_low = 814.58
+coolant_low = 708.45
+reactivity_high = 106.42
+power_after = 256.42
+fuel_end = 906.52
+power_end = 0.64341
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 30
+kind = -1
+fuel_high = 968.31
+graphite_high = 948.92
+power_high = 273.35
+fuel_low = 814.53
+coolant_low = 708.45
+reactivity_high = 116.23
+power_after = 242.86
+fuel_end = 901.83
+power_end = 0.70222
+
+[[run]]
+case = "fuel_60_no_rods"
+year = 0
+kind = 0
+fuel_high = 975.17
+graphite_high = 955.72
+power_high = 272.99
+fuel_low = 755.12
+coolant_low = 708.45
+reactivity_high = 236.49
+power_after = 174.29
+fuel_end = 892.66
+power_end = 8.7532
+
+[[run]]
+case = "fuel_60_no_rods"
+year = 0
+kind = -1
+fuel_high = 972.49
+graphite_high = 954.84
+power_high = 272.98
+fuel_low = 755.04
+coolant_low = 708.45
+reactivity_high = 258.04
+power_after = 203.24
+fuel_end = 892.42
+power_end = 10.481
+
+[[run]]
+case = "fuel_60_no_rods"
+year = 1
+kind = 0
+fuel_high = 982.25
+graphite_high = 957.89
+power_high = 273.01
+fuel_low = 755.26
+coolant_low = 708.45
+reactivity_high = 201.36
+power_after = 247.15
+fuel_end = 898.43
+power_end = 0.66765
+
+[[run]]
+case = "fuel_60_no_rods"
+year = 1
+kind = -1
+fuel_high = 976.88
+graphite_high = 956.18
+power_high = 275
+fuel_low = 755.13
+coolant_low = 708.45
+reactivity_high = 218.71
+power_after = 275
+fuel_end = 895.77
+power_end = 0.68736
+
+[[run]]
+case = "fuel_60_no_rods"
+year = 5.5
+kind = 0
+fuel_high = 1005
+graphite_high = 966.1
+power_high = 276.49
+fuel_low = 755.81
+coolant_low = 708.45
+reactivity_high = 107.96
+power_after = 118.84
+fuel_end = 899.37
+power_end = 1.3714
+
+[[run]]
+case = "fuel_60_no_rods"
+year = 5.5
+kind = -1
+fuel_high = 991.7
+graphite_high = 961.47
+power_high = 273.22
+fuel_low = 755.52
+coolant_low = 708.45
+reactivity_high = 140.21
+power_after = 130.14
+fuel_end = 896.15
+power_end = 1.8475
+
+[[run]]
+case = "fuel_60_no_rods"
+year = 16.5
+kind = 0
+fuel_high = 1008.9
+graphite_high = 967.46
+power_high = 278.99
+fuel_low = 755.89
+coolant_low = 708.45
+reactivity_high = 96.78
+power_after = 125.37
+fuel_end = 899.5
+power_end = 1.4447
+
+[[run]]
+case = "fuel_60_no_rods"
+year = 16.5
+kind = -1
+fuel_high = 997.82
+graphite_high = 963.65
+power_high = 274.3
+fuel_low = 755.66
+coolant_low = 708.45
+reactivity_high = 118.69
+power_after = 111.81
+fuel_end = 897.04
+power_end = 1.8906
+
+[[run]]
+case = "fuel_60_no_rods"
+year = 30
+kind = 0
+fuel_high = 1007.8
+graphite_high = 967.06
+power_high = 277.5
+fuel_low = 755.86
+coolant_low = 708.45
+reactivity_high = 106.28
+power_after = 125.76
+fuel_end = 900.76
+power_end = 1.1743
+
+[[run]]
+case = "fuel_60_no_rods"
+year = 30
+kind = -1
+fuel_high = 993.46
+graphite_high = 962.11
+power_high = 273.35
+fuel_low = 755.56
+coolant_low = 708.45
+reactivity_high = 136.9
+power_after = 130.5
+fuel_end = 896.89
+power_end = 1.6143
+
+[[run]]
+case = "fuel_300_no_rods"
+year = 0
+kind = 0
+fuel_high = 982.83
+graphite_high = 972.27
+power_high = 272.99
+fuel_low = 747.73
+coolant_low = 708.45
+reactivity_high = 319.36
+power_after = 30.621
+fuel_end = 898.38
+power_end = 20.936
+
+[[run]]
+case = "fuel_300_no_rods"
+year = 0
+kind = -1
+fuel_high = 981.4
+graphite_high = 969.95
+power_high = 272.98
+fuel_low = 747.59
+coolant_low = 708.45
+reactivity_high = 365.76
+power_after = 46.67
+fuel_end = 898.23
+power_end = 24.905
+
+[[run]]
+case = "fuel_300_no_rods"
+year = 1
+kind = 0
+fuel_high = 989.67
+graphite_high = 986.11
+power_high = 273.01
+fuel_low = 748.08
+coolant_low = 708.45
+reactivity_high = 304.5
+power_after = 143.41
+fuel_end = 893.04
+power_end = 0.82371
+
+[[run]]
+case = "fuel_300_no_rods"
+year = 1
+kind = -1
+fuel_high = 984.93
+graphite_high = 979.02
+power_high = 272.99
+fuel_low = 747.82
+coolant_low = 708.45
+reactivity_high = 339.56
+power_after = 227.01
+fuel_end = 892.02
+power_end = 0.82859
+
+[[run]]
+case = "fuel_300_no_rods"
+year = 5.5
+kind = 0
+fuel_high = 1006.9
+graphite_high = 1003
+power_high = 276.49
+fuel_low = 748.79
+coolant_low = 708.45
+reactivity_high = 135.98
+power_after = 6.4145
+fuel_end = 887.59
+power_end = 6.4145
+
+[[run]]
+case = "fuel_300_no_rods"
+year = 5.5
+kind = -1
+fuel_high = 992.41
+graphite_high = 989.73
+power_high = 273.22
+fuel_low = 748.43
+coolant_low = 708.45
+reactivity_high = 158.76
+power_after = 40.625
+fuel_end = 897.71
+power_end = 40.625
+
+[[run]]
+case = "fuel_300_no_rods"
+year = 16.5
+kind = 0
+fuel_high = 1010.8
+graphite_high = 1005.3
+power_high = 278.99
+fuel_low = 748.9
+coolant_low = 708.45
+reactivity_high = 136.83
+power_after = 4.9017
+fuel_end = 887.99
+power_end = 4.9017
+
+[[run]]
+case = "fuel_300_no_rods"
+year = 16.5
+kind = -1
+fuel_high = 998.87
+graphite_high = 994.89
+power_high = 274.3
+fuel_low = 748.6
+coolant_low = 708.45
+reactivity_high = 136
+power_after = 38.527
+fuel_end = 894.23
+power_end = 38.527
+
+[[run]]
+case = "fuel_300_no_rods"
+year = 30
+kind = 0
+fuel_high = 1010.4
+graphite_high = 1006.9
+power_high = 277.5
+fuel_low = 748.87
+coolant_low = 708.45
+reactivity_high = 127.73
+power_after = 5.3862
+fuel_end = 888.67
+power_end = 2.4204
+
+[[run]]
+case = "fuel_300_no_rods"
+year = 30
+kind = -1
+fuel_high = 994.75
+graphite_high = 992.1
+power_high = 273.35
+fuel_low = 748.48
+coolant_low = 708.45
+reactivity_high = 153.54
+power_after = 34.833
+fuel_end = 893.62
+power_end = 34.833
+
+[[run]]
+case = "fuel_1800_no_rods"
+year = 0
+kind = 0
+fuel_high = 1005.7
+graphite_high = 997.14
+power_high = 306.74
+fuel_low = 747.73
+coolant_low = 708.45
+reactivity_high = 416.4
+power_after = 306.74
+fuel_end = 893.94
+power_end = 24.522
+
+[[run]]
+case = "fuel_1800_no_rods"
+year = 0
+kind = -1
+fuel_high = 1002.4
+graphite_high = 993.62
+power_high = 494.56
+fuel_low = 747.59
+coolant_low = 708.45
+reactivity_high = 457.27
+power_after = 494.56
+fuel_end = 892.99
+power_end = 23.379
+
+[[run]]
+case = "fuel_1800_no_rods"
+year = 1
+kind = 0
+fuel_high = 1025.1
+graphite_high = 1019.7
+power_high = 273.01
+fuel_low = 748.08
+coolant_low = 708.45
+reactivity_high = 281.25
+power_after = 211.54
+fuel_end = 890.58
+power_end = 1.4452
+
+[[run]]
+case = "fuel_1800_no_rods"
+year = 1
+kind = -1
+fuel_high = 1013.9
+graphite_high = 1007.9
+power_high = 383.71
+fuel_low = 747.82
+coolant_low = 708.45
+reactivity_high = 323.91
+power_after = 383.71
+fuel_end = 890.51
+power_end = 1.3024
+
+[[run]]
+case = "fuel_1800_no_rods"
+year = 5.5
+kind = 0
+fuel_high = 1043.4
+graphite_high = 1037.4
+power_high = 276.49
+fuel_low = 748.79
+coolant_low = 708.45
+reactivity_high = 131.75
+power_after = 18.438
+fuel_end = 889.42
+power_end = 13.582
+
+[[run]]
+case = "fuel_1800_no_rods"
+year = 5.5
+kind = -1
+fuel_high = 1027.9
+graphite_high = 1021.5
+power_high = 273.22
+fuel_low = 748.43
+coolant_low = 708.45
+reactivity_high = 192.41
+power_after = 33.471
+fuel_end = 896.53
+power_end = 28.144
+
+[[run]]
+case = "fuel_1800_no_rods"
+year = 16.5
+kind = 0
+fuel_high = 1045.9
+graphite_high = 1039.7
+power_high = 278.99
+fuel_low = 748.9
+coolant_low = 708.45
+reactivity_high = 134.19
+power_after = 15.958
+fuel_end = 889.36
+power_end = 12.153
+
+[[run]]
+case = "fuel_1800_no_rods"
+year = 16.5
+kind = -1
+fuel_high = 1033.9
+graphite_high = 1027.6
+power_high = 274.3
+fuel_low = 748.6
+coolant_low = 708.45
+reactivity_high = 152.78
+power_after = 34.484
+fuel_end = 897.63
+power_end = 34.484
+
+[[run]]
+case = "fuel_1800_no_rods"
+year = 30
+kind = 0
+fuel_high = 1048.3
+graphite_high = 1042.3
+power_high = 277.5
+fuel_low = 748.87
+coolant_low = 708.45
+reactivity_high = 127.09
+power_after = 19.184
+fuel_end = 888.97
+power_end = 4.897
+
+[[run]]
+case = "fuel_1800_no_rods"
+year = 30
+kind = -1
+fuel_high = 1030.7
+graphite_high = 1024.6
+power_high = 273.35
+fuel_low = 748.48
+coolant_low = 708.45
+reactivity_high = 181.78
+power_after = 31.327
+fuel_end = 894.89
+power_end = 27.682
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 0
+kind = 0
+fuel_high = 1035.9
+graphite_high = 1027.2
+power_high = 272.99
+fuel_low = 747.73
+coolant_low = 708.45
+reactivity_high = 327.36
+power_after = 120.8
+fuel_end = 899.08
+power_end = 35.527
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 0
+kind = -1
+fuel_high = 1034.6
+graphite_high = 1025.9
+power_high = 272.98
+fuel_low = 747.59
+coolant_low = 708.45
+reactivity_high = 360.57
+power_after = 189.71
+fuel_end = 898.9
+power_end = 38.355
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 1
+kind = 0
+fuel_high = 1050.8
+graphite_high = 1042.2
+power_high = 273.01
+fuel_low = 748.08
+coolant_low = 708.45
+reactivity_high = 227.01
+power_after = 57.758
+fuel_end = 884.31
+power_end = 5.1262
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 1
+kind = -1
+fuel_high = 1043.3
+graphite_high = 1034.7
+power_high = 272.99
+fuel_low = 747.82
+coolant_low = 708.45
+reactivity_high = 264.37
+power_after = 112.35
+fuel_end = 885.02
+power_end = 7.6767
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 5.5
+kind = 0
+fuel_high = 1054.9
+graphite_high = 1046.3
+power_high = 276.49
+fuel_low = 748.79
+coolant_low = 708.45
+reactivity_high = 125.01
+power_after = 35.344
+fuel_end = 895.45
+power_end = 35.344
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 5.5
+kind = -1
+fuel_high = 1047.9
+graphite_high = 1039.2
+power_high = 273.22
+fuel_low = 748.43
+coolant_low = 708.45
+reactivity_high = 166.15
+power_after = 34.836
+fuel_end = 897.99
+power_end = 34.836
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 16.5
+kind = 0
+fuel_high = 1055
+graphite_high = 1046.4
+power_high = 278.99
+fuel_low = 748.9
+coolant_low = 708.45
+reactivity_high = 124.38
+power_after = 39.004
+fuel_end = 897.95
+power_end = 39.004
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 16.5
+kind = -1
+fuel_high = 1050.6
+graphite_high = 1041.8
+power_high = 274.3
+fuel_low = 748.6
+coolant_low = 708.45
+reactivity_high = 141.63
+power_after = 37.793
+fuel_end = 899.63
+power_end = 37.793
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 30
+kind = 0
+fuel_high = 1056.8
+graphite_high = 1048.3
+power_high = 277.5
+fuel_low = 748.87
+coolant_low = 708.45
+reactivity_high = 125.88
+power_after = 28.514
+fuel_end = 892.16
+power_end = 28.514
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 30
+kind = -1
+fuel_high = 1049.7
+graphite_high = 1041
+power_high = 273.35
+fuel_low = 748.48
+coolant_low = 708.45
+reactivity_high = 158.86
+power_after = 35.083
+fuel_end = 896.62
+power_end = 35.083
+
+[[run]]
+case = "coolant_60"
+year = 0
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.06
+fuel_low = 829.27
+coolant_low = 675.69
+reactivity_high = -2099.9
+power_after = 4.1263
+fuel_end = 864.22
+power_end = 0.00037769
+
+[[run]]
+case = "coolant_60"
+year = 0
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.08
+fuel_low = 829.2
+coolant_low = 675.69
+reactivity_high = -2078.7
+power_after = 4.0909
+fuel_end = 864.11
+power_end = 0.00038069
+
+[[run]]
+case = "coolant_60"
+year = 1
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.05
+fuel_low = 829.11
+coolant_low = 675.69
+reactivity_high = -2294.1
+power_after = 3.5226
+fuel_end = 864.05
+power_end = 0.00026472
+
+[[run]]
+case = "coolant_60"
+year = 1
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.08
+fuel_low = 829.01
+coolant_low = 675.69
+reactivity_high = -2273.8
+power_after = 3.4835
+fuel_end = 863.89
+power_end = 0.0002663
+
+[[run]]
+case = "coolant_60"
+year = 5.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 829.45
+coolant_low = 675.69
+reactivity_high = -2289
+power_after = 3.6567
+fuel_end = 864.59
+power_end = 0.00027123
+
+[[run]]
+case = "coolant_60"
+year = 5.5
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 829.31
+coolant_low = 675.69
+reactivity_high = -2268.2
+power_after = 3.6003
+fuel_end = 864.36
+power_end = 0.00027253
+
+[[run]]
+case = "coolant_60"
+year = 16.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 829.49
+coolant_low = 675.69
+reactivity_high = -2285
+power_after = 3.6729
+fuel_end = 864.66
+power_end = 0.00027204
+
+[[run]]
+case = "coolant_60"
+year = 16.5
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 829.39
+coolant_low = 675.69
+reactivity_high = -2270.7
+power_after = 3.6317
+fuel_end = 864.49
+power_end = 0.00027287
+
+[[run]]
+case = "coolant_60"
+year = 30
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 829.46
+coolant_low = 675.69
+reactivity_high = -2299.4
+power_after = 3.6474
+fuel_end = 864.62
+power_end = 0.00026826
+
+[[run]]
+case = "coolant_60"
+year = 30
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 829.32
+coolant_low = 675.69
+reactivity_high = -2277.7
+power_after = 3.5915
+fuel_end = 864.38
+power_end = 0.00026963
+
+[[run]]
+case = "coolant_300"
+year = 0
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.06
+fuel_low = 839.45
+coolant_low = 675.69
+reactivity_high = -2034.6
+power_after = 0.042248
+fuel_end = 856.46
+power_end = 1.6277e-05
+
+[[run]]
+case = "coolant_300"
+year = 0
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.08
+fuel_low = 839.45
+coolant_low = 675.69
+reactivity_high = -2008.2
+power_after = 0.042166
+fuel_end = 856.35
+power_end = 1.6454e-05
+
+[[run]]
+case = "coolant_300"
+year = 1
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.05
+fuel_low = 839.45
+coolant_low = 675.69
+reactivity_high = -2300.4
+power_after = 0.03216
+fuel_end = 856.3
+power_end = 1.1128e-05
+
+[[run]]
+case = "coolant_300"
+year = 1
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.08
+fuel_low = 839.45
+coolant_low = 675.69
+reactivity_high = -2274.7
+power_after = 0.032051
+fuel_end = 856.16
+power_end = 1.1221e-05
+
+[[run]]
+case = "coolant_300"
+year = 5.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 839.45
+coolant_low = 675.69
+reactivity_high = -2263.2
+power_after = 0.032951
+fuel_end = 856.82
+power_end = 1.1422e-05
+
+[[run]]
+case = "coolant_300"
+year = 5.5
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 839.45
+coolant_low = 675.69
+reactivity_high = -2237.1
+power_after = 0.032767
+fuel_end = 856.6
+power_end = 1.1507e-05
+
+[[run]]
+case = "coolant_300"
+year = 16.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 839.45
+coolant_low = 675.69
+reactivity_high = -2258.6
+power_after = 0.033045
+fuel_end = 856.89
+power_end = 1.1459e-05
+
+[[run]]
+case = "coolant_300"
+year = 16.5
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 839.45
+coolant_low = 675.69
+reactivity_high = -2240.8
+power_after = 0.032908
+fuel_end = 856.72
+power_end = 1.1515e-05
+
+[[run]]
+case = "coolant_300"
+year = 30
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 839.45
+coolant_low = 675.69
+reactivity_high = -2275.8
+power_after = 0.032719
+fuel_end = 856.84
+power_end = 1.1285e-05
+
+[[run]]
+case = "coolant_300"
+year = 30
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 839.45
+coolant_low = 675.69
+reactivity_high = -2248.7
+power_after = 0.032541
+fuel_end = 856.62
+power_end = 1.1373e-05
+
+[[run]]
+case = "coolant_1800"
+year = 0
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.06
+fuel_low = 806.83
+coolant_low = 675.69
+reactivity_high = -1682.4
+power_after = 1.1243e-10
+fuel_end = 814.8
+power_end = 4.5644e-14
+
+[[run]]
+case = "coolant_1800"
+year = 0
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.08
+fuel_low = 806.75
+coolant_low = 675.69
+reactivity_high = -1628.3
+power_after = 1.1423e-10
+fuel_end = 814.72
+power_end = 4.7098e-14
+
+[[run]]
+case = "coolant_1800"
+year = 1
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.05
+fuel_low = 806.72
+coolant_low = 675.69
+reactivity_high = -2183.8
+power_after = 7.2566e-11
+fuel_end = 814.69
+power_end = 2.6257e-14
+
+[[run]]
+case = "coolant_1800"
+year = 1
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.08
+fuel_low = 806.62
+coolant_low = 675.69
+reactivity_high = -2130.4
+power_after = 7.3441e-11
+fuel_end = 814.59
+power_end = 2.6848e-14
+
+[[run]]
+case = "coolant_1800"
+year = 5.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 807.08
+coolant_low = 675.69
+reactivity_high = -2124.2
+power_after = 7.4973e-11
+fuel_end = 815.05
+power_end = 2.7336e-14
+
+[[run]]
+case = "coolant_1800"
+year = 5.5
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.92
+coolant_low = 675.69
+reactivity_high = -2069.5
+power_after = 7.5806e-11
+fuel_end = 814.9
+power_end = 2.7945e-14
+
+[[run]]
+case = "coolant_1800"
+year = 16.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 807.12
+coolant_low = 675.69
+reactivity_high = -2116.5
+power_after = 7.528e-11
+fuel_end = 815.1
+power_end = 2.7478e-14
+
+[[run]]
+case = "coolant_1800"
+year = 16.5
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 807.01
+coolant_low = 675.69
+reactivity_high = -2079.1
+power_after = 7.5832e-11
+fuel_end = 814.98
+power_end = 2.7889e-14
+
+[[run]]
+case = "coolant_1800"
+year = 30
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 807.09
+coolant_low = 675.69
+reactivity_high = -2148.6
+power_after = 7.391e-11
+fuel_end = 815.07
+power_end = 2.6824e-14
+
+[[run]]
+case = "coolant_1800"
+year = 30
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 806.94
+coolant_low = 675.69
+reactivity_high = -2092.1
+power_after = 7.4768e-11
+fuel_end = 814.91
+power_end = 2.7439e-14
+
+[[run]]
+case = "coolant_3600"
+year = 0
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.06
+fuel_low = 772.7
+coolant_low = 675.69
+reactivity_high = -1368.6
+power_after = 6.1211e-21
+fuel_end = 777.72
+power_end = 2.4903e-24
+
+[[run]]
+case = "coolant_3600"
+year = 0
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.08
+fuel_low = 772.65
+coolant_low = 675.69
+reactivity_high = -1289.9
+power_after = 6.3932e-21
+fuel_end = 777.67
+power_end = 2.6528e-24
+
+[[run]]
+case = "coolant_3600"
+year = 1
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.05
+fuel_low = 772.63
+coolant_low = 675.69
+reactivity_high = -2080.4
+power_after = 3.1811e-21
+fuel_end = 777.64
+power_end = 1.1435e-24
+
+[[run]]
+case = "coolant_3600"
+year = 1
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273.08
+fuel_low = 772.57
+coolant_low = 675.69
+reactivity_high = -2002.3
+power_after = 3.2742e-21
+fuel_end = 777.58
+power_end = 1.1882e-24
+
+[[run]]
+case = "coolant_3600"
+year = 5.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 772.84
+coolant_low = 675.69
+reactivity_high = -2000.3
+power_after = 3.337e-21
+fuel_end = 777.88
+power_end = 1.2079e-24
+
+[[run]]
+case = "coolant_3600"
+year = 5.5
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 772.75
+coolant_low = 675.69
+reactivity_high = -1920.3
+power_after = 3.4358e-21
+fuel_end = 777.78
+power_end = 1.2567e-24
+
+[[run]]
+case = "coolant_3600"
+year = 16.5
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 772.87
+coolant_low = 675.69
+reactivity_high = -1989.8
+power_after = 3.3577e-21
+fuel_end = 777.91
+power_end = 1.2167e-24
+
+[[run]]
+case = "coolant_3600"
+year = 16.5
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 772.8
+coolant_low = 675.69
+reactivity_high = -1935
+power_after = 3.4246e-21
+fuel_end = 777.84
+power_end = 1.2498e-24
+
+[[run]]
+case = "coolant_3600"
+year = 30
+kind = 0
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 772.85
+coolant_low = 675.69
+reactivity_high = -2035.3
+power_after = 3.2629e-21
+fuel_end = 777.89
+power_end = 1.176e-24
+
+[[run]]
+case = "coolant_3600"
+year = 30
+kind = -1
+fuel_high = 939.76
+graphite_high = 943.75
+power_high = 273
+fuel_low = 772.76
+coolant_low = 675.69
+reactivity_high = -1952.6
+power_after = 3.3619e-21
+fuel_end = 777.79
+power_end = 1.2244e-24

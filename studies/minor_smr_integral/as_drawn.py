@@ -7,7 +7,7 @@ from functools import lru_cache
 
 from minor.design import integral
 
-BEFORE = {"air": {"stacks": 3}, "guard": {"gap": 0.15}, "tank": {"spare": 0.10}, "internals": {"rib_width": 0.25, "web_wall": 0.045}, "vessel": {"head_wall": 0.0}}
+BEFORE = {"air": {"stacks": 3}, "tank": {"spare": 0.10}, "internals": {"rib_width": 0.25, "web_wall": 0.045, "groove_depth": 0.0, "mouth_loss": 0.0}, "vessel": {"head_wall": 0.0}, "guard": {"gap": 0.15}}
 
 
 def load_choices() -> dict:

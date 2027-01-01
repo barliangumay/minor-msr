@@ -27,13 +27,11 @@ def fed(name: str) -> tuple[float, float]:
 
 
 def main():
-    built, choices = build(), load_choices()
-    size = built["size"]
-    outer = size["reflector"]
-    salt = math.pi * (outer**2 - (outer - size["groove_depth"]) ** 2) * size["groove_height"]
-    loss = tomllib.loads((HERE / "pipe_mouths.toml").read_text(encoding="utf-8"))["groove_100_mm_along"]["loss"]
-    now, checks = work_out(choices, (salt, loss)), limits((salt, loss))
-    before = limits()
+    without = load_choices()
+    without["internals"] |= {"groove_depth": 0.0, "mouth_loss": 0.0}
+    built, now = work_out(without), build()
+    salt, loss = now["volumes"]["groove"], load_choices()["internals"]["mouth_loss"]
+    checks, before = limits(), limits(without)
     (v0, f0), (v1, f1) = fed("long_life_purge10_vessel"), fed("long_life_purge10_vessel2")
     more = (f1 - f0) / (v1 - v0) * salt
     turn = {n: b["fuel_volume"] / b["flow"] for n, b in (("before", built), ("now", now))}

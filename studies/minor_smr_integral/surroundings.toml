@@ -4,9 +4,9 @@ radius_cm = 5.0
 circle_cm = 60.0
 warm = [1.05442, 0.00082]
 cold = [1.06050, 0.00092]
-cold_3_rods = [1.00774, 0.00083]
-cold_6_rods = [0.99201, 0.00099]
-cold_6_rods_one_stuck = [1.00558, 0.00092]
+cold_3_rods = [1.00551, 0.00092]
+cold_6_rods = [0.98250, 0.00087]
+cold_6_rods_one_stuck = [0.98933, 0.00090]
 [outside]
 keff = 1.053
 vessel_thermal_flux = 2.528e+12

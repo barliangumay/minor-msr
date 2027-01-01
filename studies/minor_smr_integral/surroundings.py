@@ -1,6 +1,6 @@
 """Rods that hold the core down, and what neutrons do outside it. Writes surroundings.toml. OpenMC.
 
-    PYTHONPATH=. python studies/minor_smr_integral/surroundings.py
+    PYTHONPATH=. python studies/minor_smr_integral/surroundings.py          with --rods only the rods
 
 Fresh salt of the first load. Core and reflector as in `core_model`, with the salt gap, vessel, guard vessel, cooling
 gas and concrete round them as plain cylinders; coils and pumps are left out. The rods are an assumption of this
@@ -9,7 +9,9 @@ study: solid natural B4C over the whole height of the core, one on the axis and 
 
 import math
 import os
+import sys
 import tempfile
+import tomllib
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -190,10 +192,11 @@ def outside(gap=None, layer=0.0):
 
 
 def main():
+    kept = sys.argv[1:] == ["--rods"]  # the fluxes outside stay as they are in the file
     with ProcessPoolExecutor(3) as pool:
-        far = pool.submit(outside, 0.00635)  # the gap of that time, without a layer
+        far = None if kept else pool.submit(outside, 0.00635)  # the gap of that time, without a layer
         rows = dict(zip(RODS, pool.map(reactivity, RODS), strict=True))
-        far = far.result()
+        far = tomllib.loads((HERE / "surroundings.toml").read_text(encoding="utf-8"))["outside"] if kept else far.result()
     lines = ["# Written by surroundings.py. OpenMC, fresh salt. Fluxes per cm2 and s, errors relative."]
     lines += ["[rods]", f"radius_cm = {RADIUS}", f"circle_cm = {RING}", *(f"{n} = [{k:.5f}, {s:.5f}]" for n, (k, s) in rows.items())]
     lines += ["[outside]", *(f"{k} = {v:.4g}" for k, v in far.items())]

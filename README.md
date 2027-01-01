@@ -50,9 +50,9 @@ uv run python -c 'from minor.transient import run_transient; print(run_transient
 
 Comments and result files mention the manual, the research papers and files in `docs/`. These are not part of this repository.
 
-## Known issue
+## Corrected results
 
-Until 31 December 2026 the geometry in `studies/minor_smr_integral/surroundings.py` had an error: the graphite of the reflector also covered the control rods and their guides. k of cases with rods or tubes could come out up to 3500 pcm too high. The code is corrected. These result files in `studies/minor_smr_integral/` were made before the correction and are being calculated again: `rods.toml`, `rods_keff.toml`, `start_up.toml`, `second_shutdown.toml`, the part `[rods]` of `surroundings.toml` and what `gaps.toml` takes from it. Cases without rods are not affected.
+Until 31 December 2026 the geometry in `studies/minor_smr_integral/surroundings.py` had an error: the graphite of the reflector also covered the control rods and their guides. k of cases with rods or tubes came out up to 3500 pcm too high. On 1 January 2027 all results with rods were calculated again with the corrected code. `studies/minor_smr_integral/before_groove/` holds the results of the design before its last changes, with the same correction.
 
 ## Teaching notebooks
 

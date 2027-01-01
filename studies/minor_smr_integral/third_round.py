@@ -16,7 +16,7 @@ from minor.design.smr import load_limits
 
 HERE = Path(__file__).parent
 STUDY = HERE.parent / "minor_smr_burnup"
-BEFORE, NOW = "long_life_purge10_vessel", "long_life_purge10_vessel2"
+BEFORE, NOW = "long_life_purge10_vessel2", "long_life_purge10_vessel3"
 WARM = (0, 1, 5.5, 16.5, 30)
 
 

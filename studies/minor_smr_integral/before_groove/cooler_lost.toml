@@ -1,0 +1,58 @@
+# Written by cooler_lost.py. K, W/(m^2 K).
+
+[channels_240]
+plate_over_today = 1
+gas_with_3 = 334.14
+gas_with_2 = 371.63
+
+[channels_300]
+plate_over_today = 1.25
+gas_with_3 = 325.28
+gas_with_2 = 357.43
+
+[channels_360]
+plate_over_today = 1.5
+gas_with_3 = 320.23
+gas_with_2 = 347.27
+
+[channels_420]
+plate_over_today = 1.75
+gas_with_3 = 317.3
+gas_with_2 = 339.78
+
+[channels_480]
+plate_over_today = 2
+gas_with_3 = 315.59
+gas_with_2 = 334.13
+
+[channels_540]
+plate_over_today = 2.25
+gas_with_3 = 314.59
+gas_with_2 = 329.79
+
+[concrete_film]
+film = 5.7025
+gas_before = 334.14
+gas_after = 371.63
+hours_to_the_limit = 0.95979
+surface_after_1_h = 338.79
+surface_after_8_h = 345.2
+surface_after_24_h = 350.29
+surface_after_72_h = 355.93
+surface_after_168_h = 360.04
+surface_after_720_h = 365.96
+
+[concrete_twice_the_film]
+film = 11.405
+gas_before = 334.14
+gas_after = 371.63
+hours_to_the_limit = 0.23992
+surface_after_1_h = 342.57
+surface_after_8_h = 351.75
+surface_after_24_h = 357.38
+surface_after_72_h = 362.31
+surface_after_168_h = 365.22
+surface_after_720_h = 368.82
+
+[inlet_of_the_vessel_alone]
+gas = 316.16

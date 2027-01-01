@@ -15,23 +15,23 @@ import containment
 import earthquake_study
 
 from minor.design import creep, vessel_ends
-from minor.design.integral import build, load_choices, work_out
+from minor.design.integral import load_choices, work_out
 
 HERE = Path(__file__).parent
 HOT = 977.6  # K, as in vessel_ends.py
 
 
-def limits(groove: tuple[float, float] = (0.0, 0.0)) -> dict[str, tuple[float, float]]:
-    """{name: (value, limit)}. `groove` as in `work_out`."""
+def limits(choices: dict | None = None) -> dict[str, tuple[float, float]]:
+    """{name: (value, limit)}. `choices`: another layout than that of the design file."""
     warnings.simplefilter("ignore")
-    choices = load_choices()
-    built = work_out(choices, groove) if any(groove) else build()
+    choices = choices or load_choices()
+    built = work_out(choices)
     size, vessel = built["size"], choices["vessel"]
     out = {name: pair for name, pair in built["checks"].items()}
 
     less = copy.deepcopy(choices)
     less["air"]["stacks"] -= 1
-    lost = work_out(less, groove)["checks"]
+    lost = work_out(less)["checks"]
     out |= {f"{name}_one_cooler_lost": lost[name] for name in ("graphite_without_power", "concrete_warm", "tank_temperature")}
 
     head = vessel_ends.dished_head(built["pressure"], size["inner"], size["head"], creep.allowable(HOT) * vessel["weld_efficiency"])
@@ -42,7 +42,7 @@ def limits(groove: tuple[float, float] = (0.0, 0.0)) -> dict[str, tuple[float, f
             "vessel_in_the_earthquake": (shaken["vessel"]["sum"], shaken["vessel"]["allowed_1.5"]), "way_of_the_foot": (shaken["vessel"]["way_of_the_foot"], choices["guard"]["gap"]),
             "module_in_the_earthquake": (shaken["module_hung_from_its_shell"]["stress"], shaken["module_hung_from_its_shell"]["allowed_1.5"])}
 
-    leak = containment.vessel_leak(choices["guard"]["gap"], built if any(groove) else None)
+    leak = containment.vessel_leak(choices["guard"]["gap"], built)
     out["core_covered_after_a_vessel_leak"] = (leak["top_of_the_core"], leak["level"])
 
     return out

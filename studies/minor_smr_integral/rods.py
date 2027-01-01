@@ -19,7 +19,7 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 HERE = Path(__file__).parent
-BURNUP = "long_life_purge10_vessel2"
+BURNUP = "long_life_purge10_vessel3"
 YEARS = (0, 1, 5.5, 16.5, 30)
 COUNT, CIRCLE = 6, 60.0  # cm
 ABSORBER, SKIN = 5.0, 0.1  # radius and thickness, cm
@@ -93,6 +93,7 @@ def run():
 
 SPEED = 0.0127  # m/s of the drive, 0.5 in. a second, assumed
 TRIP, LATE = 20.0, 10.0  # K over the outlet in operation, s until the rods are let go
+RULES = {"speed": 0.0032, "late": 1.0}  # what the start-up asks for since round 17: slower drives, rods let go within a second
 HOT = 977.6  # K, 1300 F, up to which the allowable stress of the alloy is given
 AGES = (1, 5.5, 16.5, 30)
 RADIAL = 1.7  # radial power peak, burnup
@@ -126,8 +127,9 @@ def plant_of(values: dict):
     return Plant(parts, first_guess(thermal, load_limits()["thermal_power"])), thermal
 
 
-def pulled(worth: float, values: dict, hold: float | None, drop: float, length: float, span: float = 500.0, step: float = 1.0) -> dict[str, float]:
-    """One rod with `worth` pcm goes out at SPEED. `hold`: pcm of the rods that fall in `drop` s after the trip; None: no shutdown."""
+def pulled(worth: float, values: dict, hold: float | None, drop: float, length: float, span: float = 500.0, step: float = 1.0,
+           speed: float = SPEED, late: float = LATE) -> dict[str, float]:
+    """One rod with `worth` pcm goes out at `speed`. `hold`: pcm of the rods that fall in `drop` s after the trip; None: no shutdown."""
     warnings.simplefilter("ignore")
     plant, thermal = plant_of(values)
     outlet = thermal.fuel.cells["core"]
@@ -137,7 +139,7 @@ def pulled(worth: float, values: dict, hold: float | None, drop: float, length: 
     start, most, let_go = seen(), list(seen()), None
     while plant.time < span:
         now = plant.time + step
-        way = min(now * SPEED / length, 1)
+        way = min(now * speed / length, 1)
         added = worth * (way - math.sin(2 * math.pi * way) / 2 / math.pi)  # a sine of the flux over the height
         if let_go is not None and hold is not None and now > let_go:
             added -= hold * min((now - let_go) / drop, 1)
@@ -145,10 +147,15 @@ def pulled(worth: float, values: dict, hold: float | None, drop: float, length: 
         values_now = seen()
         most = [max(a, b) for a, b in zip(most, values_now, strict=True)]
         if let_go is None and values_now[0] > start[0] + TRIP:
-            let_go = now + LATE
+            let_go = now + late
         if hold is not None and let_go is not None and now > let_go + 30:
             break
     return {"outlet_start": start[0], "outlet": most[0], "graphite": most[1], "power": most[2], "let_go": let_go or math.inf}
+
+
+def by_the_rules(worth: float, year: float, weak: bool, drop: float, length: float) -> dict[str, float]:
+    """The same with the drive and the delay of RULES; the slow rod gets the time to leave the core."""
+    return pulled(worth, coefficients(year, weak), 2500.0, drop, length, span=length / RULES["speed"], step=0.25, **RULES)
 
 
 def allowed(values: dict, length: float) -> float:
@@ -231,13 +238,16 @@ def judge() -> dict[str, dict]:
             # steps of 0.25 s: with 1 s the outlet comes out 1.4 K too low
             jobs[f"hole.pulled_and_trip_year_{y:g}"] = pool.submit(pulled, max(single.values()), values[y], 2500.0, out["hole.all"]["fall_s"], length, step=0.25)
             jobs[f"hole.pulled_and_trip_weak_year_{y:g}"] = pool.submit(pulled, max(single.values()), coefficients(y, True), 2500.0, out["hole.all"]["fall_s"], length, step=0.25)
+            for weak in (False, True):
+                jobs[f"hole.by_the_rules{'_weak' * weak}_year_{y:g}"] = pool.submit(by_the_rules, max(single.values()), y, weak, out["hole.all"]["fall_s"], length)
         jobs["hole.pulled_and_trip_own_worth_year_30"] = pool.submit(pulled, single["one_rod_year_30"], values[30], 2500.0, out["hole.all"]["fall_s"], length, step=0.25)
         most = {f"year_{y:g}{'_weak' * weak}": pool.submit(allowed, coefficients(y, weak), length) for y in YEARS for weak in (False, True)}
         for name, job in jobs.items():
             out[name] = job.result()
         out["allowed_in_operation"] = {name: job.result() for name, job in most.items()}
     out["hole.all"] |= {"L4": all(out[f"hole.pulled_year_{y:g}"]["outlet"] < HOT for y in AGES),
-                        "L5": all(out[f"hole.pulled_and_trip_year_{y:g}"]["outlet"] < HOT for y in AGES)}
+                        "L5": all(out[f"hole.pulled_and_trip_year_{y:g}"]["outlet"] < HOT for y in AGES),
+                        "L5_by_the_rules": all(row["outlet"] < HOT for name, row in out.items() if name.startswith("hole.by_the_rules"))}
     return out
 
 

@@ -43,7 +43,9 @@ def test_the_study_belongs_to_the_design():
 
     study = tomllib.loads((Path(__file__).parent.parent / "studies/minor_smr_integral/rods.toml").read_text(encoding="utf-8"))
     hole, tube = study["hole"]["all"], study["tube"]["all"]
-    assert hole["L1"] and hole["L2"] and hole["L3"] and not hole["L4"] and hole["L5"] and not tube["L2"]
+    assert hole["L1"] and hole["L2"] and hole["L3"] and not hole["L4"] and not tube["L2"]
+    # a rod pulled at the speed of the old drive passes the limit of the fuel by 0.6 K; the drive of the design does not
+    assert not hole["L5"] and hole["L5_by_the_rules"]
     assert min(study["allowed_in_operation"].values()) > load_operation()["single_rod_worth"]
     salt, cold = load_salt("msre_fuel"), load_operation()["inlet_temperature"]
     push = build()["drops"]["core"] * math.pi * 0.051**2

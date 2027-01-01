@@ -1,0 +1,187 @@
+# Written by rods.py --judge. pcm, K, MW, s; L1 to L5: target met.
+
+[count]
+lost_precursors = 103.03
+xenon = 951.66
+push_N = 20.96
+
+[empty_hole.rise_100_K]
+rise = 100
+speed = 0.30657
+wall_over_mean = 34.163
+share_of_the_flow = 0.029832
+
+[empty_hole.rise_50_K]
+rise = 50
+speed = 0.61314
+wall_over_mean = 11.516
+share_of_the_flow = 0.059664
+
+[empty_hole.rise_25_K]
+rise = 25
+speed = 1.2263
+wall_over_mean = 3.986
+share_of_the_flow = 0.11933
+
+[tube.year_0]
+below_critical = 1947.3
+below_critical_error = 125.07
+guides_cost = 3664.8
+guides_cost_error = 120.77
+
+[tube.all]
+least_below_critical = 1947.3
+guides_cost_mean = 3664.8
+guides_cost_mean_error = 120.77
+fall_s = 0.976
+fall_speed = 9.0808
+L1 = true
+L2 = false
+L3 = true
+
+[hole.year_0]
+below_critical = 4963.7
+below_critical_error = 104.02
+guides_cost = -16.195
+guides_cost_error = 110.14
+
+[hole.year_1]
+below_critical = 5112.4
+below_critical_error = 128.69
+guides_cost = -122.87
+guides_cost_error = 112.53
+
+[hole."year_5.5"]
+below_critical = 4103.4
+below_critical_error = 143.18
+guides_cost = 40.05
+guides_cost_error = 131.02
+
+[hole."year_16.5"]
+below_critical = 3439.5
+below_critical_error = 129.9
+guides_cost = -64.34
+guides_cost_error = 123.69
+
+[hole.year_30]
+below_critical = 3518.3
+below_critical_error = 125.46
+guides_cost = -27.044
+guides_cost_error = 133.49
+
+[hole.all]
+least_below_critical = 3439.5
+guides_cost_mean = -42.294
+guides_cost_mean_error = 54.142
+fall_s = 13.566
+fall_speed = 1.1613
+L1 = true
+L2 = true
+L3 = true
+one_rod_year_0 = 1546.9
+one_rod_year_30 = 1237.1
+L4 = false
+L5 = true
+
+[hole.pulled_year_1]
+outlet_start = 938.75
+outlet = 1583.9
+graphite = 1570.7
+power = 1575.9
+let_go = 85
+
+[hole.pulled_and_trip_year_1]
+outlet_start = 938.75
+outlet = 971.41
+graphite = 951.44
+power = 471.84
+let_go = 84.5
+
+[hole.pulled_and_trip_weak_year_1]
+outlet_start = 938.75
+outlet = 972.95
+graphite = 951.55
+power = 489.59
+let_go = 82
+
+[hole."pulled_year_5.5"]
+outlet_start = 938.75
+outlet = 1525.3
+graphite = 1483.6
+power = 1605.9
+let_go = 79
+
+[hole."pulled_and_trip_year_5.5"]
+outlet_start = 938.75
+outlet = 974.96
+graphite = 951.71
+power = 512.85
+let_go = 78.75
+
+[hole."pulled_and_trip_weak_year_5.5"]
+outlet_start = 938.75
+outlet = 978.37
+graphite = 952.12
+power = 554.18
+let_go = 76
+
+[hole."pulled_year_16.5"]
+outlet_start = 938.75
+outlet = 1517.8
+graphite = 1471
+power = 1597.2
+let_go = 78
+
+[hole."pulled_and_trip_year_16.5"]
+outlet_start = 938.75
+outlet = 975.69
+graphite = 951.82
+power = 520.33
+let_go = 78.25
+
+[hole."pulled_and_trip_weak_year_16.5"]
+outlet_start = 938.75
+outlet = 977.94
+graphite = 952.06
+power = 548.62
+let_go = 76.25
+
+[hole.pulled_year_30]
+outlet_start = 938.75
+outlet = 1578.2
+graphite = 1533.8
+power = 1725.9
+let_go = 78
+
+[hole.pulled_and_trip_year_30]
+outlet_start = 938.75
+outlet = 975.47
+graphite = 951.76
+power = 519.33
+let_go = 78.25
+
+[hole.pulled_and_trip_weak_year_30]
+outlet_start = 938.75
+outlet = 978.89
+graphite = 952.16
+power = 562.04
+let_go = 75.5
+
+[hole.pulled_and_trip_own_worth_year_30]
+outlet_start = 938.75
+outlet = 973.72
+graphite = 951.65
+power = 498.24
+let_go = 82.75
+
+[allowed_in_operation]
+year_0 = 253.12
+year_0_weak = 234.38
+year_1 = 89.062
+year_1_weak = 65.625
+'year_5.5' = 93.75
+'year_5.5_weak' = 70.312
+'year_16.5' = 93.75
+'year_16.5_weak' = 79.688
+year_30 = 84.375
+year_30_weak = 60.938

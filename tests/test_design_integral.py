@@ -26,6 +26,8 @@ from minor.thermal.friction import pipe
 pytestmark = pytest.mark.filterwarnings("ignore::minor.data.salt.SaltRangeWarning")
 TUBES = Thimbles(200, 0.13, 0.004, 0.078, 2.4, 35.0, 313.15, 6.0, 0.8, HASTELLOY)
 
+RESULTS = Path(__file__).parents[1] / "studies" / "minor_smr_integral"
+
 
 @pytest.fixture(scope="module")
 def found():
@@ -179,7 +181,8 @@ def test_the_study_of_the_coolers_holds_for_the_present_design():
     found, now = build(), cases[3, "air"]
     # the guard vessel has come closer since, and is a little smaller
     assert found["loss"]["peak"] == pytest.approx(now["graphite_peak"], abs=2)
-    assert now["tank_peak"] == pytest.approx(found["drained"]["peak"], abs=0.5)
+    # the groove brings 2 % more salt into the tank
+    assert now["tank_peak"] == pytest.approx(found["drained"]["peak"], abs=1)
     one_lost = cases[found["size"]["stacks"] - 1, "air"]
     for name in ("graphite", "tank", "gas_cold"):
         peak = "gas_cold" if name == "gas_cold" else f"{name}_peak"
@@ -189,13 +192,13 @@ def test_the_study_of_the_coolers_holds_for_the_present_design():
 
 def test_layout_a_stays_critical_for_30_years_and_its_salt_is_subcritical_in_the_tank():
     studies = Path(__file__).parent.parent / "studies"
-    burnt = tomllib.loads((studies / "minor_smr_burnup/long_life_purge10_vessel2.toml").read_text(encoding="utf-8"))
-    assert burnt["design"]["salt_outside"] == pytest.approx(build()["outside"], rel=0.02)
+    burnt = tomllib.loads((studies / "minor_smr_burnup/long_life_purge10_vessel3.toml").read_text(encoding="utf-8"))
+    assert burnt["design"]["salt_outside"] == pytest.approx(build()["outside"], rel=1e-3)
     last = burnt["step"][-1]
     assert last["year"] == 30 and last["keff"] > last["keff_aim"] - 0.003
     assert min(step["keff"] for step in burnt["step"]) > 1
     tank = tomllib.loads((studies / "minor_smr_integral/tank_burnt.toml").read_text(encoding="utf-8"))
-    assert tank["burnup"] == "long_life_purge10_vessel2"
+    assert tank["burnup"] == "long_life_purge10_vessel3"
     tank = tank["year"]
     assert [row["year"] for row in tank] == [step["year"] for step in burnt["step"]]
     assert max(max(r["keff"] + 3 * r["keff_sigma"], r["keff_cold"] + 3 * r["keff_cold_sigma"]) for r in tank) < 0.95
@@ -206,7 +209,8 @@ def test_the_salt_goes_down_through_the_gap_at_the_wall(found):
     studied = next(g for g in internals["gap"] if g["expansion"] == "used" and g["cold"] == 0.004)
     size = found["size"]
     assert size["inner"] - size["reflector"] == pytest.approx(studied["hot"], rel=1e-3)
-    assert found["outside"] == pytest.approx(studied["outside_with_ring"], rel=1e-3)
+    # the groove at the mouths of the pipes came after that study
+    assert found["outside"] - found["volumes"]["groove"] == pytest.approx(studied["outside_with_ring"], rel=1e-3)
     assert found["held"]["together"] > 5 * (found["held"]["lift"])
     assert size["skirt"] + size["skirt_wall"] < size["inner"]
     assert size["module_circle"] + size["module"] / 2 < size["skirt"]
@@ -224,6 +228,7 @@ def test_the_design_review_led_to_the_design():
     before["vessel"] |= {"standoff": 0.00635, "downcomer": 0, "head_wall": 0.0}
     before["guard"]["gap"] = 0.15
     before["air"]["stacks"] = 3
+    before["internals"] |= {"groove_depth": 0.0, "mouth_loss": 0.0}
     three = load_choices()
     three["air"]["stacks"] = 3
     assert chosen["salt_outside"] == pytest.approx(work_out(before)["outside"], rel=1e-3)
@@ -248,3 +253,36 @@ def test_the_decided_layout_meets_the_limits_that_led_to_it():
     assert all(row["met"] for row in lines.values()) and len(lines) > 25
     for name, (value, limit) in build()["checks"].items():
         assert lines[name]["value"] == pytest.approx(value, rel=1e-3) and value <= limit, name
+
+
+def test_search_changes_the_layout_and_leaves_the_present_one_as_it_is():
+    import sys
+
+    sys.path.insert(0, str(RESULTS))
+    import freeze
+
+    now = [load_choices()[part][key] for part, key, *_ in freeze.FREE]
+    assert freeze.with_values(now) == load_choices()
+    outside, room = freeze.quick(now)
+    assert outside == pytest.approx(build()["outside"]) and min(room.values()) > 0
+    wider = [1.2 * v if key == "return_pipe" else v for v, (_, key, *_) in zip(now, freeze.FREE, strict=True)]
+    more, looser = freeze.quick(wider)
+    assert more > outside and looser["return_speed"] > room["return_speed"] and looser["pump_head"] > room["pump_head"]
+
+
+def test_a_rod_pulled_with_the_drives_of_the_design_stays_under_the_limit_of_the_alloy():
+    hole = tomllib.loads((RESULTS / "rods.toml").read_text(encoding="utf-8"))["hole"]
+    assert hole["all"]["L5_by_the_rules"] and not hole["all"]["L4"]
+    assert max(hole[f"by_the_rules{weak}_year_{y}"]["outlet"] for weak in ("", "_weak") for y in (1, 30)) < 977.6
+
+
+def test_the_design_book_says_what_the_results_say():
+    import sys
+
+    sys.path.insert(0, str(RESULTS))
+    import book
+
+    text = book.book()
+    assert text.count("\n### ") > 12 and "missed" in text
+    if book.PLACE.exists():
+        assert book.PLACE.read_text(encoding="utf-8") == text, "run studies/minor_smr_integral/book.py"

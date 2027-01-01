@@ -1,0 +1,81 @@
+# Written by freeze.py --search. Salt in m3, sizes in m, temperatures in K; room: share of the limit that is left, 100 K count as the whole.
+
+[present]
+outside = 6.434
+least_room = 0.041
+in = "graphite_in_operation"
+modules = 6
+tube_speed = 3
+columns = 16
+first_coil = 0.36
+across_ratio = 1.4
+along_ratio = 1.4
+riser = 0.4
+return_pipe = 0.16
+standoff = 0.004
+head_depth_share = 0.25
+outlet_temperature = 939.8
+
+[as_much_room]
+outside = 6.075
+other_seed = 6.115
+layouts = 4048
+gain = 0.05566
+missed = []
+pump_head = 41.92
+cover = 7.829
+tubes = 611
+steel_t = 263.7
+modules = 6
+tube_speed = 3.5356
+columns = 16
+first_coil = 0.4587
+across_ratio = 1.2634
+along_ratio = 1.3441
+riser = 0.46651
+return_pipe = 0.1934
+standoff = 0.002071
+head_depth_share = 0.22392
+outlet_temperature = 939.34
+
+[as_much_room.room]
+wall_needed = 0.00754
+core_covered_after_a_vessel_leak = 0.041
+graphite_in_operation = 0.0463
+wave_in_the_tank = 0.0466
+concrete_wall = 0.0506
+lower_head = 0.0599
+concrete_deck = 0.0706
+pump_head = 0.0832
+
+[no_room]
+outside = 5.39
+other_seed = 5.42
+layouts = 4048
+gain = 0.1622
+missed = []
+pump_head = 44.83
+cover = 8.651
+tubes = 565
+steel_t = 280.1
+modules = 6
+tube_speed = 3.7424
+columns = 13
+first_coil = 0.33268
+across_ratio = 1.2525
+along_ratio = 1.2721
+riser = 0.36342
+return_pipe = 0.1524
+standoff = 0.002025
+head_depth_share = 0.24446
+outlet_temperature = 941.53
+
+[no_room.room]
+wall_needed = 0.000396
+riser_speed = 0.0057
+core_covered_after_a_vessel_leak = 0.00835
+pump_head = 0.0194
+graphite_in_operation = 0.0211
+lower_head = 0.0401
+wave_in_the_tank = 0.0524
+concrete_wall = 0.0549

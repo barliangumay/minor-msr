@@ -63,6 +63,16 @@ source = "decided_from_results"
 value = 0.0032
 source = "decided_from_results"
 
+[fuel.enrichment]  # share of uranium-235 in the first load; less than in the two-loop core, since the lithium takes fewer neutrons
+value = 0.05035
+source = "decided_from_results"
+[fuel.lithium_6]  # atoms per atom of lithium, in the first load and in the salt that replaces old salt; the feed keeps 5e-5
+value = 1e-5
+source = "decided"
+[fuel.purge]  # share of the salt that is replaced in a year
+value = 0.1
+source = "decided"
+
 [exchanger.modules]
 value = 6
 source = "assumed"
@@ -141,15 +151,15 @@ source = "assumed"
 [vessel.corrosion]
 value = 0.003
 source = "assumed"
-[vessel.least_wall]  # 2 in., the wall of that vessel
+[vessel.least_wall]  # 2 in., the wall of that vessel; the pressure asks for more, and a thicker one has more thermal stress
 value = 0.0508
 source = "ORNL-4541, table 3.1"
 [vessel.head_depth_share]  # depth of the lower head over the radius of the vessel
 value = 0.25
 source = "assumed"
 
-[vessel.head_wall]  # lower head, at least; it is flatter than a half sphere and has to hold at 978 K
-value = 0.083
+[vessel.head_wall]  # lower head, at least; flatter than a half sphere, has to hold at 978 K; 86.8 mm in the worst of 59 draws
+value = 0.088
 source = "decided_from_results"
 
 [internals.stub]  # length of the pipe from a module to the gap
@@ -163,6 +173,9 @@ value = 0.10
 source = "decided_from_results"
 [internals.groove_height]
 value = 0.3
+source = "decided_from_results"
+[internals.mouth_loss]  # Pa, of the pipes where they end in the groove, from the flow in three dimensions (pipe_mouths.toml, groove_100_mm_along)
+value = 31063.0
 source = "decided_from_results"
 [internals.pipe_slant]  # degrees between the pipes and the straight way to the wall, all turned the same way round
 value = 60
@@ -183,7 +196,7 @@ source = "decided"
 value = 2.0
 source = "assumed"
 [internals.web_wall]
-value = 0.050
+value = 0.055
 source = "decided_from_results"
 [internals.rib_circle]  # a rib on the plate under every module, from web to web at this radius
 value = 1.6
@@ -192,7 +205,7 @@ source = "assumed"
 value = 0.15
 source = "assumed"
 [internals.rib_width]
-value = 0.31
+value = 0.34
 source = "decided_from_results"
 [internals.skirt_radius]  # cylinder from the plate up to the flange
 value = 2.70
@@ -211,7 +224,7 @@ source = "decided_from_results"
 value = 0.025
 source = "assumed"
 
-[guard.fins]  # outer surface with vertical fins over that of the bare cylinder
+[guard.fins]  # outer surface with vertical fins over that of the bare cylinder; 8 would cool the graphite by 6 K more and double the creep damage of the wall
 value = 5.0
 source = "assumed"
 

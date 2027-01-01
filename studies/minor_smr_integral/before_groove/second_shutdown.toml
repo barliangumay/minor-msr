@@ -1,0 +1,21 @@
+# Written by second_shutdown.py. keff and standard error: kg of coolant salt, year of the salt. pcm, Pa, kg/s, s, days.
+[keff]
+rest_0_kg_0 = [1.06474, 0.0006]
+rest_15_kg_0 = [0.91767, 0.00059]
+rest_0_kg_1 = [1.06021, 0.00065]
+rest_15_kg_1 = [0.92343, 0.0005]
+rest_0_kg_30 = [1.05451, 0.00068]
+rest_15_kg_30 = [0.96281, 0.00054]
+lithium_as_burnt_0 = [1.05633, 0.00057]
+lithium_a_fifth_0 = [1.1135, 0.00067]
+
+[line]
+excess = 6.3888e+05
+flow = 3.1344
+seconds = 4.7856
+bf3_pressure = 7836
+purge_days = 1.4439
+
+[lithium_a_fifth]
+gain = 4860
+gain_error = 88

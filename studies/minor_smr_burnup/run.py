@@ -6,7 +6,8 @@ With --purge that share of the salt is replaced by fresh carrier melt every year
 the feed displaces salt. Files of a purged core end in its per cent per year. With --circuit the
 salt outside the core is that of the design file, not scaled from the DMSR; files end in _circuit.
 With --vessel it is that of the one-vessel layout (minor.design.integral), and so are the temperatures;
-files end in _vessel. The file without a tag was made with 5.09 m^3 and 949.8 K, _vessel2 is the present layout.
+files end in _vessel. The file without a tag was made with 5.09 m^3 and 949.8 K, _vessel2 with 5.92 m^3 and _vessel3
+with the groove; from _vessel3 on, first enrichment and lithium are those of the layout too.
 BURN_THREADS sets the threads of each core (3 without it).
 
 Needs OpenMC, OPENMC_CROSS_SECTIONS (validation/msre_openmc/README.md) and OPENMC_CHAIN_FILE
@@ -214,16 +215,20 @@ def main():
         options.error("--circuit and --vessel give different volumes: choose one")
     names, purge = given.cores or list(picks), given.purge
     mark = f"_purge{100 * purge:g}" if purge else ""
-    outside, operation = None, None
+    outside, operation, lithium = None, None, 1.0
     if given.circuit:
         from minor.design.reference import load_design
 
         mark, outside = mark + "_circuit" + given.tag, load_design()["salt"]["outside_core"]
     if given.vessel:
+        from minor.adapters.openmc_msre import load_spec
         from minor.design.integral import build, load_choices
 
         mark, outside = mark + "_vessel" + given.tag, round(build()["outside"], 4)
-        operation = {"outlet_temperature": load_choices()["operation"]["outlet_temperature"]}
+        choices = load_choices()
+        operation = {"outlet_temperature": choices["operation"]["outlet_temperature"]}
+        lithium = choices["fuel"]["lithium_6"] / (1 - load_spec()["salt"]["li7_atom_fraction"])
+        picks = {n: picks[n] | {"enrichment": choices["fuel"]["enrichment"]} for n in names}
     if outside is not None:
         for name in names:
             made = made_with(name + mark)
@@ -232,7 +237,7 @@ def main():
                                  f"the design says {outside}: move it and its file in work/ first")
     os.environ["OMP_NUM_THREADS"] = str(THREADS)
     with ProcessPoolExecutor(TOGETHER) as pool:
-        jobs = {pool.submit(burn, n + mark, picks[n], purge=purge, outside=outside, operation=operation): n for n in names}
+        jobs = {pool.submit(burn, n + mark, picks[n], purge=purge, outside=outside, operation=operation, lithium=lithium): n for n in names}
         for job in as_completed(jobs):
             name = jobs[job]
             if job.exception():

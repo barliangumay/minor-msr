@@ -1,0 +1,348 @@
+# Written by freeze.py --spread. Share of the limit that is used: the plain layout, the median and the worst of 59 draws; which input moves it most.
+[range]
+fuel_conductivity = 0.25
+fuel_density = 0.01
+fuel_heat_capacity = 0.05
+fuel_viscosity = 0.1
+heat_transfer = 0.15
+losses = 0.15
+decay_heat = 0.1
+emissivity = 0.1
+graphite_density = 0.02
+strength = 0.05
+
+[limit.tube_drop]
+value = 5.7027e+05
+limit = 8.756e+05
+used = 0.6513
+median = 0.6467
+worst = 0.7389
+worst_value = 6.4699e+05
+missed_in = 0
+met = true
+moved_by = "losses"
+by = 0.0977
+
+[limit.coolant_drop]
+value = 1.2666e+05
+limit = 7.929e+05
+used = 0.1597
+median = 0.1586
+worst = 0.1812
+worst_value = 1.437e+05
+missed_in = 0
+met = true
+moved_by = "losses"
+by = 0.024
+
+[limit.pump_head]
+value = 33.306
+limit = 45.72
+used = 0.7285
+median = 0.7217
+worst = 0.8187
+worst_value = 37.429
+missed_in = 0
+met = true
+moved_by = "losses"
+by = 0.0954
+
+[limit.riser_speed]
+value = 4.8902
+limit = 5.86
+used = 0.8345
+median = 0.8339
+worst = 0.8427
+worst_value = 4.9381
+missed_in = 0
+met = true
+moved_by = "fuel_density"
+by = 0.00833
+
+[limit.return_speed]
+value = 5.094
+limit = 5.86
+used = 0.8693
+median = 0.8686
+worst = 0.8778
+worst_value = 5.1439
+missed_in = 0
+met = true
+moved_by = "fuel_density"
+by = 0.00868
+
+[limit.wall_needed]
+value = 0.058379
+limit = 0.059
+used = 0.9895
+median = 0.9872
+worst = 1.047
+worst_value = 0.061784
+missed_in = 22
+met = false
+moved_by = "strength"
+by = 0.0475
+
+[limit.wall_stress]
+value = 1.5081e+07
+limit = 2.413e+07
+used = 0.625
+median = 0.6222
+worst = 0.6605
+worst_value = 1.5205e+07
+missed_in = 0
+met = true
+moved_by = "strength"
+by = 0.0312
+
+[limit.graphite_without_power]
+value = 1004.1
+limit = 1023.1
+used = 0.9814
+median = 0.9849
+worst = 1.008
+worst_value = 1031.8
+missed_in = 3
+met = false
+moved_by = "decay_heat"
+by = 0.0245
+
+[limit.concrete_warm]
+value = 313.76
+limit = 338.7
+used = 0.9264
+median = 0.9265
+worst = 0.9274
+worst_value = 314.1
+missed_in = 0
+met = true
+moved_by = "heat_transfer"
+by = 0.000666
+
+[limit.concrete_wall]
+value = 2.0793
+limit = 2.2
+used = 0.9451
+median = 0.9451
+worst = 0.9451
+worst_value = 2.0793
+missed_in = 0
+met = true
+moved_by = "fuel_conductivity"
+by = 8.09e-17
+
+[limit.concrete_deck]
+value = 1.7659
+limit = 1.9
+used = 0.9294
+median = 0.9294
+worst = 0.9294
+worst_value = 1.7659
+missed_in = 0
+met = true
+moved_by = "fuel_conductivity"
+by = 1.45e-16
+
+[limit.tank_fits]
+value = 2.4969
+limit = 3.3439
+used = 0.7467
+median = 0.7467
+worst = 0.7468
+worst_value = 2.4972
+missed_in = 0
+met = true
+moved_by = "fuel_density"
+by = 7.67e-05
+
+[limit.tank_temperature]
+value = 973.54
+limit = 1033
+used = 0.9424
+median = 0.948
+worst = 0.9802
+worst_value = 1012.6
+missed_in = 0
+met = true
+moved_by = "heat_transfer"
+by = 0.023
+
+[limit.air_passage]
+value = 2.8452
+limit = 7.04
+used = 0.4042
+median = 0.4042
+worst = 0.4042
+worst_value = 2.8452
+missed_in = 0
+met = true
+moved_by = "fuel_conductivity"
+by = 5.48e-17
+
+[limit.drain_time]
+value = 275.07
+limit = 600
+used = 0.4585
+median = 0.4584
+worst = 0.4589
+worst_value = 275.36
+missed_in = 0
+met = true
+moved_by = "fuel_viscosity"
+by = 0.000361
+
+[limit.gap_speed]
+value = 1.9615
+limit = 2.59
+used = 0.7573
+median = 0.7568
+worst = 0.7648
+worst_value = 1.9807
+missed_in = 0
+met = true
+moved_by = "fuel_density"
+by = 0.00756
+
+[limit.plate_needed]
+value = 0.038787
+limit = 0.05
+used = 0.7757
+median = 0.7754
+worst = 0.8036
+worst_value = 0.040178
+missed_in = 0
+met = true
+moved_by = "strength"
+by = 0.0194
+
+[limit.support_stress]
+value = 1.6566e+07
+limit = 2.413e+07
+used = 0.6865
+median = 0.6859
+worst = 0.7366
+worst_value = 1.7019e+07
+missed_in = 0
+met = true
+moved_by = "strength"
+by = 0.0344
+
+[limit.graphite_without_power_one_cooler_lost]
+value = 1004.7
+limit = 1023.1
+used = 0.982
+median = 0.9855
+worst = 1.009
+worst_value = 1032.6
+missed_in = 8
+met = false
+moved_by = "decay_heat"
+by = 0.0247
+
+[limit.concrete_warm_one_cooler_lost]
+value = 316.16
+limit = 338.7
+used = 0.9334
+median = 0.9337
+worst = 0.9365
+worst_value = 317.2
+missed_in = 0
+met = true
+moved_by = "heat_transfer"
+by = 0.00205
+
+[limit.tank_temperature_one_cooler_lost]
+value = 973.73
+limit = 1033
+used = 0.9426
+median = 0.9486
+worst = 0.9805
+worst_value = 1012.8
+missed_in = 0
+met = true
+moved_by = "heat_transfer"
+by = 0.0228
+
+[limit.lower_head]
+value = 0.082024
+limit = 0.088
+used = 0.9321
+median = 0.9299
+worst = 0.9867
+worst_value = 0.086831
+missed_in = 0
+met = true
+moved_by = "strength"
+by = 0.045
+
+[limit.wave_in_the_tank]
+value = 0.40502
+limit = 0.42353
+used = 0.9563
+median = 0.9563
+worst = 0.9564
+worst_value = 0.40505
+missed_in = 0
+met = true
+moved_by = "fuel_density"
+by = 6.49e-05
+
+[limit.held_graphite_in_the_earthquake]
+value = 2.1535e+07
+limit = 2.413e+07
+used = 0.8925
+median = 0.8917
+worst = 0.9576
+worst_value = 2.2125e+07
+missed_in = 0
+met = true
+moved_by = "strength"
+by = 0.0447
+
+[limit.vessel_in_the_earthquake]
+value = 2.3468e+07
+limit = 1.4559e+08
+used = 0.1612
+median = 0.1611
+worst = 0.1693
+worst_value = 2.371e+07
+missed_in = 0
+met = true
+moved_by = "strength"
+by = 0.00804
+
+[limit.way_of_the_foot]
+value = 0.0019491
+limit = 0.05
+used = 0.03898
+median = 0.03895
+worst = 0.03942
+worst_value = 0.001971
+missed_in = 0
+met = true
+moved_by = "graphite_density"
+by = 0.000457
+
+[limit.module_in_the_earthquake]
+value = 6.6652e+07
+limit = 1.4559e+08
+used = 0.4578
+median = 0.4565
+worst = 0.4811
+worst_value = 6.6652e+07
+missed_in = 0
+met = true
+moved_by = "strength"
+by = 0.0228
+
+[limit.core_covered_after_a_vessel_leak]
+value = 2.2925
+limit = 2.4005
+used = 0.955
+median = 0.955
+worst = 0.9553
+worst_value = 2.2925
+missed_in = 0
+met = true
+moved_by = "fuel_density"
+by = 0.000333

@@ -317,6 +317,7 @@ def held_down(choices: dict, place: dict, graphite: float, rho: float, drag: flo
 def salt_volumes(choices: dict, coil: Coil, place: dict, natural: "Natural", limits: dict) -> dict[str, float]:
     """Fuel salt outside core and plenums, m^3."""
     modules, whole = int(choices["exchanger"]["modules"]), fuel_flow(limits)
+    part = choices["internals"]
     return {
         "tubes": modules * coil.tube_volume,
         "heads": limits["exchanger_head_share"] * modules * coil.tube_volume,
@@ -324,6 +325,7 @@ def salt_volumes(choices: dict, coil: Coil, place: dict, natural: "Natural", lim
         "riser": natural.riser.area * (place["surface"] - place["core"] - place["plenum"]),
         "returns": modules * natural.back.area * natural.back.length,
         "standoff": math.pi * (place["inner"] ** 2 - place["reflector"] ** 2) * 2 * place["end"],
+        "groove": math.pi * (place["reflector"] ** 2 - (place["reflector"] - part["groove_depth"]) ** 2) * part["groove_height"],
     }
 
 
@@ -333,11 +335,8 @@ def build() -> dict:
     return work_out(load_choices())
 
 
-def work_out(choices: dict, groove: tuple[float, float] = (0.0, 0.0)) -> dict:
-    """The whole module: sizes for the drawing, results and the checks {name: (value, limit)}.
-
-    `groove`: m^3 of salt in the groove at the top of the gap and Pa lost at the mouths of the pipes, not in the balance so far.
-    """
+def work_out(choices: dict) -> dict:
+    """The whole module: sizes for the drawing, results and the checks {name: (value, limit)}."""
     limits, design = load_limits() | choices["operation"], load_design()
     core, salt = design["core"], load_salt("msre_fuel")
     coil, duty = size_coil(choices, limits)
@@ -347,13 +346,11 @@ def work_out(choices: dict, groove: tuple[float, float] = (0.0, 0.0)) -> dict:
     cold, hot = limits["inlet_temperature"], limits["outlet_temperature"]
     whole = fuel_flow(limits)
     drops = natural.drops(whole, cold, hot) | {"core": _core_drop(core, limits), "coils": duty["tube_drop"]}
-    if groove[1]:
-        drops["mouths"] = groove[1]
+    if choices["internals"]["mouth_loss"]:
+        drops["mouths"] = choices["internals"]["mouth_loss"]
     total = sum(drops.values())
     rho, rho_cold = salt.density(hot), salt.density(cold)
     volumes = salt_volumes(choices, coil, place, natural, limits)
-    if groove[0]:
-        volumes["groove"] = groove[0]
     outside = sum(volumes.values())
     core_salt = core["salt_fraction"] * math.pi * place["core"] ** 2 * 2 * place["core"]
     plenums = 2 * 0.5 * place["plenum"] * math.pi * place["core"] ** 2  # half of each is salt

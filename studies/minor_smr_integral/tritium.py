@@ -22,6 +22,7 @@ from minor.design.reference import load_design
 from minor.design.tritium import ATOMS_PER_CURIE, DAY, adapted, distribute, load_tritium
 
 HERE = Path(__file__).parent
+NOW = "long_life_purge10_vessel3"  # with the purer lithium and the groove
 YEARS = (0, 1, 5.5, 16.5, 30)
 CI = ATOMS_PER_CURIE / DAY  # atoms/s for 1 Ci a day
 FLOWS = ("fuel_purge", "fuel_purge_fluoride", "graphite", "graphite_fluoride", "fuel_walls", "coolant_walls", "coolant_purge", "compounds", "steam")
@@ -111,10 +112,10 @@ def study(burnup: str) -> dict[str, dict]:
             result[f"year_{year:g}"] = split(base, held["ratio"])
             result[f"year_{year:g}.no_compounds"] = {"steam": split(base, 0.0)["steam"]}
     # first load and carrier salt with a fifth of the lithium-6, gas out in 208 s: the design since 31 December 2026
-    purer = production("long_life_purge10_lithium", burnup)
-    through = {}
+    purer = production(NOW, burnup)
+    present, through = integral.build()["fuel_volume"], {}
     for year, amount in purer.items():
-        base = changed(changed(plant(amount), "graphite", area=0.0), "purge", fuel_flow=2 * 1e6 * volume / 208)
+        base = changed(changed(plant(amount), "graphite", area=0.0), "purge", fuel_flow=2 * 1e6 * present / 208)
         now, weak = split(base, held["ratio"]), split(base, held["ratio"] / 10)
         through[year] = now["fuel_walls"]
         result[f"purer.year_{year:g}"] = {"production": amount, "fuel_walls": now["fuel_walls"], "steam": now["steam"], "steam_ratio_400": weak["steam"]}

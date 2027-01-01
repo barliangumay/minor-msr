@@ -1,10 +1,11 @@
-"""Spread of the transients when all uncertain data are drawn anew. Writes uncertain.toml.
+"""Spread of the transients when all uncertain data are drawn anew. Writes uncertain.toml, with --ages uncertain_ages.toml.
 
     PYTHONPATH=. uv run python -W ignore studies/minor_smr_integral/uncertain.py       half an hour on WORKERS processes, four if not set
+    ... --ages                                                                         the other four ages, and a blocked module at all five: six times as long
 
 Sizes of the design stay; salt, films, losses, pumps and kinetics change, and each plant first finds its own steady state at
 full power. Draws are independent, so the largest of 59 bounds 95 % of all outcomes with a confidence of 95 % (Wilks).
-Targets E1 to E4: docs/design/design-review.md, thirty-first round.
+Targets E1 to E4: docs/design/design-review.md, thirty-first round; A1 to A4 for the other ages: thirty-fifth round.
 """
 
 import os
@@ -31,6 +32,7 @@ from minor.uq.sampling import regression_coefficients  # noqa: E402
 
 YEAR, RUNS, SEED = 30, 59, 31
 CASES = ("fuel_pumps_stop_rods", "one_fuel_pump_stops", "feed_of_a_quarter_day", "coolant_stops_steam_cut_5_s_rods", "steam_half_more", "steam_lost_rods")
+BLOCKED = ("module_blocked_fuel", "module_blocked_coolant")
 RANGE = {"fuel_conductivity": 0.25, "fuel_density": 0.01, "fuel_heat_capacity": 0.05, "fuel_viscosity": 0.10,
          "coolant_density": 0.05, "coolant_heat_capacity": 0.02, "coolant_conductivity": 0.15, "coolant_viscosity": 0.10,
          "heat_transfer": 0.15, "fuel_losses": 0.15, "coolant_losses": 0.15, "coast_time": 0.30, "delayed_neutrons": 0.05, "decay_heat": 0.10, "feed_worth": 0.10}
@@ -53,8 +55,8 @@ def other(salt, name: str, by: dict):
     return replace(salt, correlations=laws)
 
 
-def one(job: tuple[str, dict]) -> dict:
-    name, by = job
+def one(job: tuple[str, dict, float]) -> dict:
+    name, by, age = job
 
     class Heat(DecayHeat):
         def __init__(self, *args, **options):
@@ -84,16 +86,18 @@ def one(job: tuple[str, dict]) -> dict:
         plant.PlantLoops, plant.DecayHeat = loops, Heat
         old_salt.salt_of, old_salt.feed_worth = kinetics, lambda year: worth(year) * by["feed_worth"]
         old_salt.integral_thermal = lambda **options: thermal(coast_time=load_design()["pump"]["coast_time"] * by["coast_time"], **options)
-        return old_salt.one((name, YEAR, False, old_salt.STEP), False)
+        return old_salt.one((name, age, False, old_salt.STEP), False)
     finally:
         plant.PlantLoops, plant.DecayHeat = kept
         old_salt.salt_of, old_salt.integral_thermal, old_salt.feed_worth = salt_of, thermal, worth
 
 
 def main():
+    ages = "--ages" in sys.argv
+    sets = [(name, year) for year in old_salt.AGES for name in (*(CASES if year != YEAR else ()), *BLOCKED)] if ages else [(name, YEAR) for name in CASES]
     draws = drawn()
     still = {n: 1.0 for n in RANGE} | {n: 0.0 for n in ERRORS}
-    jobs = [(name, still) for name in CASES] + [(name, {k: float(v[i]) for k, v in draws.items()}) for name in CASES for i in range(RUNS)]
+    jobs = [(name, still, year) for name, year in sets] + [(name, {k: float(v[i]) for k, v in draws.items()}, year) for name, year in sets for i in range(RUNS)]
     with ProcessPoolExecutor(int(os.environ.get("WORKERS", "4"))) as pool:
         found = []
         for row in pool.map(one, jobs):
@@ -101,9 +105,9 @@ def main():
             if len(found) % 20 == 0:
                 print(len(found), "of", len(jobs), flush=True)
     lines = ["# Written by uncertain.py. K. nominal: no data changed; bound: largest (_high) or least (_low) of 59 runs; middle: their median."]
-    for n, name in enumerate(CASES):
-        rows = found[len(CASES) + n * RUNS:len(CASES) + (n + 1) * RUNS]
-        lines += [f"\n[{name}]", f"runs = {len(rows)}", f"ran_away = {sum('runs_away_at' in r for r in rows)}"]
+    for n, (name, year) in enumerate(sets):
+        rows = found[len(sets) + n * RUNS:len(sets) + (n + 1) * RUNS]
+        lines += [f'\n[{name}."{year:g}"]' if ages else f"\n[{name}]", f"runs = {len(rows)}", f"ran_away = {sum('runs_away_at' in r for r in rows)}"]
         for key in HIGH + LOW:
             values = np.array([r[key] for r in rows])
             lines.append(f"{key} = {{ nominal = {found[n][key]:.5g}, middle = {np.median(values):.5g}, bound = {values.max() if key in HIGH else values.min():.5g} }}")
@@ -114,7 +118,7 @@ def main():
             shares, fit = regression_coefficients(draws, values)
             most = sorted(shares, key=lambda k: -abs(shares[k]))[:5]
             lines += [f"fit_{key} = {fit:.3g}", f"shares_{key} = {{ {', '.join(f'{k} = {shares[k]:.2g}' for k in most)} }}"]
-    (HERE / "uncertain.toml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (HERE / f"uncertain{'_ages' if ages else ''}.toml").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 
 

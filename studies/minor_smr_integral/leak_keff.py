@@ -16,7 +16,7 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 HERE = Path(__file__).parent
-BURNUP = "long_life_purge10_vessel2"
+BURNUP = "long_life_purge10_vessel3"
 OUT = HERE / "leak_keff.toml"
 WORKERS, THREADS = 3, 3
 WARM = 900.0

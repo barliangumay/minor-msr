@@ -1,0 +1,25 @@
+# Written by fourth_cooler.py. Gas after the coolers at full power, K; degrees.
+
+limit = 338.7
+
+[working_4]
+gas_before = 578.18
+flow = 15.63
+gas_design_day = 320.4
+gas_hot_day = 330.55
+
+[working_3]
+gas_before = 581.98
+flow = 15.44
+gas_design_day = 334.14
+gas_hot_day = 344.42
+
+[working_2]
+gas_before = 594.64
+flow = 14.87
+gas_design_day = 368.91
+gas_hot_day = 379.05
+
+[room]
+cooler = 55.07
+shaft = 30.43

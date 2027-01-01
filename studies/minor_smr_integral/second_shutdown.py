@@ -22,8 +22,8 @@ WORKERS, THREADS = int(os.environ.get("WORKERS", "3")), int(os.environ.get("THRE
 MASS, LINE, LENGTH = 15.0, 0.015, 6.0  # kg; m, inside diameter and length of the line
 COLD, WARM = 823.0, 900.0  # K, as in rods.py
 HOT = 889.25  # K, middle of the fuel in operation
-# year, kg, at rest, share of the lithium-6 that is left
-CASES = {f"rest_{kg:g}_kg_{year:g}": (year, kg, True, 1.0) for year in (0, 1, 30) for kg in (0.0, MASS)} | {"lithium_as_burnt_0": (0, 0.0, False, 1.0), "lithium_a_fifth_0": (0, 0.0, False, 0.2)}
+# year, kg, at rest, lithium-6 over that of the salt, which has a fifth of what it had first
+CASES = {f"rest_{kg:g}_kg_{year:g}": (year, kg, True, 1.0) for year in (0, 1, 30) for kg in (0.0, MASS)} | {"lithium_before_0": (0, 0.0, False, 5.0), "lithium_a_fifth_0": (0, 0.0, False, 1.0)}
 
 
 def keff(case: tuple) -> tuple[float, float]:
@@ -86,7 +86,7 @@ def main():
             done[jobs[job]] = [round(float(x), 5) for x in job.result()]
             OUT.write_text("\n".join(["[keff]", *(f"{n} = {done[n]}" for n in CASES if n in done)]) + "\n", encoding="utf-8")
             print(jobs[job], *done[jobs[job]], flush=True)
-    a, b = done["lithium_as_burnt_0"], done["lithium_a_fifth_0"]
+    a, b = done["lithium_before_0"], done["lithium_a_fifth_0"]
     lines = ["# Written by second_shutdown.py. keff and standard error: kg of coolant salt, year of the salt. pcm, Pa, kg/s, s, days.",
              "[keff]", *(f"{n} = {done[n]}" for n in CASES), "", "[line]", *(f"{k} = {v:.5g}" for k, v in line().items()),
              "", "[lithium_a_fifth]", f"gain = {1e5 * (1 / a[0] - 1 / b[0]):.0f}", f"gain_error = {1e5 * math.hypot(a[1], b[1]):.0f}"]

@@ -81,7 +81,7 @@ def integral_thermal(coast_time: float | None = None, check_valves: bool | None 
     fuel, coolant = streams(replace(circuit, loops=1), limits)
     hot, cold, whole = fuel.inlet, fuel.outlet, fuel.mass_flow
     middle = (hot + cold) / 2
-    drops = natural.drops(whole, cold, hot) | {"core": _core_drop(core, limits), "coils": duty["tube_drop"]}
+    drops = natural.drops(whole, cold, hot) | {"core": _core_drop(core, limits), "coils": duty["tube_drop"], "mouths": choices["internals"]["mouth_loss"]}
     volumes = salt_volumes(choices, coil, place, natural, limits)
 
     def cells(n):
@@ -122,9 +122,9 @@ def integral_thermal(coast_time: float | None = None, check_valves: bool | None 
              losses=((ends, _constant("ends")), (drops["coils"] - ends,
                      _wall("tubes", inside * coil.inner / fuel.salt.viscosity(middle))))),
         Pipe("returns", "foot", "inlet", natural.back.length + (natural.ring.height if natural.ring else 0.0),
-             volumes["returns"] + volumes["heads"] / 2 + volumes["standoff"], whole,
+             volumes["returns"] + volumes["heads"] / 2 + volumes["standoff"] + volumes["groove"], whole,
              rise=-(place["coil_low"] + radius), cells=cells(8),
-             losses=along(natural.back, whole / modules, cold) + gap),
+             losses=along(natural.back, whole / modules, cold) + gap + ((drops["mouths"], _constant("mouths")),)),
         Pipe("lower_plenum", "inlet", "bottom", 0.2, plenum, whole, cells=2,
              losses=((drops["vessel"], _constant("vessel")),)),
     ]

@@ -41,7 +41,7 @@ from minor.design.integral import (  # noqa: E402
 )
 from minor.design.smr import load_limits  # noqa: E402
 
-BURNUP = "long_life_purge10_vessel2"
+BURNUP = "long_life_purge10_vessel3"
 DAY, YEAR = 86400.0, 365.25 * 86400
 TIMES = np.array([1, 10, 60, 600, 3600, 6 * 3600, DAY, 3 * DAY, 7 * DAY, 30 * DAY, 116 * DAY, 0.5 * YEAR, YEAR, 1.5 * YEAR, 2 * YEAR, 3 * YEAR, 5 * YEAR, 10 * YEAR])
 KEEPS_WARM = 80e3  # W, tank_dampers.py

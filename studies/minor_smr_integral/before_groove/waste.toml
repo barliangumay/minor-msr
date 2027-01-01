@@ -1,0 +1,228 @@
+# Written by waste.py. K, W, m, m^3, kg, years.
+harmful_after_10_000_years = ["Pu240", "Pu239", "Am243", "Pu242"]
+
+[amounts]
+"uranium_fed_kg" = 12894
+"volume_m3" = 77.674
+"filling_m3" = 24.405
+"last_filling_and_discarded_m3" = 102.08
+
+[canister]
+
+[canister."age_0"]
+watts_per_m3 = 4.9546e+05
+wall = 1075.9
+middle = 8817.4
+fluorine_stays_above = 492.39
+
+[canister."age_1"]
+watts_per_m3 = 2118.2
+wall = 340.93
+middle = 374.03
+fluorine_stays_above = 385.7
+
+[canister."age_2"]
+watts_per_m3 = 1223.8
+wall = 330.72
+middle = 349.84
+fluorine_stays_above = 377.47
+
+[canister."age_3"]
+watts_per_m3 = 918.18
+wall = 326.9
+middle = 341.25
+fluorine_stays_above = 373.3
+
+[canister."age_5"]
+watts_per_m3 = 720.32
+wall = 324.31
+middle = 335.56
+fluorine_stays_above = 369.85
+
+[canister."age_10"]
+watts_per_m3 = 600.8
+wall = 322.68
+middle = 332.07
+fluorine_stays_above = 367.31
+
+[canister."age_20"]
+watts_per_m3 = 467.21
+wall = 320.8
+middle = 328.1
+fluorine_stays_above = 363.85
+
+[canister."age_30"]
+watts_per_m3 = 371.1
+wall = 319.39
+middle = 325.19
+fluorine_stays_above = 360.74
+
+[canister."age_50"]
+watts_per_m3 = 246.55
+wall = 317.48
+middle = 321.33
+fluorine_stays_above = 355.34
+
+[canister."age_70"]
+watts_per_m3 = 174.82
+wall = 316.33
+middle = 319.06
+fluorine_stays_above = 350.92
+
+[canister."age_100"]
+watts_per_m3 = 116.44
+wall = 315.35
+middle = 317.16
+fluorine_stays_above = 345.84
+
+[fluorine]
+"years_wall_above" = 0.057787
+"widest_canister_for_650_K" = 1.4351
+
+[wool]
+
+[wool."cover_30_mm"]
+solid_from_age = 1
+warm_enough_until_age = 5
+wall_at_age_1 = 488.48
+middle_at_age_1 = 521.58
+wall_at_age_10 = 364.34
+middle_at_age_10 = 373.72
+wall_at_age_100 = 323.38
+middle_at_age_100 = 325.2
+
+[wool."cover_40_mm"]
+solid_from_age = 1
+warm_enough_until_age = 10
+wall_at_age_1 = 534.21
+middle_at_age_1 = 567.31
+wall_at_age_10 = 377.25
+middle_at_age_10 = 386.64
+wall_at_age_100 = 325.87
+middle_at_age_100 = 327.69
+
+[wool."cover_60_mm"]
+solid_from_age = 2
+warm_enough_until_age = 30
+wall_at_age_1 = 621.18
+middle_at_age_1 = 654.27
+wall_at_age_10 = 401.82
+middle_at_age_10 = 411.21
+wall_at_age_100 = 330.61
+middle_at_age_100 = 332.43
+
+[wool."cover_100_mm"]
+solid_from_age = 2
+warm_enough_until_age = 70
+wall_at_age_1 = 779.6
+middle_at_age_1 = 812.7
+wall_at_age_10 = 446.59
+middle_at_age_10 = 455.98
+wall_at_age_100 = 339.25
+middle_at_age_100 = 341.07
+
+[wool."cover_150_mm"]
+solid_from_age = 3
+warm_enough_until_age = 100
+wall_at_age_1 = 954.15
+middle_at_age_1 = 987.24
+wall_at_age_10 = 495.94
+middle_at_age_10 = 505.33
+wall_at_age_100 = 348.78
+middle_at_age_100 = 350.6
+
+[wool."cover_200_mm"]
+solid_from_age = 5
+warm_enough_until_age = 100
+wall_at_age_1 = 1108.3
+middle_at_age_1 = 1141.4
+wall_at_age_10 = 539.54
+middle_at_age_10 = 548.93
+wall_at_age_100 = 357.2
+middle_at_age_100 = 359.02
+
+[store]
+"heat_W" = 84369
+"heat_after_10_years_W" = 37370
+"heat_after_100_years_W" = 8359.5
+"natural_uranium_t" = 574.76
+"harm_over_ore_at_first" = 474.21
+"years_until_as_ore" = 44556
+
+[harm_over_ore]
+"after_0_years" = 474.21
+"after_1_years" = 440.54
+"after_2_years" = 421.71
+"after_3_years" = 408.9
+"after_5_years" = 389.65
+"after_10_years" = 350.88
+"after_20_years" = 288.82
+"after_30_years" = 241.55
+"after_50_years" = 176.8
+"after_70_years" = 136.71
+"after_100_years" = 101.1
+"after_200_years" = 55.817
+"after_300_years" = 39.975
+"after_500_years" = 26.874
+"after_1000_years" = 16.323
+"after_2000_years" = 10.108
+"after_5000_years" = 6.8735
+"after_10000_years" = 4.7224
+"after_20000_years" = 2.5269
+"after_50000_years" = 0.87512
+"after_100000_years" = 0.44725
+"after_200000_years" = 0.34385
+"after_500000_years" = 0.22677
+"after_1e+06_years" = 0.10954
+
+[store_kg]
+"U" = 12644
+"Np" = 17.992
+"Pu" = 195.04
+"Am" = 19.153
+"Cm" = 6.7353
+"U235" = 649.74
+"Pu238" = 11.893
+"Pu239" = 65.059
+"Pu240" = 56.913
+"Pu241" = 15.071
+"Pu242" = 46.098
+
+[plutonium]
+"error_allowed_kg" = 2.4242
+"measured_within_percent" = 4.2947
+
+[plutonium."year_1"]
+in_the_salt_kg = 15.448
+file_kg = 15.445
+error_kg = 0.15448
+leaves_a_year_kg = 1.5448
+smallest_loss_seen_kg = 0.72095
+
+[plutonium."year_5.5"]
+in_the_salt_kg = 35.822
+file_kg = 35.814
+error_kg = 0.35822
+leaves_a_year_kg = 3.5822
+smallest_loss_seen_kg = 1.6718
+
+[plutonium."year_10"]
+in_the_salt_kg = 44.554
+file_kg = 44.544
+error_kg = 0.44554
+leaves_a_year_kg = 4.4554
+smallest_loss_seen_kg = 2.0793
+
+[plutonium."year_20"]
+in_the_salt_kg = 52.943
+file_kg = 52.931
+error_kg = 0.52943
+leaves_a_year_kg = 5.2943
+smallest_loss_seen_kg = 2.4708
+
+[plutonium."year_30"]
+in_the_salt_kg = 56.448
+file_kg = 56.435
+error_kg = 0.56448
+leaves_a_year_kg = 5.6448
+smallest_loss_seen_kg = 2.6344

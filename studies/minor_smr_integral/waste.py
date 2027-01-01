@@ -25,7 +25,7 @@ from minor.design.drain import fluorine_stays
 from minor.design.waste import canister
 
 HERE = Path(__file__).parent
-BURNUP = "long_life_purge10_vessel2"
+BURNUP = "long_life_purge10_vessel3"
 YEAR, AVOGADRO = 365.25 * 86400, 6.02214e23
 PURGE, WAIT, END = 0.1, 1.0, 30.0  # share a year; years in a tank; year of the last filling
 WIDE, AIR, MIDDLE = 0.5, 313.15, 650.0  # m, K, K
