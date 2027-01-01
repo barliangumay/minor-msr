@@ -1,0 +1,451 @@
+# Written by start_up.py. s, MW, K, pcm, m, W/m. 6 rods on a circle of 60 cm; no cooling at all in the first part.
+
+["trip_10_s"."year_1"]
+trip_at = 116.21
+power_MW = 1220.3
+salt = 1043.9
+graphite = 966.12
+reactivity_pcm = 372.41
+
+["trip_10_s"."year_1_weak"]
+trip_at = 116.2
+power_MW = 1499.6
+salt = 1064.8
+graphite = 971.31
+reactivity_pcm = 374.6
+
+["trip_10_s"."year_5.5"]
+trip_at = 116.18
+power_MW = 2171.2
+salt = 1112.8
+graphite = 983.17
+reactivity_pcm = 378.47
+
+["trip_10_s"."year_5.5_weak"]
+trip_at = 116.17
+power_MW = 3124.1
+salt = 1178.1
+graphite = 999.25
+reactivity_pcm = 382.2
+
+["trip_10_s"."year_16.5"]
+trip_at = 116.18
+power_MW = 2484.8
+salt = 1134.5
+graphite = 988.53
+reactivity_pcm = 379.87
+
+["trip_10_s"."year_16.5_weak"]
+trip_at = 116.17
+power_MW = 3332.9
+salt = 1191.9
+graphite = 1002.6
+reactivity_pcm = 382.86
+
+["trip_10_s"."year_30"]
+trip_at = 116.17
+power_MW = 3324.9
+salt = 1191
+graphite = 1002.4
+reactivity_pcm = 382.84
+
+["trip_10_s"."year_30_weak"]
+trip_at = 116.16
+power_MW = 6337.1
+salt = 1380.6
+graphite = 1048.7
+reactivity_pcm = 389.25
+
+["no_trip"."year_1"]
+power_MW = 1220.3
+salt = 1430.5
+graphite = 1411.2
+reactivity_pcm = 372.42
+
+["no_trip"."year_1_weak"]
+power_MW = 1499.6
+salt = 1527.2
+graphite = 1502.9
+reactivity_pcm = 374.6
+
+["no_trip"."year_5.5"]
+power_MW = 2171
+salt = 1578
+graphite = 1521.3
+reactivity_pcm = 378.47
+
+["no_trip"."year_5.5_weak"]
+power_MW = 3124.5
+salt = 1736.9
+graphite = 1653.8
+reactivity_pcm = 382.2
+
+["no_trip"."year_16.5"]
+power_MW = 2484.3
+salt = 1614.3
+graphite = 1547.8
+reactivity_pcm = 379.87
+
+["no_trip"."year_16.5_weak"]
+power_MW = 3332.9
+salt = 1736.5
+graphite = 1648
+reactivity_pcm = 382.86
+
+["no_trip"."year_30"]
+power_MW = 3325.2
+salt = 1665.8
+graphite = 1578.9
+reactivity_pcm = 382.84
+
+["no_trip"."year_30_weak"]
+power_MW = 6338.1
+salt = 1894.5
+graphite = 1762.4
+reactivity_pcm = 389.24
+
+["trip_1_s"."year_1"]
+trip_at = 116.21
+power_MW = 122.09
+salt = 944.59
+graphite = 940.97
+reactivity_pcm = 371.87
+
+["trip_1_s"."year_1_weak"]
+trip_at = 116.2
+power_MW = 123.33
+salt = 944.64
+graphite = 940.98
+reactivity_pcm = 373.33
+
+["trip_1_s"."year_5.5"]
+trip_at = 116.18
+power_MW = 125.14
+salt = 944.7
+graphite = 940.99
+reactivity_pcm = 375.37
+
+["trip_1_s"."year_5.5_weak"]
+trip_at = 116.17
+power_MW = 126.41
+salt = 944.74
+graphite = 941
+reactivity_pcm = 376.79
+
+["trip_1_s"."year_16.5"]
+trip_at = 116.18
+power_MW = 125.66
+salt = 944.71
+graphite = 940.99
+reactivity_pcm = 375.96
+
+["trip_1_s"."year_16.5_weak"]
+trip_at = 116.17
+power_MW = 126.6
+salt = 944.75
+graphite = 941
+reactivity_pcm = 376.99
+
+["trip_1_s"."year_30"]
+trip_at = 116.17
+power_MW = 126.6
+salt = 944.75
+graphite = 941
+reactivity_pcm = 376.98
+
+["trip_1_s"."year_30_weak"]
+trip_at = 116.16
+power_MW = 127.99
+salt = 944.8
+graphite = 941.01
+reactivity_pcm = 378.51
+
+["trip_at_1_percent_1_s"."year_1"]
+trip_at = 111.35
+power_MW = 5.0751
+salt = 940.03
+graphite = 939.86
+reactivity_pcm = 340.75
+
+["trip_at_1_percent_1_s"."year_1_weak"]
+trip_at = 111.35
+power_MW = 5.0775
+salt = 940.03
+graphite = 939.86
+reactivity_pcm = 340.82
+
+["trip_at_1_percent_1_s"."year_5.5"]
+trip_at = 111.35
+power_MW = 5.0809
+salt = 940.03
+graphite = 939.86
+reactivity_pcm = 340.93
+
+["trip_at_1_percent_1_s"."year_5.5_weak"]
+trip_at = 111.35
+power_MW = 5.083
+salt = 940.03
+graphite = 939.86
+reactivity_pcm = 341.01
+
+["trip_at_1_percent_1_s"."year_16.5"]
+trip_at = 111.35
+power_MW = 5.0816
+salt = 940.03
+graphite = 939.86
+reactivity_pcm = 340.97
+
+["trip_at_1_percent_1_s"."year_16.5_weak"]
+trip_at = 111.35
+power_MW = 5.0834
+salt = 940.03
+graphite = 939.86
+reactivity_pcm = 341.02
+
+["trip_at_1_percent_1_s"."year_30"]
+trip_at = 111.35
+power_MW = 5.0833
+salt = 940.03
+graphite = 939.86
+reactivity_pcm = 341.02
+
+["trip_at_1_percent_1_s"."year_30_weak"]
+trip_at = 111.35
+power_MW = 5.086
+salt = 940.03
+graphite = 939.86
+reactivity_pcm = 341.1
+
+["trip_at_1_percent_10_s"."year_1"]
+trip_at = 111.35
+power_MW = 1111.5
+salt = 988.39
+graphite = 951.61
+reactivity_pcm = 372.42
+
+["trip_at_1_percent_10_s"."year_1_weak"]
+trip_at = 111.35
+power_MW = 1308.7
+salt = 994.98
+graphite = 953.2
+reactivity_pcm = 374.6
+
+["trip_at_1_percent_10_s"."year_5.5"]
+trip_at = 111.35
+power_MW = 1712.7
+salt = 1008.1
+graphite = 956.36
+reactivity_pcm = 378.48
+
+["trip_at_1_percent_10_s"."year_5.5_weak"]
+trip_at = 111.35
+power_MW = 2156.4
+salt = 1022.3
+graphite = 959.77
+reactivity_pcm = 382.2
+
+["trip_at_1_percent_10_s"."year_16.5"]
+trip_at = 111.35
+power_MW = 1873.1
+salt = 1013.3
+graphite = 957.59
+reactivity_pcm = 379.87
+
+["trip_at_1_percent_10_s"."year_16.5_weak"]
+trip_at = 111.35
+power_MW = 2238.8
+salt = 1024.9
+graphite = 960.41
+reactivity_pcm = 382.86
+
+["trip_at_1_percent_10_s"."year_30"]
+trip_at = 111.35
+power_MW = 2236.5
+salt = 1024.9
+graphite = 960.38
+reactivity_pcm = 382.84
+
+["trip_at_1_percent_10_s"."year_30_weak"]
+trip_at = 111.35
+power_MW = 3063.1
+salt = 1051.4
+graphite = 966.77
+reactivity_pcm = 389.24
+
+["quarter_speed_10_s"."year_1"]
+trip_at = 384.42
+power_MW = 186.88
+salt = 959.44
+graphite = 945.09
+reactivity_pcm = 209.79
+
+["quarter_speed_10_s"."year_1_weak"]
+trip_at = 384.18
+power_MW = 208.76
+salt = 960.67
+graphite = 945.39
+reactivity_pcm = 211.52
+
+["quarter_speed_10_s"."year_5.5"]
+trip_at = 383.87
+power_MW = 246
+salt = 962.68
+graphite = 945.88
+reactivity_pcm = 214.42
+
+["quarter_speed_10_s"."year_5.5_weak"]
+trip_at = 383.65
+power_MW = 281.63
+salt = 964.53
+graphite = 946.33
+reactivity_pcm = 217.3
+
+["quarter_speed_10_s"."year_16.5"]
+trip_at = 383.78
+power_MW = 259.32
+salt = 963.38
+graphite = 946.05
+reactivity_pcm = 215.48
+
+["quarter_speed_10_s"."year_16.5_weak"]
+trip_at = 383.62
+power_MW = 287.28
+salt = 964.82
+graphite = 946.4
+reactivity_pcm = 217.78
+
+["quarter_speed_10_s"."year_30"]
+trip_at = 383.63
+power_MW = 286.26
+salt = 964.77
+graphite = 946.39
+reactivity_pcm = 217.69
+
+["quarter_speed_10_s"."year_30_weak"]
+trip_at = 383.4
+power_MW = 337.51
+salt = 967.31
+graphite = 947.01
+reactivity_pcm = 222.51
+
+["quarter_speed_1_s"."year_1"]
+trip_at = 384.42
+power_MW = 63.923
+salt = 945.46
+graphite = 941.31
+reactivity_pcm = 209.79
+
+["quarter_speed_1_s"."year_1_weak"]
+trip_at = 384.18
+power_MW = 64.386
+salt = 945.41
+graphite = 941.29
+reactivity_pcm = 211.52
+
+["quarter_speed_1_s"."year_5.5"]
+trip_at = 383.87
+power_MW = 65.007
+salt = 945.35
+graphite = 941.28
+reactivity_pcm = 214.42
+
+["quarter_speed_1_s"."year_5.5_weak"]
+trip_at = 383.65
+power_MW = 65.459
+salt = 945.31
+graphite = 941.26
+reactivity_pcm = 217.2
+
+["quarter_speed_1_s"."year_16.5"]
+trip_at = 383.78
+power_MW = 65.186
+salt = 945.34
+graphite = 941.27
+reactivity_pcm = 215.48
+
+["quarter_speed_1_s"."year_16.5_weak"]
+trip_at = 383.62
+power_MW = 65.526
+salt = 945.31
+graphite = 941.26
+reactivity_pcm = 217.6
+
+["quarter_speed_1_s"."year_30"]
+trip_at = 383.63
+power_MW = 65.51
+salt = 945.31
+graphite = 941.26
+reactivity_pcm = 217.52
+
+["quarter_speed_1_s"."year_30_weak"]
+trip_at = 383.4
+power_MW = 66.007
+salt = 945.27
+graphite = 941.25
+reactivity_pcm = 220.54
+
+["quarter_speed_no_trip"."year_1"]
+power_MW = 253.48
+salt = 1419.9
+graphite = 1419.9
+reactivity_pcm = 209.79
+
+["quarter_speed_no_trip"."year_1_weak"]
+power_MW = 310.49
+salt = 1512.4
+graphite = 1512.4
+reactivity_pcm = 211.52
+
+["quarter_speed_no_trip"."year_5.5"]
+power_MW = 435.94
+salt = 1513.7
+graphite = 1513.7
+reactivity_pcm = 214.42
+
+["quarter_speed_no_trip"."year_5.5_weak"]
+power_MW = 617.1
+salt = 1637.4
+graphite = 1637.3
+reactivity_pcm = 217.3
+
+["quarter_speed_no_trip"."year_16.5"]
+power_MW = 494.29
+salt = 1536
+graphite = 1536
+reactivity_pcm = 215.48
+
+["quarter_speed_no_trip"."year_16.5_weak"]
+power_MW = 653
+salt = 1628.3
+graphite = 1628.2
+reactivity_pcm = 217.78
+
+["quarter_speed_no_trip"."year_30"]
+power_MW = 643.78
+salt = 1556.9
+graphite = 1556.7
+reactivity_pcm = 217.69
+
+["quarter_speed_no_trip"."year_30_weak"]
+power_MW = 1165.4
+salt = 1718.6
+graphite = 1718
+reactivity_pcm = 222.5
+
+[wear_year_0]
+inserted = 0.76364
+captures_per_s = 1.2422e+16
+boron_10_used = 0.070623
+watts_per_m_from_boron = 7271.2
+watts_per_m_from_gamma = 9637.1
+surface = 1047.4
+middle = 1231
+
+[wear_year_30]
+inserted = 0.92757
+captures_per_s = 1.2422e+16
+boron_10_used = 0.058142
+watts_per_m_from_boron = 5986.2
+watts_per_m_from_gamma = 9637.1
+surface = 1039.3
+middle = 1208.9

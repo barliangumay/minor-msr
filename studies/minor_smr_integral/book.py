@@ -19,7 +19,7 @@ from minor.design.reference import load_design
 
 HERE = Path(__file__).parent
 PLACE = HERE.parents[1] / "docs" / "design" / "design-book.md"
-BURNUP = "long_life_purge10_vessel3"
+BURNUP = "long_life_purge5_vessel3"
 
 
 def read(name: str, folder: Path = HERE) -> dict:
@@ -148,7 +148,7 @@ def book() -> str:
     out += sheet("Off-gas", "Takes krypton, xenon and noble metals out of the salt.", "Helium bubbles go to the drain tank, which holds the young gas, and then to two beds of charcoal.", "charcoal; Hastelloy N",
                  [("Helium", off["flow"]["normal_litres_a_second"], "litres a second at 273 K", "`offgas.py`"), ("Time in the drain tank", off["flow"]["tank_hours"], "h", "`offgas.py`"), ("Charcoal, first and second bed", f"{off['bed_a']['mass'] / 1e3:.1f} and {off['bed_b']['mass'] / 1e3:.1f} t", "", "`offgas.py`"),
                   ("Heat of the first bed", off["bed_a"]["watts"] / 1e3, "kW", "`offgas.py`")], [], "`offgas.py`, `xenon_time.py`; paper 9", "the pump and the stripper of the bubbles are not designed")
-    out += sheet("Feed, purge and chemistry", "Keep the core critical and the salt from eating the metal.", "Uranium goes in by portions, a tenth of the salt is replaced a year, beryllium metal holds the fluorine.", "UF4-LiF with 19.75 % U-235; beryllium",
+    out += sheet("Feed, purge and chemistry", "Keep the core critical and the salt from eating the metal.", "Uranium goes in by portions, a twentieth of the salt is replaced a year, beryllium metal holds the fluorine.", "UF4-LiF with 19.75 % U-235; beryllium",
                  [("Uranium fed", recalculated["burnup"]["now"]["fed"] / 30, "kg a year", f"`{BURNUP}.toml`"), ("One portion", op["feed_portion"], "of a day at most", F), ("Salt replaced", c["fuel"]["purge"] * built["fuel_volume"], "m³ a year", B),
                   ("Beryllium", read("corrosion_study")["U235"]["beryllium_kg_a_year"], "kg a year", "`corrosion_study.py`")], [], "`run.py`, `old_salt.py`, `corrosion_study.py`; papers 7 and 8", "a feeder that cannot give more than its portion (Q13); storage and the equipment itself")
     out += sheet("Drain tank", "Takes all fuel salt when the plant stops for long, keeps it subcritical and cools it without power.", "A flat tank under the vessel with closed tubes in it, cooled by the same nitrogen. Two lines with a freeze valve each; dampers on the tubes that fall open.", "Hastelloy N",

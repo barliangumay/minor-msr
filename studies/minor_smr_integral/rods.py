@@ -19,14 +19,14 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 HERE = Path(__file__).parent
-BURNUP = "long_life_purge10_vessel3"
+BURNUP = "long_life_purge5_vessel3"
 YEARS = (0, 1, 5.5, 16.5, 30)
 COUNT, CIRCLE = 6, 60.0  # cm
 ABSORBER, SKIN = 5.0, 0.1  # radius and thickness, cm
 TUBE_INSIDE, TUBE_WALL, HOLE = 5.5, 0.2, 5.6  # cm
 COLD, WARM = 823.0, 900.0  # K
 KEFF = HERE / "rods_keff.toml"
-WORKERS, THREADS = 3, 3
+WORKERS, THREADS = int(os.environ.get("WORKERS", "3")), int(os.environ.get("THREADS", "3"))
 IN = [(ABSORBER, "absorber"), (ABSORBER + SKIN, "metal")]
 GUIDES = {
     "tube": (IN + [(TUBE_INSIDE, None), (TUBE_INSIDE + TUBE_WALL, "metal")], [(TUBE_INSIDE, None), (TUBE_INSIDE + TUBE_WALL, "metal")]),

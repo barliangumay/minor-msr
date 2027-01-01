@@ -1,0 +1,34 @@
+# Written by xenon_time.py. pcm of all krypton and xenon at a removal time of 50 s (as burnt) and at others.
+found = 208
+
+[year_1]
+at_50_s = 9.941
+at_100_s = 19.75
+at_208_s = 40.48
+at_406_s = 76.96
+xenon_135_captures_per_s = 0.0001172
+cost = -30.54
+
+[year_5.5]
+at_50_s = 7.523
+at_100_s = 14.96
+at_208_s = 30.76
+at_406_s = 58.8
+xenon_135_captures_per_s = 8.899e-05
+cost = -23.24
+
+[year_16.5]
+at_50_s = 6.019
+at_100_s = 11.98
+at_208_s = 24.68
+at_406_s = 47.31
+xenon_135_captures_per_s = 7.202e-05
+cost = -18.66
+
+[year_30]
+at_50_s = 5.74
+at_100_s = 11.43
+at_208_s = 23.54
+at_406_s = 45.15
+xenon_135_captures_per_s = 6.988e-05
+cost = -17.8

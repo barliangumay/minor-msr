@@ -46,199 +46,199 @@ guides_cost = -493.38
 guides_cost_error = 114.95
 
 [hole.year_1]
-below_critical = 5319
-below_critical_error = 129.37
-guides_cost = -185.9
-guides_cost_error = 110.43
+below_critical = 5268.2
+below_critical_error = 113.44
+guides_cost = -179.19
+guides_cost_error = 121.69
 
 [hole."year_5.5"]
-below_critical = 4106.7
-below_critical_error = 131.75
-guides_cost = -41.612
-guides_cost_error = 116.75
+below_critical = 3659.2
+below_critical_error = 128.05
+guides_cost = 68.485
+guides_cost_error = 112.54
 
 [hole."year_16.5"]
-below_critical = 3476.3
-below_critical_error = 124.59
-guides_cost = -150.63
-guides_cost_error = 126.19
+below_critical = 2288.4
+below_critical_error = 130.17
+guides_cost = 334.06
+guides_cost_error = 123.53
 
 [hole.year_30]
-below_critical = 3300.8
-below_critical_error = 119.65
-guides_cost = -127.8
-guides_cost_error = 119.48
+below_critical = 1999.1
+below_critical_error = 133.5
+guides_cost = 507.22
+guides_cost_error = 133.14
 
 [hole.all]
-least_below_critical = 3300.8
-guides_cost_mean = -203.48
-guides_cost_mean_error = 52.422
+least_below_critical = 1999.1
+guides_cost_mean = 18.816
+guides_cost_mean_error = 53.909
 fall_s = 13.566
 fall_speed = 1.1613
 L1 = true
 L2 = true
 L3 = true
 one_rod_year_0 = 2085
-one_rod_year_30 = 1194.2
+one_rod_year_30 = 860.27
 L4 = false
 L5 = false
 L5_by_the_rules = true
 
 [hole.pulled_year_1]
 outlet_start = 938.78
-outlet = 1503.6
-graphite = 1495.2
-power = 1502
-let_go = 80
+outlet = 1602.4
+graphite = 1590.7
+power = 1723.1
+let_go = 78
 
 [hole.pulled_and_trip_year_1]
 outlet_start = 938.78
-outlet = 972.2
-graphite = 951.5
-power = 479.2
-let_go = 80.25
+outlet = 973.35
+graphite = 951.54
+power = 493.58
+let_go = 78
 
 [hole.pulled_and_trip_weak_year_1]
 outlet_start = 938.78
-outlet = 973.34
-graphite = 951.51
-power = 494.36
-let_go = 77.75
+outlet = 974.94
+graphite = 951.66
+power = 513.09
+let_go = 75.75
 
 [hole.by_the_rules_year_1]
 outlet_start = 938.78
-outlet = 959.06
-graphite = 953.61
-power = 339.8
-let_go = 257
+outlet = 959.07
+graphite = 953.27
+power = 341.99
+let_go = 244
 
 [hole.by_the_rules_weak_year_1]
 outlet_start = 938.78
-outlet = 959.1
-graphite = 953.26
-power = 342.29
-let_go = 243
+outlet = 959.14
+graphite = 952.9
+power = 344.97
+let_go = 230
 
 [hole."pulled_year_5.5"]
 outlet_start = 938.78
-outlet = 1633.9
-graphite = 1597.1
-power = 1838.4
-let_go = 75
+outlet = 1701.8
+graphite = 1654.1
+power = 2005.1
+let_go = 74
 
 [hole."pulled_and_trip_year_5.5"]
 outlet_start = 938.78
-outlet = 975.83
-graphite = 951.81
-power = 520.54
-let_go = 75.25
+outlet = 976.86
+graphite = 951.87
+power = 535.15
+let_go = 73.75
 
 [hole."pulled_and_trip_weak_year_5.5"]
 outlet_start = 938.78
-outlet = 977.97
-graphite = 951.98
-power = 549.58
-let_go = 72.75
+outlet = 980.36
+graphite = 952.3
+power = 579.26
+let_go = 71.25
 
 [hole."by_the_rules_year_5.5"]
 outlet_start = 938.78
-outlet = 959.1
-graphite = 953.05
-power = 343.45
-let_go = 232
+outlet = 959.15
+graphite = 952.83
+power = 345.26
+let_go = 223.5
 
 [hole."by_the_rules_weak_year_5.5"]
 outlet_start = 938.78
-outlet = 959.11
-graphite = 952.55
-power = 347.05
-let_go = 215.5
+outlet = 959.2
+graphite = 952.17
+power = 350.53
+let_go = 203.75
 
 [hole."pulled_year_16.5"]
 outlet_start = 938.78
-outlet = 1664.7
-graphite = 1620.4
-power = 1918.3
-let_go = 74
+outlet = 1628.4
+graphite = 1560.2
+power = 1878
+let_go = 72
 
 [hole."pulled_and_trip_year_16.5"]
 outlet_start = 938.78
-outlet = 976.45
-graphite = 951.84
-power = 529.49
-let_go = 74.25
+outlet = 979.84
+graphite = 952.28
+power = 569.15
+let_go = 71.75
 
 [hole."pulled_and_trip_weak_year_16.5"]
 outlet_start = 938.78
-outlet = 978.33
-graphite = 952.03
-power = 553.79
-let_go = 72.5
+outlet = 983.23
+graphite = 952.75
+power = 613.1
+let_go = 70
 
 [hole."by_the_rules_year_16.5"]
 outlet_start = 938.78
-outlet = 959.11
-graphite = 952.93
-power = 344.32
-let_go = 227
+outlet = 959.14
+graphite = 952.84
+power = 344.7
+let_go = 217.75
 
 [hole."by_the_rules_weak_year_16.5"]
 outlet_start = 938.78
-outlet = 959.17
-graphite = 952.57
-power = 347.27
-let_go = 214.75
+outlet = 959.15
+graphite = 952.3
+power = 348.53
+let_go = 202.25
 
 [hole.pulled_year_30]
 outlet_start = 938.78
-outlet = 1698.5
-graphite = 1638.2
-power = 2017.8
-let_go = 73
+outlet = 1641.3
+graphite = 1573.6
+power = 1905
+let_go = 72
 
 [hole.pulled_and_trip_year_30]
 outlet_start = 938.78
-outlet = 978.16
-graphite = 952.03
-power = 550.32
-let_go = 72.75
+outlet = 979.17
+graphite = 952.13
+power = 563.62
+let_go = 71.75
 
 [hole.pulled_and_trip_weak_year_30]
 outlet_start = 938.78
-outlet = 981.94
-graphite = 952.5
-power = 600.35
-let_go = 70.25
+outlet = 984.06
+graphite = 952.81
+power = 628.07
+let_go = 69.25
 
 [hole.by_the_rules_year_30]
 outlet_start = 938.78
 outlet = 959.13
-graphite = 952.74
-power = 345.62
-let_go = 219
+graphite = 952.81
+power = 344.9
+let_go = 217.75
 
 [hole.by_the_rules_weak_year_30]
 outlet_start = 938.78
-outlet = 959.15
-graphite = 952.02
-power = 351.16
-let_go = 198.75
+outlet = 959.18
+graphite = 952
+power = 351.2
+let_go = 195.25
 
 [hole.pulled_and_trip_own_worth_year_30]
 outlet_start = 938.78
-outlet = 973.31
-graphite = 951.65
-power = 492.85
-let_go = 83.5
+outlet = 971.29
+graphite = 951.48
+power = 471.31
+let_go = 89.25
 
 [allowed_in_operation]
 year_0 = 300
 year_0_weak = 276.56
-year_1 = 135.94
-year_1_weak = 112.5
-'year_5.5' = 107.81
-'year_5.5_weak' = 89.062
-'year_16.5' = 103.12
+year_1 = 117.19
+year_1_weak = 93.75
+'year_5.5' = 98.438
+'year_5.5_weak' = 75
+'year_16.5' = 107.81
 'year_16.5_weak' = 89.062
-year_30 = 98.438
-year_30_weak = 75
+year_30 = 107.81
+year_30_weak = 79.688

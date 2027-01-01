@@ -1,0 +1,131 @@
+# Written by tank.py --burnt. keff of endless fuel salt without graphite, of each year of
+# long_life_purge10_vessel3.toml, xenon-135 gone and Np-239 decayed.
+# Nuclides that take less than 1e-5 of the neutrons in the core are left out, which raises k.
+# One seed, 5000 x 90 histories.
+burnup = "long_life_purge10_vessel3"
+
+[[year]]
+year = 0
+keff = 0.7846
+keff_sigma = 0.0013
+keff_cold = 0.7909
+keff_cold_sigma = 0.0014
+
+[[year]]
+year = 0.05
+keff = 0.7790
+keff_sigma = 0.0013
+keff_cold = 0.7882
+keff_cold_sigma = 0.0014
+
+[[year]]
+year = 0.15
+keff = 0.7697
+keff_sigma = 0.0014
+keff_cold = 0.7783
+keff_cold_sigma = 0.0014
+
+[[year]]
+year = 0.3
+keff = 0.7489
+keff_sigma = 0.0014
+keff_cold = 0.7581
+keff_cold_sigma = 0.0013
+
+[[year]]
+year = 0.6
+keff = 0.7134
+keff_sigma = 0.0013
+keff_cold = 0.7228
+keff_cold_sigma = 0.0013
+
+[[year]]
+year = 1
+keff = 0.6772
+keff_sigma = 0.0013
+keff_cold = 0.6840
+keff_cold_sigma = 0.0013
+
+[[year]]
+year = 1.5
+keff = 0.6466
+keff_sigma = 0.0012
+keff_cold = 0.6560
+keff_cold_sigma = 0.0013
+
+[[year]]
+year = 2.2
+keff = 0.6202
+keff_sigma = 0.0012
+keff_cold = 0.6266
+keff_cold_sigma = 0.0012
+
+[[year]]
+year = 3
+keff = 0.5941
+keff_sigma = 0.0012
+keff_cold = 0.6049
+keff_cold_sigma = 0.0011
+
+[[year]]
+year = 4
+keff = 0.5777
+keff_sigma = 0.0012
+keff_cold = 0.5856
+keff_cold_sigma = 0.0013
+
+[[year]]
+year = 5.5
+keff = 0.5632
+keff_sigma = 0.0013
+keff_cold = 0.5679
+keff_cold_sigma = 0.0011
+
+[[year]]
+year = 7.5
+keff = 0.5459
+keff_sigma = 0.0011
+keff_cold = 0.5562
+keff_cold_sigma = 0.0011
+
+[[year]]
+year = 10
+keff = 0.5282
+keff_sigma = 0.0011
+keff_cold = 0.5373
+keff_cold_sigma = 0.0012
+
+[[year]]
+year = 13
+keff = 0.5209
+keff_sigma = 0.0011
+keff_cold = 0.5297
+keff_cold_sigma = 0.0012
+
+[[year]]
+year = 16.5
+keff = 0.5185
+keff_sigma = 0.0012
+keff_cold = 0.5252
+keff_cold_sigma = 0.0012
+
+[[year]]
+year = 20
+keff = 0.5104
+keff_sigma = 0.0011
+keff_cold = 0.5179
+keff_cold_sigma = 0.0012
+
+[[year]]
+year = 25
+keff = 0.5078
+keff_sigma = 0.0011
+keff_cold = 0.5133
+keff_cold_sigma = 0.0010
+
+[[year]]
+year = 30
+keff = 0.5048
+keff_sigma = 0.0011
+keff_cold = 0.5120
+keff_cold_sigma = 0.0013

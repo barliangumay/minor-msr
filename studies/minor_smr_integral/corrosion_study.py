@@ -36,7 +36,7 @@ def main():
     limits = load_limits()
     fissions = limits["thermal_power"] / (200e6 * ELECTRONVOLT)
     slow = tomllib.loads((HERE / "offgas.toml").read_text(encoding="utf-8"))["bubbles"]["void_0.5_side_20"]
-    states = pickle.loads((HERE.parent / "minor_smr_burnup" / "work" / "long_life_purge10_vessel3.pickle").read_bytes())[1]
+    states = pickle.loads((HERE.parent / "minor_smr_burnup" / "work" / "long_life_purge5_vessel3.pickle").read_bytes())[1]
     out = {}
     whole = openmc.deplete.Chain.from_xml(os.environ["OPENMC_CHAIN_FILE"])
     index = {n.name: i for i, n in enumerate(whole.nuclides)}

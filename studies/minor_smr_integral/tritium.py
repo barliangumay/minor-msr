@@ -22,7 +22,7 @@ from minor.design.reference import load_design
 from minor.design.tritium import ATOMS_PER_CURIE, DAY, adapted, distribute, load_tritium
 
 HERE = Path(__file__).parent
-NOW = "long_life_purge10_vessel3"  # with the purer lithium and the groove
+NOW = "long_life_purge5_vessel3"  # with the purer lithium, the groove and 5 % of the salt replaced a year
 YEARS = (0, 1, 5.5, 16.5, 30)
 CI = ATOMS_PER_CURIE / DAY  # atoms/s for 1 Ci a day
 FLOWS = ("fuel_purge", "fuel_purge_fluoride", "graphite", "graphite_fluoride", "fuel_walls", "coolant_walls", "coolant_purge", "compounds", "steam")

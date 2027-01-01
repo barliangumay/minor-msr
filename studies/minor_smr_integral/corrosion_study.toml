@@ -5,7 +5,7 @@
 "fluorine_free_per_fission" = 1.1112
 "mol_a_day" = 1.3583
 "days_from_2_to_0.2_percent_year_0" = 139.55
-"days_from_2_to_0.2_percent_year_30" = 176.52
+"days_from_2_to_0.2_percent_year_30" = 274.94
 "beryllium_kg_a_year" = 1.6766
 "uranium_metal_kg_a_year_instead" = 29.518
 
@@ -14,13 +14,13 @@
 "fluorine_free_per_fission" = 0.86723
 "mol_a_day" = 1.06
 "days_from_2_to_0.2_percent_year_0" = 178.81
-"days_from_2_to_0.2_percent_year_30" = 226.18
+"days_from_2_to_0.2_percent_year_30" = 352.29
 "beryllium_kg_a_year" = 1.3085
 "uranium_metal_kg_a_year_instead" = 23.037
 
 [uranium_mol]
 "year_0" = 10530
-"year_30" = 13320
+"year_30" = 20747
 
 [chromium_outlet]
 "equivalent" = 3.5207e-05

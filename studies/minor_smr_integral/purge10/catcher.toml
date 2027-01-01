@@ -1,0 +1,511 @@
+# Written by catcher.py. Ci a day, m3/s, K; held: Ci in the gas; day_without: Ci out on a day with the catcher stopped; N1 to N4: met.
+
+[fuel_salt]
+curies = 10.11
+
+[plates]
+hot = 444.3
+cold = 314.9
+area = 1.008e+04
+conductance = 1.426e-08
+
+[first]
+made = 490.3
+stream = 0.1
+hydrogen_ppm = 0
+caught = 486.5
+plates = 3.622
+leaks = 0.1763
+outside = 3.798
+held = 17.63
+hall_over_limit = 2.448
+stream_share = 0.01094
+day_without = 15.75
+heater_kW = 9.213
+water_kg_a_year = 0
+N1 = false
+N2 = false
+N3 = true
+N4 = false
+
+[stream_50_hydrogen_0]
+made = 490.3
+stream = 0.05
+hydrogen_ppm = 0
+caught = 484.8
+plates = 5.113
+leaks = 0.3513
+outside = 5.465
+held = 35.13
+hall_over_limit = 4.879
+stream_share = 0.005469
+day_without = 16.46
+heater_kW = 4.607
+water_kg_a_year = 0
+N1 = false
+N2 = false
+N3 = true
+N4 = false
+
+[stream_50_hydrogen_10]
+made = 490.3
+stream = 0.05
+hydrogen_ppm = 10
+caught = 489.6
+plates = 0.3659
+leaks = 0.3547
+outside = 0.7206
+held = 35.47
+hall_over_limit = 4.927
+stream_share = 0.005469
+day_without = 5.596
+heater_kW = 4.607
+water_kg_a_year = 10.99
+N1 = true
+N2 = false
+N3 = true
+N4 = true
+
+[stream_50_hydrogen_100]
+made = 490.3
+stream = 0.05
+hydrogen_ppm = 100
+caught = 489.8
+plates = 0.116
+leaks = 0.3549
+outside = 0.471
+held = 35.49
+hall_over_limit = 4.93
+stream_share = 0.005469
+day_without = 3.703
+heater_kW = 4.607
+water_kg_a_year = 109.9
+N1 = true
+N2 = false
+N3 = true
+N4 = true
+
+[stream_100_hydrogen_0]
+made = 490.3
+stream = 0.1
+hydrogen_ppm = 0
+caught = 486.5
+plates = 3.622
+leaks = 0.1763
+outside = 3.798
+held = 17.63
+hall_over_limit = 2.448
+stream_share = 0.01094
+day_without = 15.75
+heater_kW = 9.213
+water_kg_a_year = 0
+N1 = false
+N2 = false
+N3 = true
+N4 = false
+
+[stream_100_hydrogen_10]
+made = 490.3
+stream = 0.1
+hydrogen_ppm = 10
+caught = 489.9
+plates = 0.1833
+leaks = 0.1775
+outside = 0.3608
+held = 17.75
+hall_over_limit = 2.465
+stream_share = 0.01094
+day_without = 5.245
+heater_kW = 9.213
+water_kg_a_year = 21.99
+N1 = true
+N2 = false
+N3 = true
+N4 = true
+
+[stream_100_hydrogen_100]
+made = 490.3
+stream = 0.1
+hydrogen_ppm = 100
+caught = 490.1
+plates = 0.05805
+leaks = 0.1775
+outside = 0.2356
+held = 17.75
+hall_over_limit = 2.466
+stream_share = 0.01094
+day_without = 3.469
+heater_kW = 9.213
+water_kg_a_year = 219.9
+N1 = true
+N2 = false
+N3 = true
+N4 = true
+
+[stream_200_hydrogen_0]
+made = 490.3
+stream = 0.2
+hydrogen_ppm = 0
+caught = 487.6
+plates = 2.564
+leaks = 0.08834
+outside = 2.652
+held = 8.834
+hall_over_limit = 1.227
+stream_share = 0.02187
+day_without = 15.38
+heater_kW = 18.43
+water_kg_a_year = 0
+N1 = false
+N2 = false
+N3 = true
+N4 = false
+
+[stream_200_hydrogen_10]
+made = 490.3
+stream = 0.2
+hydrogen_ppm = 10
+caught = 490.1
+plates = 0.09175
+leaks = 0.08878
+outside = 0.1805
+held = 8.878
+hall_over_limit = 1.233
+stream_share = 0.02187
+day_without = 5.07
+heater_kW = 18.43
+water_kg_a_year = 43.97
+N1 = true
+N2 = false
+N3 = true
+N4 = true
+
+[stream_200_hydrogen_100]
+made = 490.3
+stream = 0.2
+hydrogen_ppm = 100
+caught = 490.2
+plates = 0.02903
+leaks = 0.0888
+outside = 0.1178
+held = 8.88
+hall_over_limit = 1.233
+stream_share = 0.02187
+day_without = 3.352
+heater_kW = 18.43
+water_kg_a_year = 439.7
+N1 = true
+N2 = false
+N3 = true
+N4 = true
+
+[stream_300_hydrogen_0]
+made = 490.3
+stream = 0.3
+hydrogen_ppm = 0
+caught = 488.1
+plates = 2.095
+leaks = 0.05895
+outside = 2.154
+held = 5.895
+hall_over_limit = 0.8188
+stream_share = 0.03281
+day_without = 15.25
+heater_kW = 27.64
+water_kg_a_year = 0
+N1 = false
+N2 = true
+N3 = true
+N4 = false
+
+[stream_300_hydrogen_10]
+made = 490.3
+stream = 0.3
+hydrogen_ppm = 10
+caught = 490.2
+plates = 0.06119
+leaks = 0.0592
+outside = 0.1204
+held = 5.92
+hall_over_limit = 0.8222
+stream_share = 0.03281
+day_without = 5.011
+heater_kW = 27.64
+water_kg_a_year = 65.96
+N1 = true
+N2 = true
+N3 = true
+N4 = true
+
+[stream_300_hydrogen_100]
+made = 490.3
+stream = 0.3
+hydrogen_ppm = 100
+caught = 490.2
+plates = 0.01936
+leaks = 0.0592
+outside = 0.07856
+held = 5.92
+hall_over_limit = 0.8222
+stream_share = 0.03281
+day_without = 3.313
+heater_kW = 27.64
+water_kg_a_year = 659.6
+N1 = true
+N2 = true
+N3 = true
+N4 = true
+
+[stream_450_hydrogen_0]
+made = 490.3
+stream = 0.45
+hydrogen_ppm = 0
+caught = 488.5
+plates = 1.711
+leaks = 0.03933
+outside = 1.75
+held = 3.933
+hall_over_limit = 0.5463
+stream_share = 0.04922
+day_without = 15.16
+heater_kW = 41.46
+water_kg_a_year = 0
+N1 = false
+N2 = true
+N3 = true
+N4 = false
+
+[stream_450_hydrogen_10]
+made = 490.3
+stream = 0.45
+hydrogen_ppm = 10
+caught = 490.2
+plates = 0.0408
+leaks = 0.03947
+outside = 0.08027
+held = 3.947
+hall_over_limit = 0.5482
+stream_share = 0.04922
+day_without = 4.972
+heater_kW = 41.46
+water_kg_a_year = 98.93
+N1 = true
+N2 = true
+N3 = true
+N4 = true
+
+[stream_450_hydrogen_100]
+made = 490.3
+stream = 0.45
+hydrogen_ppm = 100
+caught = 490.2
+plates = 0.01291
+leaks = 0.03947
+outside = 0.05238
+held = 3.947
+hall_over_limit = 0.5482
+stream_share = 0.04922
+day_without = 3.287
+heater_kW = 41.46
+water_kg_a_year = 989.3
+N1 = true
+N2 = true
+N3 = true
+N4 = true
+
+[second]
+made = 490.3
+stream = 0.3
+hydrogen_ppm = 10
+caught = 490.2
+plates = 0.06119
+leaks = 0.0592
+outside = 0.1204
+held = 5.92
+hall_over_limit = 0.8222
+stream_share = 0.03281
+day_without = 5.011
+heater_kW = 27.64
+water_kg_a_year = 65.96
+N1 = true
+N2 = true
+N3 = true
+N4 = true
+
+[second_leak_five_times]
+made = 490.3
+stream = 0.3
+hydrogen_ppm = 10
+caught = 489.9
+plates = 0.06116
+leaks = 0.2958
+outside = 0.357
+held = 5.917
+hall_over_limit = 4.109
+stream_share = 0.03281
+day_without = 14.78
+heater_kW = 27.64
+water_kg_a_year = 65.96
+N1 = true
+N2 = false
+N3 = true
+N4 = false
+
+[second_caught_90]
+made = 490.3
+stream = 0.3
+hydrogen_ppm = 10
+caught = 490.2
+plates = 0.0673
+leaks = 0.06511
+outside = 0.1324
+held = 6.511
+hall_over_limit = 0.9044
+stream_share = 0.03281
+day_without = 5.023
+heater_kW = 27.64
+water_kg_a_year = 65.96
+N1 = true
+N2 = true
+N3 = true
+N4 = true
+
+[second_hydrogen_lost]
+made = 490.3
+stream = 0.3
+hydrogen_ppm = 0
+caught = 488.1
+plates = 2.095
+leaks = 0.05895
+outside = 2.154
+held = 5.895
+hall_over_limit = 0.8188
+stream_share = 0.03281
+day_without = 15.25
+heater_kW = 27.64
+water_kg_a_year = 0
+N1 = false
+N2 = true
+N3 = true
+N4 = false
+
+[no_catcher]
+made = 490.3
+stream = 0
+hydrogen_ppm = 0
+caught = 0
+plates = 157.4
+leaks = 332.9
+outside = 490.3
+held = 3.329e+04
+hall_over_limit = 4624
+stream_share = 0
+day_without = 490.3
+heater_kW = 0
+water_kg_a_year = 0
+N1 = false
+N2 = false
+N3 = true
+N4 = false
+
+[leak_five_times]
+made = 490.3
+stream = 0.1
+hydrogen_ppm = 0
+caught = 485.8
+plates = 3.619
+leaks = 0.88
+outside = 4.499
+held = 17.6
+hall_over_limit = 12.22
+stream_share = 0.01094
+day_without = 25.75
+heater_kW = 9.213
+water_kg_a_year = 0
+N1 = false
+N2 = false
+N3 = true
+N4 = false
+
+[caught_90]
+made = 490.3
+stream = 0.1
+hydrogen_ppm = 0
+caught = 486.3
+plates = 3.798
+leaks = 0.1938
+outside = 3.992
+held = 19.38
+hall_over_limit = 2.692
+stream_share = 0.01094
+day_without = 15.82
+heater_kW = 9.213
+water_kg_a_year = 0
+N1 = false
+N2 = false
+N3 = true
+N4 = false
+
+[first_in_year_1]
+made = 224.4
+stream = 0.1
+hydrogen_ppm = 0
+caught = 221.9
+plates = 2.446
+leaks = 0.08038
+outside = 2.526
+held = 8.038
+hall_over_limit = 1.116
+stream_share = 0.01094
+day_without = 10.04
+heater_kW = 9.213
+water_kg_a_year = 0
+N1 = false
+N2 = false
+N3 = true
+N4 = false
+
+[first_in_year_5_5]
+made = 77.95
+stream = 0.1
+hydrogen_ppm = 0
+caught = 76.49
+plates = 1.436
+leaks = 0.02771
+outside = 1.464
+held = 2.771
+hall_over_limit = 0.3849
+stream_share = 0.01094
+day_without = 5.573
+heater_kW = 9.213
+water_kg_a_year = 0
+N1 = false
+N2 = true
+N3 = true
+N4 = true
+
+[first_in_year_30]
+made = 86.61
+stream = 0.1
+hydrogen_ppm = 0
+caught = 85.06
+plates = 1.515
+leaks = 0.03082
+outside = 1.545
+held = 3.082
+hall_over_limit = 0.428
+stream_share = 0.01094
+day_without = 5.905
+heater_kW = 9.213
+water_kg_a_year = 0
+N1 = false
+N2 = true
+N3 = true
+N4 = true
+
+[sieve]
+capacity_factor = 0.75
+first_year = 9.247e+04
+thirty_years = 7.826e+05
+left_after_thirty_years = 3.516e+05
+largest_flow_a_day = 490.3

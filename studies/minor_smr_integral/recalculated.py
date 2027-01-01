@@ -1,19 +1,25 @@
-"""The whole chain with the groove and the purer lithium against its targets and against the results before. Writes recalculated.toml.
+"""The whole chain with 5 % of the salt replaced a year against its targets and against the results with 10 %. Writes recalculated.toml.
 
-    PYTHONPATH=. uv run python -W ignore studies/minor_smr_integral/recalculated.py          a second
+    PYTHONPATH=. uv run python -W ignore studies/minor_smr_integral/recalculated.py [--groove]          a second
 
-Order of the runs before it: minor_smr_burnup/run.py --purge 0.1 --vessel --tag 3 long_life, coefficients.py, then here rods.py, rods.py --judge,
-start_up.py, leak_keff.py, leak_restart.py, second_shutdown.py, tank.py --burnt, old_salt.py, uncertain.py, tritium.py, load_following.py,
-pumps_follow.py, load_wall.py, waste.py, later.py. The results of the layout before are in before_groove/. Targets Z1 to Z7:
-docs/design/design-review.md, thirty-third round.
+`--groove`: the chain of round 33 instead, with the groove and the purer lithium against the layout before; writes purge10/recalculated.toml.
+Order of the runs before it: minor_smr_burnup/run.py --purge 0.05 --vessel --tag 3 long_life, coefficients.py, then here rods.py, rods.py --judge,
+start_up.py, leak_keff.py, leak_restart.py, second_shutdown.py, tank.py --burnt, old_salt.py, uncertain.py (also --ages), tritium.py,
+load_following.py, pumps_follow.py, load_wall.py, vessel_wall.py, waste.py, later.py, corrosion_study.py, xenon_time.py, third_round.py.
+Targets Z1 to Z7: docs/design/design-review.md, thirty-third round; Q1 to Q9: thirty-eighth round.
 """
 
+import sys
 import tomllib
 from pathlib import Path
 
 HERE = Path(__file__).parent
 STUDY = HERE.parent / "minor_smr_burnup"
-BEFORE, LITHIUM, NOW = (f"long_life_purge10_{n}" for n in ("vessel2", "lithium", "vessel3"))
+GROOVE = sys.argv[1:] == ["--groove"]
+# burnups before, to compare the uranium with, and now; folders of the results before and now
+BEFORE, LITHIUM, NOW = ("long_life_purge10_vessel2", "long_life_purge10_lithium", "long_life_purge10_vessel3") if GROOVE else ("long_life_purge10_vessel3", "long_life_purge10_vessel3", "long_life_purge5_vessel3")
+OLD, NEW = (HERE / "before_groove", HERE / "purge10") if GROOVE else (HERE / "purge10", HERE)
+LIMITS = {"fuel_high": 1033, "graphite_high": 1003, "fuel_low": 717, "coolant_low": 668}  # K
 AGES = (0, 1, 5.5, 16.5, 30)
 
 
@@ -23,7 +29,7 @@ def read(path: Path) -> dict:
 
 def both(name: str) -> tuple[dict, dict]:
     """Results of a study before and now."""
-    return read(HERE / "before_groove" / f"{name}.toml"), read(HERE / f"{name}.toml")
+    return read(OLD / f"{name}.toml"), read(NEW / f"{name}.toml")
 
 
 def burnup(name: str) -> dict[str, float]:
@@ -69,9 +75,12 @@ def main():
         "Z3_L1": hole[1]["least_below_critical"] >= 1000, "Z3_L2": hole[1]["guides_cost_mean"] <= 500, "Z3_L3": hole[1]["fall_s"] <= 20, "Z3_L4": hole[1]["L4"], "Z3_L5": hole[1]["L5"],
         "Z4": all(k + 3 * s <= 0.995 for k, s in shut[1].values()) and second[1]["line"]["seconds"] <= 60 and second[1]["line"]["bf3_pressure"] <= 40e3,
         "Z5_ages": not ruled[1]["ran_away"] and within(ruled[1]), "Z5_uncertain": within(spread[1]), "Z5_wall": ruled[1]["wall_high"] <= 900 and spread[1]["wall_high"] <= 900, "Z6": in_tank[1] < 0.95, "Z7": max(v for y, v in steam.items() if y > 0.25) <= 10}
-    lines = ["# Written by recalculated.py. before: long_life_purge10_vessel2; lithium: the purer lithium alone; now: with the groove too. K, kg, pcm, pcm/K."]
+    if not GROOVE:
+        met |= purge_targets(met, in_tank[1])
+    lines = ["# Written by recalculated.py. before: long_life_purge10_vessel2; lithium: the purer lithium alone; now: with the groove too. K, kg, pcm, pcm/K." if GROOVE else
+             "# Written by recalculated.py. before: 10 % of the salt replaced a year; now: 5 %. Z: targets of round 33, Q: of round 38. K, kg, pcm, pcm/K."]
     lines += ["\n[targets]", *(f"{k} = {str(bool(v)).lower()}" for k, v in met.items())]
-    for name, key in ((BEFORE, "before"), (LITHIUM, "lithium"), (NOW, "now")):
+    for name, key in ((BEFORE, "before"), *([(LITHIUM, "lithium")] if GROOVE else []), (NOW, "now")):
         lines += [f"\n[burnup.{key}]", *(f"{k} = {v:.6g}" for k, v in burnt[name].items())]
     for name, key in ((BEFORE, "before"), (NOW, "now")):
         lines += [f"\n[coefficients.{key}]  # salt, its error, salt and graphite, its error", *(f'"{y:g}" = [{", ".join(f"{x:.3g}" for x in c["salt_coefficient"] + c["total_coefficient"])}]' for y, c in sorted(slopes[name].items()))]
@@ -84,12 +93,25 @@ def main():
         lines += [f"\n[uncertain.{key}]", *(f"{k} = {v:.5g}" for k, v in spread[i].items())]
         lines += [f"\n[tank.{key}]", f"keff_three_errors_up = {in_tank[i]:.4g}"]
         lines += [f"\n[leak.{key}]  # pcm that coolant salt takes from the core", *(f"{n} = {1e5 * (1 / leak[i][n][0] - 1 / leak[i]['boron_0_' + n.rsplit('_', 1)[1]][0]):.0f}" for n in leak[i] if not n.startswith("boron_0_"))]
-    (HERE / "recalculated.toml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (NEW / "recalculated.toml").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 
 
 def within(row: dict) -> bool:
-    return row["fuel_high"] <= 1033 and row["graphite_high"] <= 1003 and row["fuel_low"] >= 717 and row["coolant_low"] >= 668
+    return all(row[k] <= limit if k.endswith("high") else row[k] >= limit for k, limit in LIMITS.items())
+
+
+def purge_targets(met: dict, in_tank: float) -> dict[str, bool]:
+    """Q1 to Q9 of round 38."""
+    rods, later, waste, salt, chemistry = (read(HERE / f"{n}.toml") for n in ("rods", "later", "waste", "third_round", "corrosion_study"))
+    ages = read(HERE / "uncertain_ages.toml")
+    drawn = [row for event in ages.values() for row in event.values()]
+    return {"Q1": met["Z3_L1"] and met["Z3_L2"] and met["Z3_L3"] and rods["hole"]["all"]["L5_by_the_rules"],
+            "Q2": met["Z4"], "Q3": met["Z5_ages"] and met["Z5_uncertain"] and all(not row["ran_away"] and within({k: row[k]["bound"] for k in LIMITS}) for row in drawn), "Q4": in_tank < 0.95, "Q5": met["Z7"],
+            "Q6": salt["graphite_mean"] <= 1013.2 and salt["graphite_worst_year"] <= salt["graphite_limit"],
+            "Q7": all(r["graphite_peak"] <= 1023 and r["wall_peak"] <= 978 for n, r in later.items() if n.startswith("no_drain")),
+            "Q8": waste["amounts"]["last_filling_and_discarded_m3"] <= 100 and waste["store"]["heat_W"] <= 100e3,
+            "Q9": all(chemistry[f]["days_from_2_to_0.2_percent_year_30"] >= 7 and chemistry[f]["beryllium_kg_a_year"] <= 10 for f in ("U235", "Pu239")) and chemistry["chromium_outlet"]["gradient_scaled_from_the_msre"] <= 0.089e-3}
 
 
 def flat(table: dict) -> dict[str, dict]:

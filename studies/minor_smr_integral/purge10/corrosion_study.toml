@@ -1,0 +1,35 @@
+# Written by corrosion_study.py. mol, days, kg, m.
+
+[U235]
+"atoms_left_in_the_salt" = 0.90874
+"fluorine_free_per_fission" = 1.1112
+"mol_a_day" = 1.3583
+"days_from_2_to_0.2_percent_year_0" = 139.55
+"days_from_2_to_0.2_percent_year_30" = 176.52
+"beryllium_kg_a_year" = 1.6766
+"uranium_metal_kg_a_year_instead" = 29.518
+
+[Pu239]
+"atoms_left_in_the_salt" = 0.70818
+"fluorine_free_per_fission" = 0.86723
+"mol_a_day" = 1.06
+"days_from_2_to_0.2_percent_year_0" = 178.81
+"days_from_2_to_0.2_percent_year_30" = 226.18
+"beryllium_kg_a_year" = 1.3085
+"uranium_metal_kg_a_year_instead" = 23.037
+
+[uranium_mol]
+"year_0" = 10530
+"year_30" = 13320
+
+[chromium_outlet]
+"equivalent" = 3.5207e-05
+"gradient" = 7.2581e-05
+"equivalent_scaled_from_the_msre" = 1.8848e-05
+"gradient_scaled_from_the_msre" = 0.00018848
+
+[chromium_inlet]
+"equivalent" = 9.2311e-06
+"gradient" = 1.903e-05
+"equivalent_scaled_from_the_msre" = 4.9417e-06
+"gradient_scaled_from_the_msre" = 4.9417e-05

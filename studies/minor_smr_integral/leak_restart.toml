@@ -61,14 +61,14 @@ sodium_error = 84.2
 
 [worth.year_30]
 kg = [0, 1, 3, 10, 30, 100]
-pcm = [0.0, -617.6, -1805.1, -6254.9, -18446.5, -61068.1]
-error = [67.0, 96.9, 91.3, 92.0, 86.1, 83.0]
-pcm_per_kg = -617.65
-pcm_per_kg_error = 96.897
-pcm_a_day_of_a_small_leak = -617.65
-kg_boron_for_1000_pcm = 0.15428
-sodium_of_2000_kg = -962.6
-sodium_error = 92.7
+pcm = [0.0, -530.9, -1256.7, -4041.6, -11657.0, -37921.1]
+error = [57.0, 89.5, 85.7, 85.7, 88.0, 77.2]
+pcm_per_kg = -530.87
+pcm_per_kg_error = 89.499
+pcm_a_day_of_a_small_leak = -530.87
+kg_boron_for_1000_pcm = 0.1795
+sodium_of_2000_kg = -489.5
+sodium_error = 81.3
 
 [[run]]
 case = "tube"
@@ -107,7 +107,7 @@ fuel_low = 721.76
 coolant_low = 658.15
 coolant_freezes_at = 372
 fuel_end = 735.62
-power_end = 8.2024e-06
+power_end = 8.1946e-06
 
 [[run]]
 case = "tube"
@@ -120,7 +120,7 @@ fuel_low = 721.76
 coolant_low = 658.15
 coolant_freezes_at = 372
 fuel_end = 735.62
-power_end = 8.1939e-06
+power_end = 8.1869e-06
 
 [[run]]
 case = "tube"
@@ -133,7 +133,7 @@ fuel_low = 721.76
 coolant_low = 658.15
 coolant_freezes_at = 372
 fuel_end = 735.62
-power_end = 8.1943e-06
+power_end = 8.1906e-06
 
 [[run]]
 case = "tube"
@@ -146,7 +146,7 @@ fuel_low = 721.76
 coolant_low = 658.15
 coolant_freezes_at = 372
 fuel_end = 735.62
-power_end = 8.1865e-06
+power_end = 8.1817e-06
 
 [[run]]
 case = "tube"
@@ -155,11 +155,11 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 721.77
+fuel_low = 721.79
 coolant_low = 658.15
 coolant_freezes_at = 372
-fuel_end = 735.64
-power_end = 1.5409e-05
+fuel_end = 735.66
+power_end = 2.5121e-05
 
 [[run]]
 case = "tube"
@@ -168,11 +168,11 @@ kind = 1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 721.77
+fuel_low = 721.79
 coolant_low = 658.15
 coolant_freezes_at = 372
-fuel_end = 735.64
-power_end = 1.5389e-05
+fuel_end = 735.66
+power_end = 2.5064e-05
 
 [[run]]
 case = "tube"
@@ -181,11 +181,11 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 721.77
+fuel_low = 721.79
 coolant_low = 658.15
 coolant_freezes_at = 372
-fuel_end = 735.64
-power_end = 1.5299e-05
+fuel_end = 735.66
+power_end = 2.4939e-05
 
 [[run]]
 case = "tube"
@@ -194,11 +194,11 @@ kind = 1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 721.77
+fuel_low = 721.79
 coolant_low = 658.15
 coolant_freezes_at = 372
-fuel_end = 735.64
-power_end = 1.527e-05
+fuel_end = 735.66
+power_end = 2.4857e-05
 
 [[run]]
 case = "tube_cut_10_s"
@@ -234,7 +234,7 @@ power_high = 273
 fuel_low = 821.09
 coolant_low = 708.47
 fuel_end = 843.83
-power_end = 8.6399e-06
+power_end = 8.6374e-06
 
 [[run]]
 case = "tube_cut_10_s"
@@ -246,7 +246,7 @@ power_high = 273
 fuel_low = 821.09
 coolant_low = 708.47
 fuel_end = 843.83
-power_end = 8.6372e-06
+power_end = 8.6349e-06
 
 [[run]]
 case = "tube_cut_10_s"
@@ -255,10 +255,10 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 821.09
+fuel_low = 821.08
 coolant_low = 708.47
 fuel_end = 843.83
-power_end = 8.6379e-06
+power_end = 8.6368e-06
 
 [[run]]
 case = "tube_cut_10_s"
@@ -270,7 +270,7 @@ power_high = 273
 fuel_low = 821.08
 coolant_low = 708.47
 fuel_end = 843.83
-power_end = 8.6354e-06
+power_end = 8.6339e-06
 
 [[run]]
 case = "tube_cut_10_s"
@@ -279,10 +279,10 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 821.37
+fuel_low = 821.6
 coolant_low = 708.47
-fuel_end = 843.96
-power_end = 1.6182e-05
+fuel_end = 844.07
+power_end = 2.6233e-05
 
 [[run]]
 case = "tube_cut_10_s"
@@ -291,10 +291,10 @@ kind = 1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 821.37
+fuel_low = 821.6
 coolant_low = 708.47
-fuel_end = 843.96
-power_end = 1.6176e-05
+fuel_end = 844.07
+power_end = 2.6215e-05
 
 [[run]]
 case = "tube_cut_10_s"
@@ -303,10 +303,10 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 821.36
+fuel_low = 821.6
 coolant_low = 708.47
-fuel_end = 843.96
-power_end = 1.6071e-05
+fuel_end = 844.07
+power_end = 2.6049e-05
 
 [[run]]
 case = "tube_cut_10_s"
@@ -315,10 +315,10 @@ kind = 1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 821.36
+fuel_low = 821.6
 coolant_low = 708.47
-fuel_end = 843.96
-power_end = 1.6062e-05
+fuel_end = 844.07
+power_end = 2.6023e-05
 
 [[run]]
 case = "tube_cut_30_s"
@@ -354,7 +354,7 @@ power_high = 273
 fuel_low = 806.41
 coolant_low = 708.34
 fuel_end = 833.52
-power_end = 8.682e-06
+power_end = 8.679e-06
 
 [[run]]
 case = "tube_cut_30_s"
@@ -366,7 +366,7 @@ power_high = 273
 fuel_low = 806.41
 coolant_low = 708.34
 fuel_end = 833.52
-power_end = 8.6787e-06
+power_end = 8.6759e-06
 
 [[run]]
 case = "tube_cut_30_s"
@@ -378,7 +378,7 @@ power_high = 273
 fuel_low = 806.41
 coolant_low = 708.34
 fuel_end = 833.52
-power_end = 8.6794e-06
+power_end = 8.6781e-06
 
 [[run]]
 case = "tube_cut_30_s"
@@ -390,7 +390,7 @@ power_high = 273
 fuel_low = 806.41
 coolant_low = 708.34
 fuel_end = 833.52
-power_end = 8.6764e-06
+power_end = 8.6746e-06
 
 [[run]]
 case = "tube_cut_30_s"
@@ -399,10 +399,10 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 806.51
+fuel_low = 806.61
 coolant_low = 708.36
-fuel_end = 833.63
-power_end = 1.6256e-05
+fuel_end = 833.73
+power_end = 2.6355e-05
 
 [[run]]
 case = "tube_cut_30_s"
@@ -411,10 +411,10 @@ kind = 1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 806.51
+fuel_low = 806.61
 coolant_low = 708.36
-fuel_end = 833.63
-power_end = 1.6248e-05
+fuel_end = 833.73
+power_end = 2.6333e-05
 
 [[run]]
 case = "tube_cut_30_s"
@@ -423,10 +423,10 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 806.51
+fuel_low = 806.6
 coolant_low = 708.36
-fuel_end = 833.63
-power_end = 1.6144e-05
+fuel_end = 833.73
+power_end = 2.617e-05
 
 [[run]]
 case = "tube_cut_30_s"
@@ -435,10 +435,10 @@ kind = 1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 806.51
+fuel_low = 806.6
 coolant_low = 708.36
-fuel_end = 833.63
-power_end = 1.6133e-05
+fuel_end = 833.73
+power_end = 2.6138e-05
 
 [[run]]
 case = "tube_shut_10_s_cut_10_s"
@@ -474,7 +474,7 @@ power_high = 273
 fuel_low = 821.09
 coolant_low = 708.47
 fuel_end = 843.85
-power_end = 3.2382e-05
+power_end = 3.2347e-05
 
 [[run]]
 case = "tube_shut_10_s_cut_10_s"
@@ -486,7 +486,7 @@ power_high = 273
 fuel_low = 821.09
 coolant_low = 708.47
 fuel_end = 843.85
-power_end = 3.2344e-05
+power_end = 3.2313e-05
 
 [[run]]
 case = "tube_shut_10_s_cut_10_s"
@@ -498,7 +498,7 @@ power_high = 273
 fuel_low = 821.09
 coolant_low = 708.47
 fuel_end = 843.85
-power_end = 3.2354e-05
+power_end = 3.2339e-05
 
 [[run]]
 case = "tube_shut_10_s_cut_10_s"
@@ -510,7 +510,7 @@ power_high = 273
 fuel_low = 821.09
 coolant_low = 708.47
 fuel_end = 843.85
-power_end = 3.232e-05
+power_end = 3.2299e-05
 
 [[run]]
 case = "tube_shut_10_s_cut_10_s"
@@ -519,10 +519,10 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 821.38
+fuel_low = 821.62
 coolant_low = 708.47
-fuel_end = 844
-power_end = 6.0656e-05
+fuel_end = 844.14
+power_end = 9.7513e-05
 
 [[run]]
 case = "tube_shut_10_s_cut_10_s"
@@ -531,10 +531,10 @@ kind = 1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 821.38
+fuel_low = 821.62
 coolant_low = 708.47
-fuel_end = 844
-power_end = 6.0568e-05
+fuel_end = 844.14
+power_end = 9.7268e-05
 
 [[run]]
 case = "tube_shut_10_s_cut_10_s"
@@ -543,10 +543,10 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 821.37
+fuel_low = 821.61
 coolant_low = 708.47
-fuel_end = 844
-power_end = 6.0232e-05
+fuel_end = 844.14
+power_end = 9.679e-05
 
 [[run]]
 case = "tube_shut_10_s_cut_10_s"
@@ -555,10 +555,10 @@ kind = 1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 821.37
+fuel_low = 821.61
 coolant_low = 708.47
-fuel_end = 844
-power_end = 6.0101e-05
+fuel_end = 844.14
+power_end = 9.6434e-05
 
 [[run]]
 case = "fuel_60"
@@ -592,113 +592,113 @@ power_end = 0.00038578
 case = "fuel_60"
 year = 1
 kind = 0
-fuel_high = 968.81
-graphite_high = 952.17
-power_high = 272.99
-fuel_low = 754.8
+fuel_high = 971.6
+graphite_high = 952.94
+power_high = 273.01
+fuel_low = 754.88
 coolant_low = 708.45
-reactivity_high = -2210.1
-power_after = 3.5276
-fuel_end = 857.1
-power_end = 0.00026431
+reactivity_high = -2242.3
+power_after = 3.7066
+fuel_end = 857.91
+power_end = 0.00026557
 
 [[run]]
 case = "fuel_60"
 year = 1
 kind = -1
-fuel_high = 966.35
-graphite_high = 951.49
-power_high = 272.97
-fuel_low = 754.73
+fuel_high = 968.77
+graphite_high = 952.16
+power_high = 272.99
+fuel_low = 754.8
 coolant_low = 708.45
-reactivity_high = -2175.2
-power_after = 3.3703
-fuel_end = 856.38
-power_end = 0.00026382
+reactivity_high = -2209.5
+power_after = 3.5251
+fuel_end = 857.09
+power_end = 0.00026423
 
 [[run]]
 case = "fuel_60"
 year = 5.5
 kind = 0
-fuel_high = 977.95
-graphite_high = 954.45
-power_high = 273.34
-fuel_low = 755.04
+fuel_high = 981.32
+graphite_high = 955.25
+power_high = 274.74
+fuel_low = 755.12
 coolant_low = 708.45
-reactivity_high = -2258.6
-power_after = 4.0457
-fuel_end = 859.5
-power_end = 0.00027418
+reactivity_high = -2271.2
+power_after = 4.2376
+fuel_end = 860.35
+power_end = 0.00027713
 
 [[run]]
 case = "fuel_60"
 year = 5.5
 kind = -1
-fuel_high = 973.31
-graphite_high = 953.35
-power_high = 273.02
-fuel_low = 754.93
+fuel_high = 975.47
+graphite_high = 953.86
+power_high = 273.07
+fuel_low = 754.98
 coolant_low = 708.45
-reactivity_high = -2231.5
-power_after = 3.785
-fuel_end = 858.33
-power_end = 0.0002712
+reactivity_high = -2239.9
+power_after = 3.9028
+fuel_end = 858.87
+power_end = 0.00027311
 
 [[run]]
 case = "fuel_60"
 year = 16.5
 kind = 0
-fuel_high = 980.18
-graphite_high = 954.98
-power_high = 274.11
-fuel_low = 755.1
+fuel_high = 990.54
+graphite_high = 957.65
+power_high = 288.59
+fuel_low = 755.33
 coolant_low = 708.45
-reactivity_high = -2264
-power_after = 4.1701
-fuel_end = 860.06
-power_end = 0.00027648
+reactivity_high = -2252.5
+power_after = 4.6825
+fuel_end = 862.46
+power_end = 0.00029004
 
 [[run]]
 case = "fuel_60"
 year = 16.5
 kind = -1
-fuel_high = 976.27
-graphite_high = 954.05
-power_high = 273.12
-fuel_low = 755
+fuel_high = 983.7
+graphite_high = 955.79
+power_high = 277.44
+fuel_low = 755.18
 coolant_low = 708.45
-reactivity_high = -2244.3
-power_after = 3.9476
-fuel_end = 859.07
-power_end = 0.00027366
+reactivity_high = -2229.6
+power_after = 4.3289
+fuel_end = 860.9
+power_end = 0.00028506
 
 [[run]]
 case = "fuel_60"
 year = 30
 kind = 0
-fuel_high = 985.02
-graphite_high = 956.1
-power_high = 278.28
-fuel_low = 755.21
+fuel_high = 989.48
+graphite_high = 957.34
+power_high = 286.16
+fuel_low = 755.3
 coolant_low = 708.45
-reactivity_high = -2268.9
-power_after = 4.3995
-fuel_end = 861.2
-power_end = 0.00027977
+reactivity_high = -2255.9
+power_after = 4.6089
+fuel_end = 862.21
+power_end = 0.00028639
 
 [[run]]
 case = "fuel_60"
 year = 30
 kind = -1
-fuel_high = 978.05
-graphite_high = 954.47
-power_high = 273.44
-fuel_low = 755.04
+fuel_high = 980.67
+graphite_high = 955.1
+power_high = 274.8
+fuel_low = 755.11
 coolant_low = 708.45
-reactivity_high = -2238.8
-power_after = 4.0201
-fuel_end = 859.52
-power_end = 0.00027476
+reactivity_high = -2222.8
+power_after = 4.1506
+fuel_end = 860.18
+power_end = 0.00028018
 
 [[run]]
 case = "fuel_300"
@@ -732,113 +732,113 @@ power_end = 1.5704e-05
 case = "fuel_300"
 year = 1
 kind = 0
-fuel_high = 976.31
-graphite_high = 957.38
-power_high = 272.99
-fuel_low = 746.91
+fuel_high = 977.43
+graphite_high = 958.4
+power_high = 273.01
+fuel_low = 747.03
 coolant_low = 708.45
-reactivity_high = -2141.1
-power_after = 0.030483
-fuel_end = 853.63
-power_end = 1.0536e-05
+reactivity_high = -2184.1
+power_after = 0.031233
+fuel_end = 854.42
+power_end = 1.0544e-05
 
 [[run]]
 case = "fuel_300"
 year = 1
 kind = -1
-fuel_high = 975.3
-graphite_high = 956.47
-power_high = 272.97
-fuel_low = 746.79
+fuel_high = 976.29
+graphite_high = 957.37
+power_high = 272.99
+fuel_low = 746.9
 coolant_low = 708.45
-reactivity_high = -2094.5
-power_after = 0.02981
-fuel_end = 852.92
-power_end = 1.0556e-05
+reactivity_high = -2140.2
+power_after = 0.030474
+fuel_end = 853.61
+power_end = 1.0533e-05
 
 [[run]]
 case = "fuel_300"
 year = 5.5
 kind = 0
-fuel_high = 979.65
-graphite_high = 960.38
-power_high = 273.34
-fuel_low = 747.27
+fuel_high = 981.32
+graphite_high = 961.51
+power_high = 274.74
+fuel_low = 747.4
 coolant_low = 708.45
-reactivity_high = -2245.7
-power_after = 0.032489
-fuel_end = 855.99
-power_end = 1.0819e-05
+reactivity_high = -2259.3
+power_after = 0.033216
+fuel_end = 856.83
+power_end = 1.0893e-05
 
 [[run]]
 case = "fuel_300"
 year = 5.5
 kind = -1
-fuel_high = 978.05
-graphite_high = 958.93
-power_high = 273.02
-fuel_low = 747.1
+fuel_high = 978.8
+graphite_high = 959.61
+power_high = 273.07
+fuel_low = 747.18
 coolant_low = 708.45
-reactivity_high = -2212.5
-power_after = 0.03146
-fuel_end = 854.84
-power_end = 1.0761e-05
+reactivity_high = -2225.4
+power_after = 0.031916
+fuel_end = 855.37
+power_end = 1.081e-05
 
 [[run]]
 case = "fuel_300"
 year = 16.5
 kind = 0
-fuel_high = 980.42
-graphite_high = 961.1
-power_high = 274.11
-fuel_low = 747.36
+fuel_high = 990.54
+graphite_high = 964.46
+power_high = 288.59
+fuel_low = 747.7
 coolant_low = 708.45
-reactivity_high = -2251.5
-power_after = 0.032952
-fuel_end = 856.55
-power_end = 1.0883e-05
+reactivity_high = -2238.9
+power_after = 0.034653
+fuel_end = 858.91
+power_end = 1.1313e-05
 
 [[run]]
 case = "fuel_300"
 year = 16.5
 kind = -1
-fuel_high = 979.08
-graphite_high = 959.86
-power_high = 273.12
-fuel_low = 747.21
+fuel_high = 983.7
+graphite_high = 962.29
+power_high = 277.44
+fuel_low = 747.48
 coolant_low = 708.45
-reactivity_high = -2230.2
-power_after = 0.032092
-fuel_end = 855.57
-power_end = 1.0822e-05
+reactivity_high = -2214.3
+power_after = 0.03338
+fuel_end = 857.38
+power_end = 1.1197e-05
 
 [[run]]
 case = "fuel_300"
 year = 30
 kind = 0
-fuel_high = 985.02
-graphite_high = 962.69
-power_high = 278.28
-fuel_low = 747.52
+fuel_high = 989.48
+graphite_high = 964.11
+power_high = 286.16
+fuel_low = 747.67
 coolant_low = 708.45
-reactivity_high = -2256.7
-power_after = 0.033604
-fuel_end = 857.67
-power_end = 1.0959e-05
+reactivity_high = -2242.5
+power_after = 0.034253
+fuel_end = 858.66
+power_end = 1.1179e-05
 
 [[run]]
 case = "fuel_300"
 year = 30
 kind = -1
-fuel_high = 979.7
-graphite_high = 960.41
-power_high = 273.44
-fuel_low = 747.28
+fuel_high = 980.67
+graphite_high = 961.27
+power_high = 274.8
+fuel_low = 747.38
 coolant_low = 708.45
-reactivity_high = -2224.2
-power_after = 0.032175
-fuel_end = 856.01
-power_end = 1.0847e-05
+reactivity_high = -2206.9
+power_after = 0.03258
+fuel_end = 856.66
+power_end = 1.1038e-05
 
 [[run]]
 case = "fuel_1800"
@@ -872,113 +872,113 @@ power_end = 4.5935e-14
 case = "fuel_1800"
 year = 1
 kind = 0
-fuel_high = 976.31
-graphite_high = 960.21
-power_high = 272.99
-fuel_low = 746.91
+fuel_high = 977.43
+graphite_high = 961.5
+power_high = 273.01
+fuel_low = 747.03
 coolant_low = 708.45
-reactivity_high = -2002.9
-power_after = 7.8773e-11
-fuel_end = 823.75
-power_end = 2.6884e-14
+reactivity_high = -2066.1
+power_after = 7.9803e-11
+fuel_end = 824.23
+power_end = 2.6851e-14
 
 [[run]]
 case = "fuel_1800"
 year = 1
 kind = -1
-fuel_high = 975.3
-graphite_high = 959.07
-power_high = 272.97
-fuel_low = 746.79
+fuel_high = 976.29
+graphite_high = 960.19
+power_high = 272.99
+fuel_low = 746.9
 coolant_low = 708.45
-reactivity_high = -1934.2
-power_after = 7.7952e-11
-fuel_end = 823.32
-power_end = 2.7052e-14
+reactivity_high = -2002.3
+power_after = 7.8742e-11
+fuel_end = 823.74
+power_end = 2.6872e-14
 
 [[run]]
 case = "fuel_1800"
 year = 5.5
 kind = 0
-fuel_high = 979.65
-graphite_high = 964.08
-power_high = 273.34
-fuel_low = 747.27
+fuel_high = 981.32
+graphite_high = 965.46
+power_high = 274.74
+fuel_low = 747.4
 coolant_low = 708.45
-reactivity_high = -2128.1
-power_after = 8.3135e-11
-fuel_end = 825.18
-power_end = 2.802e-14
+reactivity_high = -2153
+power_after = 8.4493e-11
+fuel_end = 825.69
+power_end = 2.8348e-14
 
 [[run]]
 case = "fuel_1800"
 year = 5.5
 kind = -1
-fuel_high = 978.05
-graphite_high = 962.19
-power_high = 273.02
-fuel_low = 747.1
+fuel_high = 978.8
+graphite_high = 963.07
+power_high = 273.07
+fuel_low = 747.18
 coolant_low = 708.45
-reactivity_high = -2063.5
-power_after = 8.1456e-11
-fuel_end = 824.48
-power_end = 2.7802e-14
+reactivity_high = -2091.6
+power_after = 8.2364e-11
+fuel_end = 824.81
+power_end = 2.8003e-14
 
 [[run]]
 case = "fuel_1800"
 year = 16.5
 kind = 0
-fuel_high = 980.42
-graphite_high = 964.99
-power_high = 274.11
-fuel_low = 747.36
+fuel_high = 990.54
+graphite_high = 968.9
+power_high = 288.59
+fuel_low = 747.7
 coolant_low = 708.45
-reactivity_high = -2140.3
-power_after = 8.4119e-11
-fuel_end = 825.52
-power_end = 2.8307e-14
+reactivity_high = -2114.2
+power_after = 8.9057e-11
+fuel_end = 826.95
+power_end = 3.0401e-14
 
 [[run]]
 case = "fuel_1800"
 year = 16.5
 kind = -1
-fuel_high = 979.08
-graphite_high = 963.39
-power_high = 273.12
-fuel_low = 747.21
+fuel_high = 983.7
+graphite_high = 966.37
+power_high = 277.44
+fuel_low = 747.48
 coolant_low = 708.45
-reactivity_high = -2102.4
-power_after = 8.2662e-11
-fuel_end = 824.93
-power_end = 2.8048e-14
+reactivity_high = -2075.9
+power_after = 8.6777e-11
+fuel_end = 826.02
+power_end = 2.9806e-14
 
 [[run]]
 case = "fuel_1800"
 year = 30
 kind = 0
-fuel_high = 985.02
-graphite_high = 966.84
-power_high = 278.28
-fuel_low = 747.52
+fuel_high = 989.48
+graphite_high = 968.5
+power_high = 286.16
+fuel_low = 747.67
 coolant_low = 708.45
-reactivity_high = -2147.2
-power_after = 8.5538e-11
-fuel_end = 826.2
-power_end = 2.8815e-14
+reactivity_high = -2120.8
+power_after = 8.7812e-11
+fuel_end = 826.8
+power_end = 2.9901e-14
 
 [[run]]
 case = "fuel_1800"
 year = 30
 kind = -1
-fuel_high = 979.7
-graphite_high = 964.11
-power_high = 273.44
-fuel_low = 747.28
+fuel_high = 980.67
+graphite_high = 965.18
+power_high = 274.8
+fuel_low = 747.38
 coolant_low = 708.45
-reactivity_high = -2095.1
-power_after = 8.3082e-11
-fuel_end = 825.19
-power_end = 2.8301e-14
+reactivity_high = -2064.9
+power_after = 8.4869e-11
+fuel_end = 825.58
+power_end = 2.9201e-14
 
 [[run]]
 case = "fuel_3600"
@@ -1012,113 +1012,113 @@ power_end = 2.3276e-24
 case = "fuel_3600"
 year = 1
 kind = 0
-fuel_high = 976.31
-graphite_high = 960.21
-power_high = 272.99
-fuel_low = 735.16
+fuel_high = 977.43
+graphite_high = 961.5
+power_high = 273.01
+fuel_low = 735.59
 coolant_low = 708.45
-reactivity_high = -1876.4
-power_after = 3.5921e-21
-fuel_end = 791.98
-power_end = 1.0554e-24
+reactivity_high = -1957
+power_after = 3.5917e-21
+fuel_end = 792.17
+power_end = 1.0305e-24
 
 [[run]]
 case = "fuel_3600"
 year = 1
 kind = -1
-fuel_high = 975.3
-graphite_high = 959.07
-power_high = 272.97
-fuel_low = 734.78
+fuel_high = 976.29
+graphite_high = 960.19
+power_high = 272.99
+fuel_low = 735.16
 coolant_low = 708.45
-reactivity_high = -1788.6
-power_after = 3.6134e-21
-fuel_end = 791.82
-power_end = 1.0872e-24
+reactivity_high = -1876.2
+power_after = 3.5901e-21
+fuel_end = 791.98
+power_end = 1.0549e-24
 
 [[run]]
 case = "fuel_3600"
 year = 5.5
 kind = 0
-fuel_high = 979.65
-graphite_high = 964.08
-power_high = 273.34
-fuel_low = 736.4
+fuel_high = 981.32
+graphite_high = 965.46
+power_high = 274.74
+fuel_low = 736.83
 coolant_low = 708.45
-reactivity_high = -2000.2
-power_after = 3.781e-21
-fuel_end = 792.54
-power_end = 1.0581e-24
+reactivity_high = -2040.4
+power_after = 3.836e-21
+fuel_end = 792.74
+power_end = 1.055e-24
 
 [[run]]
 case = "fuel_3600"
 year = 5.5
 kind = -1
-fuel_high = 978.05
-graphite_high = 962.19
-power_high = 273.02
-fuel_low = 735.8
+fuel_high = 978.8
+graphite_high = 963.07
+power_high = 273.07
+fuel_low = 736.08
 coolant_low = 708.45
-reactivity_high = -1919
-power_after = 3.741e-21
-fuel_end = 792.27
-power_end = 1.0775e-24
+reactivity_high = -1949.8
+power_after = 3.7752e-21
+fuel_end = 792.4
+power_end = 1.0745e-24
 
 [[run]]
 case = "fuel_3600"
 year = 16.5
 kind = 0
-fuel_high = 980.42
-graphite_high = 964.99
-power_high = 274.11
-fuel_low = 736.68
+fuel_high = 990.54
+graphite_high = 968.9
+power_high = 288.59
+fuel_low = 737.84
 coolant_low = 708.45
-reactivity_high = -2022.3
-power_after = 3.8283e-21
-fuel_end = 792.67
-power_end = 1.0602e-24
+reactivity_high = -1982.4
+power_after = 4.1711e-21
+fuel_end = 793.24
+power_end = 1.1251e-24
 
 [[run]]
 case = "fuel_3600"
 year = 16.5
 kind = -1
-fuel_high = 979.08
-graphite_high = 963.39
-power_high = 273.12
-fuel_low = 736.18
+fuel_high = 983.7
+graphite_high = 966.37
+power_high = 277.44
+fuel_low = 737.09
 coolant_low = 708.45
-reactivity_high = -1963.1
-power_after = 3.7833e-21
-fuel_end = 792.44
-power_end = 1.0716e-24
+reactivity_high = -1929.3
+power_after = 4.0703e-21
+fuel_end = 792.87
+power_end = 1.1297e-24
 
 [[run]]
 case = "fuel_3600"
 year = 30
 kind = 0
-fuel_high = 985.02
-graphite_high = 966.84
-power_high = 278.28
-fuel_low = 737.24
+fuel_high = 989.48
+graphite_high = 968.5
+power_high = 286.16
+fuel_low = 737.72
 coolant_low = 708.45
-reactivity_high = -2031.3
-power_after = 3.9151e-21
-fuel_end = 792.94
-power_end = 1.0652e-24
+reactivity_high = -1992
+power_after = 4.0923e-21
+fuel_end = 793.18
+power_end = 1.1053e-24
 
 [[run]]
 case = "fuel_3600"
 year = 30
 kind = -1
-fuel_high = 979.7
-graphite_high = 964.11
-power_high = 273.44
-fuel_low = 736.41
+fuel_high = 980.67
+graphite_high = 965.18
+power_high = 274.8
+fuel_low = 736.73
 coolant_low = 708.45
-reactivity_high = -1958.2
-power_after = 3.8271e-21
-fuel_end = 792.55
-power_end = 1.079e-24
+reactivity_high = -1914.4
+power_after = 3.9729e-21
+fuel_end = 792.7
+power_end = 1.1168e-24
 
 [[run]]
 case = "fuel_20_no_rods"
@@ -1152,113 +1152,113 @@ power_end = 4.1663
 case = "fuel_20_no_rods"
 year = 1
 kind = 0
-fuel_high = 961.85
-graphite_high = 947.49
-power_high = 272.99
-fuel_low = 814.56
+fuel_high = 963.95
+graphite_high = 947.97
+power_high = 273.01
+fuel_low = 814.6
 coolant_low = 708.45
-reactivity_high = 139.52
-power_after = 272.38
-fuel_end = 896.5
-power_end = 0.79988
+reactivity_high = 132.76
+power_after = 263.73
+fuel_end = 898.75
+power_end = 0.73539
 
 [[run]]
 case = "fuel_20_no_rods"
 year = 1
 kind = -1
-fuel_high = 960.01
-graphite_high = 947.07
-power_high = 281.61
-fuel_low = 814.53
+fuel_high = 961.82
+graphite_high = 947.48
+power_high = 272.99
+fuel_low = 814.56
 coolant_low = 708.45
-reactivity_high = 146.08
-power_after = 281.61
-fuel_end = 894.64
-power_end = 0.92259
+reactivity_high = 139.64
+power_after = 272.59
+fuel_end = 896.48
+power_end = 0.79932
 
 [[run]]
 case = "fuel_20_no_rods"
 year = 5.5
 kind = 0
-fuel_high = 968.23
-graphite_high = 948.93
-power_high = 273.34
-fuel_low = 814.66
-coolant_low = 708.45
-reactivity_high = 119.21
-power_after = 244.77
-fuel_end = 901.8
-power_end = 0.69008
-
-[[run]]
-case = "fuel_20_no_rods"
-year = 5.5
-kind = -1
-fuel_high = 965.13
-graphite_high = 948.21
-power_high = 273.02
-fuel_low = 814.62
-coolant_low = 708.45
-reactivity_high = 127.95
-power_after = 254.36
-fuel_end = 898.8
-power_end = 0.77294
-
-[[run]]
-case = "fuel_20_no_rods"
-year = 16.5
-kind = 0
-fuel_high = 969.75
-graphite_high = 949.28
-power_high = 274.11
+fuel_high = 970.53
+graphite_high = 949.47
+power_high = 274.74
 fuel_low = 814.68
 coolant_low = 708.45
-reactivity_high = 115.19
-power_after = 240.35
-fuel_end = 903.06
-power_end = 0.66379
+reactivity_high = 113.51
+power_after = 242.28
+fuel_end = 903.96
+power_end = 0.65327
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 5.5
+kind = -1
+fuel_high = 966.56
+graphite_high = 948.54
+power_high = 273.07
+fuel_low = 814.64
+coolant_low = 708.45
+reactivity_high = 123.5
+power_after = 248.64
+fuel_end = 900
+power_end = 0.73403
+
+[[run]]
+case = "fuel_20_no_rods"
+year = 16.5
+kind = 0
+fuel_high = 976.34
+graphite_high = 950.77
+power_high = 288.59
+fuel_low = 814.75
+coolant_low = 708.45
+reactivity_high = 97.955
+power_after = 280.9
+fuel_end = 905.98
+power_end = 0.53299
 
 [[run]]
 case = "fuel_20_no_rods"
 year = 16.5
 kind = -1
-fuel_high = 967.11
-graphite_high = 948.66
-power_high = 273.12
-fuel_low = 814.64
+fuel_high = 972.11
+graphite_high = 949.78
+power_high = 277.44
+fuel_low = 814.7
 coolant_low = 708.45
-reactivity_high = 121.99
-power_after = 246.95
-fuel_end = 900.5
-power_end = 0.71919
+reactivity_high = 106.56
+power_after = 252.73
+fuel_end = 902.7
+power_end = 0.62795
 
 [[run]]
 case = "fuel_20_no_rods"
 year = 30
 kind = 0
-fuel_high = 972.88
-graphite_high = 950
-power_high = 278.28
-fuel_low = 814.71
+fuel_high = 975.68
+graphite_high = 950.62
+power_high = 286.16
+fuel_low = 814.74
 coolant_low = 708.45
-reactivity_high = 106.8
-power_after = 257.91
-fuel_end = 905.21
-power_end = 0.60681
+reactivity_high = 99.155
+power_after = 276.5
+fuel_end = 905.82
+power_end = 0.5458
 
 [[run]]
 case = "fuel_20_no_rods"
 year = 30
 kind = -1
-fuel_high = 968.33
-graphite_high = 948.93
-power_high = 273.44
-fuel_low = 814.66
+fuel_high = 970.16
+graphite_high = 949.33
+power_high = 274.8
+fuel_low = 814.68
 coolant_low = 708.45
-reactivity_high = 117.28
-power_after = 240.72
-fuel_end = 901.01
-power_end = 0.70291
+reactivity_high = 111
+power_after = 239.54
+fuel_end = 901.39
+power_end = 0.68248
 
 [[run]]
 case = "fuel_60_no_rods"
@@ -1292,113 +1292,113 @@ power_end = 22.718
 case = "fuel_60_no_rods"
 year = 1
 kind = 0
-fuel_high = 977.41
-graphite_high = 956.35
-power_high = 272.99
-fuel_low = 755.14
+fuel_high = 982.8
+graphite_high = 958.1
+power_high = 273.01
+fuel_low = 755.27
 coolant_low = 708.45
-reactivity_high = 208.55
-power_after = 237.97
-fuel_end = 894.12
-power_end = 1.1541
+reactivity_high = 189.1
+power_after = 205.67
+fuel_end = 895.91
+power_end = 1.0386
 
 [[run]]
 case = "fuel_60_no_rods"
 year = 1
 kind = -1
-fuel_high = 973.16
-graphite_high = 955
-power_high = 276.19
-fuel_low = 755.03
+fuel_high = 977.34
+graphite_high = 956.33
+power_high = 272.99
+fuel_low = 755.14
 coolant_low = 708.45
-reactivity_high = 227.53
-power_after = 276.19
-fuel_end = 892.71
-power_end = 1.3275
+reactivity_high = 208.97
+power_after = 238.99
+fuel_end = 894.12
+power_end = 1.1457
 
 [[run]]
 case = "fuel_60_no_rods"
 year = 5.5
 kind = 0
-fuel_high = 993.38
-graphite_high = 962.09
-power_high = 273.34
-fuel_low = 755.54
+fuel_high = 1000.4
+graphite_high = 964.55
+power_high = 274.74
+fuel_low = 755.69
 coolant_low = 708.45
-reactivity_high = 142.82
-power_after = 135.02
-fuel_end = 896.98
-power_end = 1.5341
+reactivity_high = 124.24
+power_after = 120.31
+fuel_end = 898.52
+power_end = 1.4042
 
 [[run]]
 case = "fuel_60_no_rods"
 year = 5.5
 kind = -1
-fuel_high = 984.98
-graphite_high = 958.96
-power_high = 273.02
-fuel_low = 755.34
+fuel_high = 988.64
+graphite_high = 960.34
+power_high = 273.07
+fuel_low = 755.43
 coolant_low = 708.45
-reactivity_high = 169.57
-power_after = 162.37
-fuel_end = 894.86
-power_end = 1.8189
+reactivity_high = 155.13
+power_after = 144.4
+fuel_end = 895.55
+power_end = 1.8374
 
 [[run]]
 case = "fuel_60_no_rods"
 year = 16.5
 kind = 0
-fuel_high = 997.83
-graphite_high = 963.66
-power_high = 274.11
-fuel_low = 755.63
+fuel_high = 1017.1
+graphite_high = 970.31
+power_high = 288.59
+fuel_low = 756.05
 coolant_low = 708.45
-reactivity_high = 129.13
-power_after = 122.5
-fuel_end = 897.74
-power_end = 1.5284
+reactivity_high = 107.56
+power_after = 135.72
+fuel_end = 898.43
+power_end = 2.0656
 
 [[run]]
 case = "fuel_60_no_rods"
 year = 16.5
 kind = -1
-fuel_high = 990.07
-graphite_high = 960.87
-power_high = 273.12
-fuel_low = 755.46
+fuel_high = 1002.9
+graphite_high = 965.48
+power_high = 277.44
+fuel_low = 755.76
 coolant_low = 708.45
-reactivity_high = 150.41
-power_after = 139.66
-fuel_end = 895.89
-power_end = 1.7902
+reactivity_high = 115.07
+power_after = 108.8
+fuel_end = 896.34
+power_end = 3.2472
 
 [[run]]
 case = "fuel_60_no_rods"
 year = 30
 kind = 0
-fuel_high = 1007.3
-graphite_high = 966.93
-power_high = 278.28
-fuel_low = 755.84
+fuel_high = 1015.2
+graphite_high = 969.64
+power_high = 286.16
+fuel_low = 756.01
 coolant_low = 708.45
-reactivity_high = 100.14
-power_after = 121.96
-fuel_end = 898.86
-power_end = 1.565
+reactivity_high = 106.05
+power_after = 132.94
+fuel_end = 898.45
+power_end = 1.9988
 
 [[run]]
 case = "fuel_60_no_rods"
 year = 30
 kind = -1
-fuel_high = 992.92
-graphite_high = 961.96
-power_high = 273.44
-fuel_low = 755.53
+fuel_high = 997.13
+graphite_high = 963.49
+power_high = 274.8
+fuel_low = 755.64
 coolant_low = 708.45
-reactivity_high = 133.92
-power_after = 120.43
-fuel_end = 895.86
-power_end = 2.2357
+reactivity_high = 116.2
+power_after = 98.879
+fuel_end = 895.68
+power_end = 3.4853
 
 [[run]]
 case = "fuel_300_no_rods"
@@ -1432,113 +1432,113 @@ power_end = 27.71
 case = "fuel_300_no_rods"
 year = 1
 kind = 0
-fuel_high = 984.44
-graphite_high = 977.49
-power_high = 272.99
-fuel_low = 747.67
+fuel_high = 987.37
+graphite_high = 983.45
+power_high = 273.01
+fuel_low = 747.92
 coolant_low = 708.45
-reactivity_high = 308.82
-power_after = 91.004
-fuel_end = 889.21
-power_end = 10.835
+reactivity_high = 266.82
+power_after = 43.498
+fuel_end = 889.18
+power_end = 13.608
 
 [[run]]
 case = "fuel_300_no_rods"
 year = 1
 kind = -1
-fuel_high = 982.08
-graphite_high = 972.78
-power_high = 272.97
-fuel_low = 747.46
+fuel_high = 984.4
+graphite_high = 977.43
+power_high = 272.99
+fuel_low = 747.67
 coolant_low = 708.45
-reactivity_high = 351.72
-power_after = 199.64
-fuel_end = 888.89
-power_end = 6.3498
+reactivity_high = 309.86
+power_after = 93.3
+fuel_end = 889.14
+power_end = 10.436
 
 [[run]]
 case = "fuel_300_no_rods"
 year = 5.5
 kind = 0
-fuel_high = 994.96
-graphite_high = 992.32
-power_high = 273.34
-fuel_low = 748.39
+fuel_high = 1002.2
+graphite_high = 999.14
+power_high = 274.74
+fuel_low = 748.6
 coolant_low = 708.45
-reactivity_high = 163.55
-power_after = 33.092
-fuel_end = 893.1
-power_end = 33.092
+reactivity_high = 137.78
+power_after = 13.34
+fuel_end = 887.96
+power_end = 13.34
 
 [[run]]
 case = "fuel_300_no_rods"
 year = 5.5
 kind = -1
-fuel_high = 988.02
-graphite_high = 983.51
-power_high = 273.02
-fuel_low = 748.01
+fuel_high = 989.87
+graphite_high = 986.88
+power_high = 273.07
+fuel_low = 748.18
 coolant_low = 708.45
-reactivity_high = 217.64
-power_after = 31.212
-fuel_end = 898.23
-power_end = 31.208
+reactivity_high = 187.52
+power_after = 36.647
+fuel_end = 898.79
+power_end = 36.647
 
 [[run]]
 case = "fuel_300_no_rods"
 year = 16.5
 kind = 0
-fuel_high = 999.27
-graphite_high = 996.29
-power_high = 274.11
-fuel_low = 748.53
+fuel_high = 1018.1
+graphite_high = 1007.8
+power_high = 288.59
+fuel_low = 749.03
 coolant_low = 708.45
-reactivity_high = 136.33
-power_after = 24.102
-fuel_end = 889.98
-power_end = 24.102
+reactivity_high = 146.8
+power_after = 6.7116
+fuel_end = 888.76
+power_end = 6.7116
 
 [[run]]
 case = "fuel_300_no_rods"
 year = 16.5
 kind = -1
-fuel_high = 990.95
-graphite_high = 988.36
-power_high = 273.12
-fuel_low = 748.24
+fuel_high = 1003.5
+graphite_high = 996.17
+power_high = 277.44
+fuel_low = 748.67
 coolant_low = 708.45
-reactivity_high = 177.99
-power_after = 38.5
-fuel_end = 898.12
-power_end = 38.5
+reactivity_high = 143.14
+power_after = 59.792
+fuel_end = 903.79
+power_end = 59.792
 
 [[run]]
 case = "fuel_300_no_rods"
 year = 30
 kind = 0
-fuel_high = 1009
-graphite_high = 1003.7
-power_high = 278.28
-fuel_low = 748.78
+fuel_high = 1016.3
+graphite_high = 1006.9
+power_high = 286.16
+fuel_low = 748.98
 coolant_low = 708.45
-reactivity_high = 140.18
-power_after = 8.2104
-fuel_end = 887.92
-power_end = 8.2104
+reactivity_high = 145.48
+power_after = 7.5079
+fuel_end = 888.6
+power_end = 7.5079
 
 [[run]]
 case = "fuel_300_no_rods"
 year = 30
 kind = -1
-fuel_high = 993.56
-graphite_high = 990.05
-power_high = 273.44
-fuel_low = 748.36
+fuel_high = 997.61
+graphite_high = 991.69
+power_high = 274.8
+fuel_low = 748.52
 coolant_low = 708.45
-reactivity_high = 144.04
-power_after = 43.811
-fuel_end = 901.09
-power_end = 43.735
+reactivity_high = 138
+power_after = 51.479
+fuel_end = 906.31
+power_end = 46.757
 
 [[run]]
 case = "fuel_1800_no_rods"
@@ -1572,113 +1572,113 @@ power_end = 32.526
 case = "fuel_1800_no_rods"
 year = 1
 kind = 0
-fuel_high = 1010.3
-graphite_high = 1004
-power_high = 354.76
-fuel_low = 747.67
+fuel_high = 1018.4
+graphite_high = 1012.7
+power_high = 273.01
+fuel_low = 747.92
 coolant_low = 708.45
-reactivity_high = 321.68
-power_after = 354.76
-fuel_end = 889.72
-power_end = 3.4551
+reactivity_high = 276.55
+power_after = 179.16
+fuel_end = 889.44
+power_end = 5.5803
 
 [[run]]
 case = "fuel_1800_no_rods"
 year = 1
 kind = -1
-fuel_high = 1004.1
-graphite_high = 997.05
-power_high = 569.68
-fuel_low = 747.46
+fuel_high = 1010.2
+graphite_high = 1003.9
+power_high = 358.48
+fuel_low = 747.67
 coolant_low = 708.45
-reactivity_high = 361.45
-power_after = 569.68
-fuel_end = 889.75
-power_end = 2.5999
+reactivity_high = 322.35
+power_after = 358.48
+fuel_end = 889.74
+power_end = 3.3748
 
 [[run]]
 case = "fuel_1800_no_rods"
 year = 5.5
 kind = 0
-fuel_high = 1029.3
-graphite_high = 1023.6
-power_high = 273.34
-fuel_low = 748.39
+fuel_high = 1037.5
+graphite_high = 1031.9
+power_high = 274.74
+fuel_low = 748.6
 coolant_low = 708.45
-reactivity_high = 190.67
-power_after = 38.39
-fuel_end = 893.89
-power_end = 24.583
+reactivity_high = 151.84
+power_after = 24.946
+fuel_end = 891.26
+power_end = 20.014
 
 [[run]]
 case = "fuel_1800_no_rods"
 year = 5.5
 kind = -1
-fuel_high = 1018.4
-graphite_high = 1012.2
-power_high = 273.02
-fuel_low = 748.01
+fuel_high = 1022.7
+graphite_high = 1016.7
+power_high = 273.07
+fuel_low = 748.18
 coolant_low = 708.45
-reactivity_high = 251.6
-power_after = 95.957
-fuel_end = 892.88
-power_end = 18.784
+reactivity_high = 221.61
+power_after = 56.939
+fuel_end = 894.81
+power_end = 23.362
 
 [[run]]
 case = "fuel_1800_no_rods"
 year = 16.5
 kind = 0
-fuel_high = 1034
-graphite_high = 1028.4
-power_high = 274.11
-fuel_low = 748.53
+fuel_high = 1046.6
+graphite_high = 1040.2
+power_high = 288.59
+fuel_low = 749.03
 coolant_low = 708.45
-reactivity_high = 163.92
-power_after = 27.335
-fuel_end = 893.46
-power_end = 25.826
+reactivity_high = 141.33
+power_after = 22.879
+fuel_end = 891.91
+power_end = 22.879
 
 [[run]]
 case = "fuel_1800_no_rods"
 year = 16.5
 kind = -1
-fuel_high = 1024.5
-graphite_high = 1018.5
-power_high = 273.12
-fuel_low = 748.24
+fuel_high = 1033.5
+graphite_high = 1027.2
+power_high = 277.44
+fuel_low = 748.67
 coolant_low = 708.45
-reactivity_high = 211.07
-power_after = 48.573
-fuel_end = 895.15
-power_end = 24.598
+reactivity_high = 123.37
+power_after = 38.186
+fuel_end = 904.52
+power_end = 36.814
 
 [[run]]
 case = "fuel_1800_no_rods"
 year = 30
 kind = 0
-fuel_high = 1042.3
-graphite_high = 1036.5
-power_high = 278.28
-fuel_low = 748.78
+fuel_high = 1045.6
+graphite_high = 1039.4
+power_high = 286.16
+fuel_low = 748.98
 coolant_low = 708.45
-reactivity_high = 133.2
-power_after = 19.18
-fuel_end = 890.96
-power_end = 19.18
+reactivity_high = 138.99
+power_after = 24.053
+fuel_end = 892.13
+power_end = 24.053
 
 [[run]]
 case = "fuel_1800_no_rods"
 year = 30
 kind = -1
-fuel_high = 1026.5
-graphite_high = 1020.4
-power_high = 273.44
-fuel_low = 748.36
+fuel_high = 1028.4
+graphite_high = 1022
+power_high = 274.8
+fuel_low = 748.52
 coolant_low = 708.45
-reactivity_high = 185.32
-power_after = 30.683
-fuel_end = 898.45
-power_end = 28.711
+reactivity_high = 150.07
+power_after = 29.11
+fuel_end = 902.65
+power_end = 28.004
 
 [[run]]
 case = "fuel_3600_no_rods"
@@ -1712,113 +1712,113 @@ power_end = 43.575
 case = "fuel_3600_no_rods"
 year = 1
 kind = 0
-fuel_high = 1040.3
-graphite_high = 1031.8
-power_high = 272.99
-fuel_low = 747.67
+fuel_high = 1045.3
+graphite_high = 1036.9
+power_high = 273.01
+fuel_low = 747.92
 coolant_low = 708.45
-reactivity_high = 263.37
-power_after = 119.44
-fuel_end = 889.19
-power_end = 19.291
+reactivity_high = 224.97
+power_after = 60.086
+fuel_end = 889.24
+power_end = 20.677
 
 [[run]]
 case = "fuel_3600_no_rods"
 year = 1
 kind = -1
-fuel_high = 1036.8
-graphite_high = 1028.3
-power_high = 272.97
-fuel_low = 747.46
+fuel_high = 1040.3
+graphite_high = 1031.8
+power_high = 272.99
+fuel_low = 747.67
 coolant_low = 708.45
-reactivity_high = 300.79
-power_after = 231.39
-fuel_end = 888.34
-power_end = 15.478
+reactivity_high = 263.96
+power_after = 120.72
+fuel_end = 889.11
+power_end = 19.049
 
 [[run]]
 case = "fuel_3600_no_rods"
 year = 5.5
 kind = 0
-fuel_high = 1049.8
-graphite_high = 1041.3
-power_high = 273.34
-fuel_low = 748.39
+fuel_high = 1053.6
+graphite_high = 1045.1
+power_high = 274.74
+fuel_low = 748.6
 coolant_low = 708.45
-reactivity_high = 165.56
-power_after = 34.06
-fuel_end = 895.69
-power_end = 34.06
+reactivity_high = 141.5
+power_after = 34.009
+fuel_end = 894.8
+power_end = 34.009
 
 [[run]]
 case = "fuel_3600_no_rods"
 year = 5.5
 kind = -1
-fuel_high = 1043.4
-graphite_high = 1034.9
-power_high = 273.02
-fuel_low = 748.01
+fuel_high = 1045.7
+graphite_high = 1037.2
+power_high = 273.07
+fuel_low = 748.18
 coolant_low = 708.45
-reactivity_high = 207.81
-power_after = 44.846
-fuel_end = 895.88
-power_end = 31.261
+reactivity_high = 186.82
+power_after = 33.069
+fuel_end = 897.02
+power_end = 33.069
 
 [[run]]
 case = "fuel_3600_no_rods"
 year = 16.5
 kind = 0
-fuel_high = 1051.9
-graphite_high = 1043.4
-power_high = 274.11
-fuel_low = 748.53
+fuel_high = 1054.1
+graphite_high = 1045.3
+power_high = 288.59
+fuel_low = 749.03
 coolant_low = 708.45
-reactivity_high = 148.92
-power_after = 35.62
-fuel_end = 896.15
-power_end = 35.62
+reactivity_high = 122.87
+power_after = 41.197
+fuel_end = 905.36
+power_end = 40.81
 
 [[run]]
 case = "fuel_3600_no_rods"
 year = 16.5
+kind = -1
+fuel_high = 1049.3
+graphite_high = 1040.6
+power_high = 277.44
+fuel_low = 748.67
+coolant_low = 708.45
+reactivity_high = 123.96
+power_after = 35.622
+fuel_end = 904.59
+power_end = 32.852
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 30
+kind = 0
+fuel_high = 1054.1
+graphite_high = 1045.4
+power_high = 286.16
+fuel_low = 748.98
+coolant_low = 708.45
+reactivity_high = 122.77
+power_after = 41.633
+fuel_end = 904.55
+power_end = 41.548
+
+[[run]]
+case = "fuel_3600_no_rods"
+year = 30
 kind = -1
 fuel_high = 1046.7
-graphite_high = 1038.2
-power_high = 273.12
-fuel_low = 748.24
+graphite_high = 1038.1
+power_high = 274.8
+fuel_low = 748.52
 coolant_low = 708.45
-reactivity_high = 179.56
-power_after = 33.763
-fuel_end = 897.11
-power_end = 33.763
-
-[[run]]
-case = "fuel_3600_no_rods"
-year = 30
-kind = 0
-fuel_high = 1054.4
-graphite_high = 1045.9
-power_high = 278.28
-fuel_low = 748.78
-coolant_low = 708.45
-reactivity_high = 125.1
-power_after = 39.738
-fuel_end = 898.61
-power_end = 39.738
-
-[[run]]
-case = "fuel_3600_no_rods"
-year = 30
-kind = -1
-fuel_high = 1047
-graphite_high = 1038.5
-power_high = 273.44
-fuel_low = 748.36
-coolant_low = 708.45
-reactivity_high = 163.44
-power_after = 34.664
-fuel_end = 899.87
-power_end = 34.664
+reactivity_high = 143.28
+power_after = 32.256
+fuel_end = 903.12
+power_end = 30.6
 
 [[run]]
 case = "coolant_60"
@@ -1854,13 +1854,13 @@ year = 1
 kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.09
-fuel_low = 828.72
+power_high = 273.05
+fuel_low = 828.81
 coolant_low = 675.69
-reactivity_high = -2263.3
-power_after = 3.4635
-fuel_end = 864.04
-power_end = 0.00027502
+reactivity_high = -2283.3
+power_after = 3.4987
+fuel_end = 864.18
+power_end = 0.0002736
 
 [[run]]
 case = "coolant_60"
@@ -1868,13 +1868,13 @@ year = 1
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.13
-fuel_low = 828.64
+power_high = 273.09
+fuel_low = 828.72
 coolant_low = 675.69
-reactivity_high = -2241.4
-power_after = 3.4287
-fuel_end = 863.9
-power_end = 0.00027673
+reactivity_high = -2263.5
+power_after = 3.4628
+fuel_end = 864.04
+power_end = 0.00027498
 
 [[run]]
 case = "coolant_60"
@@ -1883,12 +1883,12 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 828.96
+fuel_low = 829.02
 coolant_low = 675.69
-reactivity_high = -2277.1
-power_after = 3.5617
-fuel_end = 864.44
-power_end = 0.00027609
+reactivity_high = -2285.6
+power_after = 3.5892
+fuel_end = 864.55
+power_end = 0.00027585
 
 [[run]]
 case = "coolant_60"
@@ -1896,13 +1896,13 @@ year = 5.5
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.04
-fuel_low = 828.85
+power_high = 273.02
+fuel_low = 828.9
 coolant_low = 675.69
-reactivity_high = -2257.5
-power_after = 3.5193
-fuel_end = 864.26
-power_end = 0.00027726
+reactivity_high = -2262.8
+power_after = 3.5402
+fuel_end = 864.35
+power_end = 0.0002772
 
 [[run]]
 case = "coolant_60"
@@ -1911,12 +1911,12 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 829
+fuel_low = 829.17
 coolant_low = 675.69
-reactivity_high = -2280.1
-power_after = 3.5805
-fuel_end = 864.52
-power_end = 0.00027627
+reactivity_high = -2261.8
+power_after = 3.6503
+fuel_end = 864.81
+power_end = 0.00028051
 
 [[run]]
 case = "coolant_60"
@@ -1924,13 +1924,13 @@ year = 16.5
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.01
-fuel_low = 828.92
+power_high = 273
+fuel_low = 829.07
 coolant_low = 675.69
-reactivity_high = -2265.9
-power_after = 3.5475
-fuel_end = 864.38
-power_end = 0.00027704
+reactivity_high = -2246.3
+power_after = 3.6105
+fuel_end = 864.64
+power_end = 0.00028125
 
 [[run]]
 case = "coolant_60"
@@ -1939,12 +1939,12 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 829.08
+fuel_low = 829.15
 coolant_low = 675.69
-reactivity_high = -2281
-power_after = 3.599
-fuel_end = 864.65
-power_end = 0.0002752
+reactivity_high = -2265.8
+power_after = 3.6275
+fuel_end = 864.77
+power_end = 0.00027787
 
 [[run]]
 case = "coolant_60"
@@ -1953,12 +1953,12 @@ kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 828.95
+fuel_low = 829.01
 coolant_low = 675.69
-reactivity_high = -2259.5
-power_after = 3.5486
-fuel_end = 864.44
-power_end = 0.00027633
+reactivity_high = -2242.9
+power_after = 3.5726
+fuel_end = 864.54
+power_end = 0.00027905
 
 [[run]]
 case = "coolant_300"
@@ -1994,13 +1994,13 @@ year = 1
 kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.09
+power_high = 273.05
 fuel_low = 839.44
 coolant_low = 675.69
-reactivity_high = -2229.4
-power_after = 0.032596
-fuel_end = 856.35
-power_end = 1.1409e-05
+reactivity_high = -2254.5
+power_after = 0.032705
+fuel_end = 856.48
+power_end = 1.1321e-05
 
 [[run]]
 case = "coolant_300"
@@ -2008,13 +2008,13 @@ year = 1
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.13
+power_high = 273.09
 fuel_low = 839.44
 coolant_low = 675.69
-reactivity_high = -2202.1
-power_after = 0.032495
-fuel_end = 856.21
-power_end = 1.1512e-05
+reactivity_high = -2229.7
+power_after = 0.032591
+fuel_end = 856.34
+power_end = 1.1407e-05
 
 [[run]]
 case = "coolant_300"
@@ -2025,10 +2025,10 @@ graphite_high = 943.78
 power_high = 273
 fuel_low = 839.44
 coolant_low = 675.69
-reactivity_high = -2248.5
-power_after = 0.033074
-fuel_end = 856.72
-power_end = 1.142e-05
+reactivity_high = -2259.4
+power_after = 0.033186
+fuel_end = 856.83
+power_end = 1.1396e-05
 
 [[run]]
 case = "coolant_300"
@@ -2036,13 +2036,13 @@ year = 5.5
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.04
+power_high = 273.02
 fuel_low = 839.44
 coolant_low = 675.69
-reactivity_high = -2223.9
-power_after = 0.032928
-fuel_end = 856.56
-power_end = 1.1498e-05
+reactivity_high = -2230.8
+power_after = 0.033019
+fuel_end = 856.64
+power_end = 1.1486e-05
 
 [[run]]
 case = "coolant_300"
@@ -2053,10 +2053,10 @@ graphite_high = 943.78
 power_high = 273
 fuel_low = 839.44
 coolant_low = 675.69
-reactivity_high = -2252.5
-power_after = 0.033163
-fuel_end = 856.8
-power_end = 1.1421e-05
+reactivity_high = -2231.8
+power_after = 0.033614
+fuel_end = 857.07
+power_end = 1.1606e-05
 
 [[run]]
 case = "coolant_300"
@@ -2064,13 +2064,13 @@ year = 16.5
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.01
+power_high = 273
 fuel_low = 839.44
 coolant_low = 675.69
-reactivity_high = -2234.7
-power_after = 0.033045
-fuel_end = 856.67
-power_end = 1.1474e-05
+reactivity_high = -2212.3
+power_after = 0.033469
+fuel_end = 856.91
+power_end = 1.1661e-05
 
 [[run]]
 case = "coolant_300"
@@ -2081,10 +2081,10 @@ graphite_high = 943.78
 power_high = 273
 fuel_low = 839.44
 coolant_low = 675.69
-reactivity_high = -2254.2
-power_after = 0.033121
-fuel_end = 856.93
-power_end = 1.137e-05
+reactivity_high = -2236.4
+power_after = 0.033338
+fuel_end = 857.04
+power_end = 1.1492e-05
 
 [[run]]
 case = "coolant_300"
@@ -2095,10 +2095,10 @@ graphite_high = 943.78
 power_high = 273
 fuel_low = 839.44
 coolant_low = 675.69
-reactivity_high = -2227.3
-power_after = 0.032942
-fuel_end = 856.72
-power_end = 1.1449e-05
+reactivity_high = -2207.7
+power_after = 0.033143
+fuel_end = 856.82
+power_end = 1.1577e-05
 
 [[run]]
 case = "coolant_1800"
@@ -2134,13 +2134,13 @@ year = 1
 kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.09
-fuel_low = 806.82
+power_high = 273.05
+fuel_low = 806.92
 coolant_low = 675.69
-reactivity_high = -2047.2
-power_after = 7.3905e-11
-fuel_end = 814.95
-power_end = 2.7276e-14
+reactivity_high = -2099.1
+power_after = 7.3007e-11
+fuel_end = 815.05
+power_end = 2.666e-14
 
 [[run]]
 case = "coolant_1800"
@@ -2148,13 +2148,13 @@ year = 1
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.13
-fuel_low = 806.73
+power_high = 273.09
+fuel_low = 806.82
 coolant_low = 675.69
-reactivity_high = -1990.7
-power_after = 7.494e-11
-fuel_end = 814.86
-power_end = 2.7992e-14
+reactivity_high = -2047.6
+power_after = 7.3891e-11
+fuel_end = 814.95
+power_end = 2.7269e-14
 
 [[run]]
 case = "coolant_1800"
@@ -2163,12 +2163,12 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 807.08
+fuel_low = 807.16
 coolant_low = 675.69
-reactivity_high = -2094.1
-power_after = 7.3639e-11
-fuel_end = 815.22
-power_end = 2.687e-14
+reactivity_high = -2117.5
+power_after = 7.3329e-11
+fuel_end = 815.29
+power_end = 2.6627e-14
 
 [[run]]
 case = "coolant_1800"
@@ -2176,13 +2176,13 @@ year = 5.5
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.04
-fuel_low = 806.97
+power_high = 273.02
+fuel_low = 807.02
 coolant_low = 675.69
-reactivity_high = -2042.7
-power_after = 7.4479e-11
-fuel_end = 815.1
-power_end = 2.7467e-14
+reactivity_high = -2058
+power_after = 7.4296e-11
+fuel_end = 815.16
+power_end = 2.7305e-14
 
 [[run]]
 case = "coolant_1800"
@@ -2191,12 +2191,12 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 807.13
+fuel_low = 807.33
 coolant_low = 675.69
-reactivity_high = -2103.5
-power_after = 7.3576e-11
-fuel_end = 815.27
-power_end = 2.679e-14
+reactivity_high = -2069.3
+power_after = 7.4933e-11
+fuel_end = 815.47
+power_end = 2.7413e-14
 
 [[run]]
 case = "coolant_1800"
@@ -2204,13 +2204,13 @@ year = 16.5
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.01
-fuel_low = 807.04
+power_high = 273
+fuel_low = 807.21
 coolant_low = 675.69
-reactivity_high = -2066.2
-power_after = 7.4165e-11
-fuel_end = 815.18
-power_end = 2.7211e-14
+reactivity_high = -2028.7
+power_after = 7.557e-11
+fuel_end = 815.35
+power_end = 2.7881e-14
 
 [[run]]
 case = "coolant_1800"
@@ -2219,12 +2219,12 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 807.22
+fuel_low = 807.3
 coolant_low = 675.69
-reactivity_high = -2109.5
-power_after = 7.3168e-11
-fuel_end = 815.36
-power_end = 2.6587e-14
+reactivity_high = -2077.3
+power_after = 7.4135e-11
+fuel_end = 815.44
+power_end = 2.7079e-14
 
 [[run]]
 case = "coolant_1800"
@@ -2233,12 +2233,12 @@ kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 807.08
+fuel_low = 807.15
 coolant_low = 675.69
-reactivity_high = -2053.3
-power_after = 7.4049e-11
-fuel_end = 815.22
-power_end = 2.7217e-14
+reactivity_high = -2017.8
+power_after = 7.5086e-11
+fuel_end = 815.29
+power_end = 2.7769e-14
 
 [[run]]
 case = "coolant_3600"
@@ -2274,13 +2274,13 @@ year = 1
 kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.09
-fuel_low = 772.83
+power_high = 273.05
+fuel_low = 772.88
 coolant_low = 675.69
-reactivity_high = -1884.7
-power_after = 3.3695e-21
-fuel_end = 778.01
-power_end = 1.2382e-24
+reactivity_high = -1960.6
+power_after = 3.271e-21
+fuel_end = 778.07
+power_end = 1.1899e-24
 
 [[run]]
 case = "coolant_3600"
@@ -2288,13 +2288,13 @@ year = 1
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.13
-fuel_low = 772.77
+power_high = 273.09
+fuel_low = 772.83
 coolant_low = 675.69
-reactivity_high = -1802.2
-power_after = 3.4852e-21
-fuel_end = 777.95
-power_end = 1.296e-24
+reactivity_high = -1885.2
+power_after = 3.3685e-21
+fuel_end = 778.01
+power_end = 1.2378e-24
 
 [[run]]
 case = "coolant_3600"
@@ -2303,12 +2303,12 @@ kind = 0
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
-fuel_low = 772.98
+fuel_low = 773.03
 coolant_low = 675.69
-reactivity_high = -1956.2
-power_after = 3.2997e-21
-fuel_end = 778.18
-power_end = 1.1996e-24
+reactivity_high = -1990.8
+power_after = 3.2602e-21
+fuel_end = 778.23
+power_end = 1.1799e-24
 
 [[run]]
 case = "coolant_3600"
@@ -2316,66 +2316,66 @@ year = 5.5
 kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
-power_high = 273.04
-fuel_low = 772.92
+power_high = 273.02
+fuel_low = 772.95
 coolant_low = 675.69
-reactivity_high = -1881
-power_after = 3.3958e-21
-fuel_end = 778.1
-power_end = 1.2471e-24
+reactivity_high = -1903.8
+power_after = 3.369e-21
+fuel_end = 778.14
+power_end = 1.2332e-24
 
 [[run]]
 case = "coolant_3600"
 year = 16.5
 kind = 0
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+fuel_low = 773.13
+coolant_low = 675.69
+reactivity_high = -1924
+power_after = 3.3785e-21
+fuel_end = 778.34
+power_end = 1.2313e-24
+
+[[run]]
+case = "coolant_3600"
+year = 16.5
+kind = -1
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+fuel_low = 773.06
+coolant_low = 675.69
+reactivity_high = -1864.6
+power_after = 3.4549e-21
+fuel_end = 778.27
+power_end = 1.2695e-24
+
+[[run]]
+case = "coolant_3600"
+year = 30
+kind = 0
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+fuel_low = 773.12
+coolant_low = 675.69
+reactivity_high = -1935
+power_after = 3.3323e-21
+fuel_end = 778.33
+power_end = 1.2127e-24
+
+[[run]]
+case = "coolant_3600"
+year = 30
+kind = -1
 fuel_high = 939.77
 graphite_high = 943.78
 power_high = 273
 fuel_low = 773.02
 coolant_low = 675.69
-reactivity_high = -1970.4
-power_after = 3.286e-21
-fuel_end = 778.21
-power_end = 1.1922e-24
-
-[[run]]
-case = "coolant_3600"
-year = 16.5
-kind = -1
-fuel_high = 939.77
-graphite_high = 943.78
-power_high = 273.01
-fuel_low = 772.96
-coolant_low = 675.69
-reactivity_high = -1915.8
-power_after = 3.3537e-21
-fuel_end = 778.15
-power_end = 1.2256e-24
-
-[[run]]
-case = "coolant_3600"
-year = 30
-kind = 0
-fuel_high = 939.77
-graphite_high = 943.78
-power_high = 273
-fuel_low = 773.07
-coolant_low = 675.69
-reactivity_high = -1980.1
-power_after = 3.2575e-21
-fuel_end = 778.27
-power_end = 1.1796e-24
-
-[[run]]
-case = "coolant_3600"
-year = 30
-kind = -1
-fuel_high = 939.77
-graphite_high = 943.78
-power_high = 273
-fuel_low = 772.99
-coolant_low = 675.69
-reactivity_high = -1897.9
-power_after = 3.3591e-21
-fuel_end = 778.18
-power_end = 1.2297e-24
+reactivity_high = -1848
+power_after = 3.4445e-21
+fuel_end = 778.22
+power_end = 1.2686e-24

@@ -18,7 +18,7 @@ from minor.data.fission import ELECTRONVOLT
 from minor.design.smr import load_limits
 
 HERE = Path(__file__).parent
-BURNUP, TOOK, FOUND = "long_life_purge10_vessel3", 50.0, 208.0
+BURNUP, TOOK, FOUND = "long_life_purge5_vessel3", 50.0, 208.0
 NEUTRONS = {"U": 2.43, "Pu": 2.88}  # per thermal fission
 
 

@@ -2,33 +2,33 @@
 found = 208
 
 [year_1]
-at_50_s = 9.941
-at_100_s = 19.75
-at_208_s = 40.48
-at_406_s = 76.96
-xenon_135_captures_per_s = 0.0001172
-cost = -30.54
+at_50_s = 9.807
+at_100_s = 19.48
+at_208_s = 39.95
+at_406_s = 75.98
+xenon_135_captures_per_s = 0.0001148
+cost = -30.14
 
 [year_5.5]
-at_50_s = 7.523
-at_100_s = 14.96
-at_208_s = 30.76
-at_406_s = 58.8
-xenon_135_captures_per_s = 8.899e-05
-cost = -23.24
+at_50_s = 6.665
+at_100_s = 13.26
+at_208_s = 27.3
+at_406_s = 52.28
+xenon_135_captures_per_s = 7.858e-05
+cost = -20.63
 
 [year_16.5]
-at_50_s = 6.019
-at_100_s = 11.98
-at_208_s = 24.68
-at_406_s = 47.31
-xenon_135_captures_per_s = 7.202e-05
-cost = -18.66
+at_50_s = 4.167
+at_100_s = 8.304
+at_208_s = 17.14
+at_406_s = 33.01
+xenon_135_captures_per_s = 4.9e-05
+cost = -12.98
 
 [year_30]
-at_50_s = 5.74
-at_100_s = 11.43
-at_208_s = 23.54
-at_406_s = 45.15
-xenon_135_captures_per_s = 6.988e-05
-cost = -17.8
+at_50_s = 3.208
+at_100_s = 6.397
+at_208_s = 13.22
+at_406_s = 25.51
+xenon_135_captures_per_s = 3.895e-05
+cost = -10.01

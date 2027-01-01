@@ -131,7 +131,7 @@ def transport(spec: dict, design: dict, salt: dict, volume: float, chain_file: s
 
 def coefficients(spec: dict, design: dict, salt: dict, volume: float, rates: Rates,
                  change: float = 200.0, threads: int | None = None, **options) -> dict:
-    """Temperature coefficients of reactivity, 1/K: of the salt alone, and of salt and graphite."""
+    """Temperature coefficients of reactivity, 1/K: of the salt alone, and of salt and graphite; `cold_keff` is keff before the change."""
     import openmc
 
     cold = spec["temperature"]
@@ -147,7 +147,7 @@ def coefficients(spec: dict, design: dict, salt: dict, volume: float, rates: Rat
         ) as result:
             k = result.keff
             rho.append((-1 / k.nominal_value, k.std_dev / k.nominal_value**2))
-    out = {}
+    out = {"cold_keff": -1 / rho[0][0], "cold_keff_sigma": rho[0][1] / rho[0][0] ** 2}
     for name, i in (("salt_coefficient", 1), ("total_coefficient", 2)):
         out[name] = (rho[i][0] - rho[0][0]) / change
         out[f"{name}_sigma"] = (rho[i][1] ** 2 + rho[0][1] ** 2) ** 0.5 / change

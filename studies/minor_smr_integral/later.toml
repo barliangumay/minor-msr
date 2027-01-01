@@ -1,24 +1,24 @@
 # Written by later.py. W, K, m, days or years as named.
 
 [heat_W]
-"after_1_s" = 1.0746e+07
-"after_10_s" = 7.798e+06
-"after_60_s" = 5.3946e+06
-"after_600_s" = 3.2375e+06
-"after_3600_s" = 1.9261e+06
-"after_21600_s" = 1.1644e+06
-"after_86400_s" = 7.5315e+05
-"after_259200_s" = 5.2281e+05
-"after_604800_s" = 4.0051e+05
-"after_2.592e+06_s" = 2.2961e+05
-"after_1.00224e+07_s" = 1.2129e+05
-"after_1.57788e+07_s" = 90181
-"after_3.15576e+07_s" = 51560
-"after_4.73364e+07_s" = 37248
-"after_6.31152e+07_s" = 29777
-"after_9.46728e+07_s" = 22325
-"after_1.57788e+08_s" = 17499
-"after_3.15576e+08_s" = 14587
+"after_1_s" = 1.0693e+07
+"after_10_s" = 7.91e+06
+"after_60_s" = 5.5362e+06
+"after_600_s" = 3.3574e+06
+"after_3600_s" = 2.0092e+06
+"after_21600_s" = 1.238e+06
+"after_86400_s" = 8.2196e+05
+"after_259200_s" = 5.7826e+05
+"after_604800_s" = 4.4354e+05
+"after_2.592e+06_s" = 2.6356e+05
+"after_1.00224e+07_s" = 1.4937e+05
+"after_1.57788e+07_s" = 1.1545e+05
+"after_3.15576e+07_s" = 71874
+"after_4.73364e+07_s" = 54998
+"after_6.31152e+07_s" = 46159
+"after_9.46728e+07_s" = 37429
+"after_1.57788e+08_s" = 31516
+"after_3.15576e+08_s" = 26846
 
 [metals_W]
 "after_1_s" = 3.3393e+06
@@ -53,21 +53,21 @@
 "after_2.592e+06_s" = 5.416e+05
 
 [tank]
-"years_to_80_kW" = 0.58006
-"heat_after_10_years" = 14587
+"years_to_80_kW" = 0.85499
+"heat_after_10_years" = 26846
 
 [tank_as_designed]
-"peak" = 940.65
-"first_crust_days" = 12.831
-"all_frozen_days" = 49.414
-"coldest_wall_in_a_year" = 425.72
-"wall_at" = 217.34
+"peak" = 941.15
+"first_crust_days" = 17.405
+"all_frozen_days" = 67.97
+"coldest_wall_in_a_year" = 459.86
+"wall_at" = 319.03
 
 [tank_tight]
-"peak" = 940.69
-"first_crust_days" = 12.934
-"all_frozen_days" = 64.27
-"coldest_wall_in_a_year" = 681.53
+"peak" = 941.2
+"first_crust_days" = 17.562
+"all_frozen_days" = 91.279
+"coldest_wall_in_a_year" = 684.62
 "wall_at" = inf
 
 [no_drain_3_coolers_plant_model]
@@ -77,10 +77,10 @@
 "end" = 870.75
 
 [no_drain_3_coolers_burnt_salt]
-"graphite_peak" = 946.36
-"days" = 0.62639
-"wall_peak" = 738.75
-"end" = 755.69
+"graphite_peak" = 953.62
+"days" = 0.73194
+"wall_peak" = 742.26
+"end" = 773.75
 
 [no_drain_2_coolers_plant_model]
 "graphite_peak" = 1009.4
@@ -89,10 +89,10 @@
 "end" = 874.99
 
 [no_drain_2_coolers_burnt_salt]
-"graphite_peak" = 947.6
-"days" = 0.64722
-"wall_peak" = 741.86
-"end" = 758.8
+"graphite_peak" = 955.07
+"days" = 0.75694
+"wall_peak" = 745.55
+"end" = 777.01
 
 [no_drain_1_coolers_plant_model]
 "graphite_peak" = 1020.4
@@ -101,10 +101,10 @@
 "end" = 895.72
 
 [no_drain_1_coolers_burnt_salt]
-"graphite_peak" = 953.74
-"days" = 0.75139
-"wall_peak" = 756.34
-"end" = 773.83
+"graphite_peak" = 962.21
+"days" = 0.87639
+"wall_peak" = 760.78
+"end" = 792.92
 
 [module_after_7_days]
 "heat" = 18273

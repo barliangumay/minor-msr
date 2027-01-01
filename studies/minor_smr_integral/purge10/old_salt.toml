@@ -1,0 +1,2305 @@
+# Written by old_salt.py. K, MW. Years of the salt; weak: temperature coefficients two standard errors up. *_high, *_low: within 600 s.
+
+[targets.nominal]
+O1 = false
+O2 = false
+O3 = true
+O4 = false
+O5 = false
+
+[targets.weak]
+O1 = false
+O2 = false
+O3 = true
+O4 = false
+O5 = false
+
+[[run]]
+case = "coolant_stops"
+year = 0
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.1
+wall_high = 910.99
+fuel_low = 839.44
+coolant_low = 646.68
+fuel_end = 906.69
+graphite_end = 907.53
+power_end = 63.9
+
+[[run]]
+case = "coolant_stops"
+year = 0
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.06
+wall_high = 912.03
+fuel_low = 839.44
+coolant_low = 646.65
+fuel_end = 906.77
+graphite_end = 907.84
+power_end = 63.524
+
+[[run]]
+case = "coolant_stops"
+year = 1
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.09
+wall_high = 911.39
+fuel_low = 839.44
+coolant_low = 646.41
+fuel_end = 903.16
+graphite_end = 903.57
+power_end = 62.661
+
+[[run]]
+case = "coolant_stops"
+year = 1
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.05
+wall_high = 913.03
+fuel_low = 839.44
+coolant_low = 646.38
+fuel_end = 903.74
+graphite_end = 903.56
+power_end = 64.547
+
+[[run]]
+case = "coolant_stops"
+year = 5.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 916.34
+fuel_low = 839.44
+coolant_low = 646.4
+fuel_end = 907.98
+graphite_end = 907.25
+power_end = 65.677
+
+[[run]]
+case = "coolant_stops"
+year = 5.5
+weak = true
+fuel_high = 941.6
+graphite_high = 943.78
+power_high = 273
+wall_high = 919.89
+fuel_low = 839.44
+coolant_low = 646.34
+fuel_end = 910.85
+graphite_end = 907.28
+power_end = 77.554
+
+[[run]]
+case = "coolant_stops"
+year = 16.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 917.6
+fuel_low = 839.44
+coolant_low = 646.39
+fuel_end = 909.34
+graphite_end = 908.01
+power_end = 67.55
+
+[[run]]
+case = "coolant_stops"
+year = 16.5
+weak = true
+fuel_high = 942.24
+graphite_high = 943.78
+power_high = 273
+wall_high = 920.43
+fuel_low = 839.44
+coolant_low = 646.34
+fuel_end = 911.89
+graphite_end = 908.04
+power_end = 78.187
+
+[[run]]
+case = "coolant_stops"
+year = 30
+weak = false
+fuel_high = 941.86
+graphite_high = 943.78
+power_high = 273
+wall_high = 920.13
+fuel_low = 839.44
+coolant_low = 646.37
+fuel_end = 912.67
+graphite_end = 910.11
+power_end = 71.001
+
+[[run]]
+case = "coolant_stops"
+year = 30
+weak = true
+fuel_high = 948.69
+graphite_high = 945.91
+power_high = 273
+wall_high = 925.84
+fuel_low = 839.44
+coolant_low = 646.26
+fuel_end = 917.32
+graphite_end = 907.87
+power_end = 106.69
+
+[[run]]
+case = "coolant_stops_and_starts"
+year = 0
+weak = false
+fuel_high = 942.18
+graphite_high = 943.78
+power_high = 369.19
+wall_high = 910.99
+fuel_low = 791.74
+coolant_low = 653.27
+fuel_end = 939.74
+graphite_end = 943.55
+power_end = 273.24
+
+[[run]]
+case = "coolant_stops_and_starts"
+year = 0
+weak = true
+fuel_high = 944
+graphite_high = 943.78
+power_high = 360.55
+wall_high = 912.03
+fuel_low = 792.57
+coolant_low = 653.34
+fuel_end = 939.74
+graphite_end = 943.54
+power_end = 273.24
+
+[[run]]
+case = "coolant_stops_and_starts"
+year = 1
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 338.56
+wall_high = 911.39
+fuel_low = 793.3
+coolant_low = 653.34
+fuel_end = 939.75
+graphite_end = 943.54
+power_end = 273.28
+
+[[run]]
+case = "coolant_stops_and_starts"
+year = 1
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 317.69
+wall_high = 913.03
+fuel_low = 794.8
+coolant_low = 653.45
+fuel_end = 939.75
+graphite_end = 943.53
+power_end = 273.29
+
+[[run]]
+case = "coolant_stops_and_starts"
+year = 5.5
+weak = false
+fuel_high = 941.81
+graphite_high = 943.78
+power_high = 323.31
+wall_high = 916.34
+fuel_low = 796.97
+coolant_low = 653.62
+fuel_end = 939.74
+graphite_end = 943.54
+power_end = 273.25
+
+[[run]]
+case = "coolant_stops_and_starts"
+year = 5.5
+weak = true
+fuel_high = 944.3
+graphite_high = 943.78
+power_high = 340.39
+wall_high = 919.89
+fuel_low = 799.77
+coolant_low = 653.82
+fuel_end = 939.76
+graphite_end = 943.53
+power_end = 273.3
+
+[[run]]
+case = "coolant_stops_and_starts"
+year = 16.5
+weak = false
+fuel_high = 943.19
+graphite_high = 943.78
+power_high = 331.11
+wall_high = 917.6
+fuel_low = 797.87
+coolant_low = 653.69
+fuel_end = 939.74
+graphite_end = 943.53
+power_end = 273.25
+
+[[run]]
+case = "coolant_stops_and_starts"
+year = 16.5
+weak = true
+fuel_high = 945.58
+graphite_high = 943.78
+power_high = 348.41
+wall_high = 920.43
+fuel_low = 800.1
+coolant_low = 653.84
+fuel_end = 939.77
+graphite_end = 943.53
+power_end = 273.31
+
+[[run]]
+case = "coolant_stops_and_starts"
+year = 30
+weak = false
+fuel_high = 947.46
+graphite_high = 943.78
+power_high = 360.99
+wall_high = 920.13
+fuel_low = 799.58
+coolant_low = 653.82
+fuel_end = 939.76
+graphite_end = 943.54
+power_end = 273.17
+
+[[run]]
+case = "coolant_stops_and_starts"
+year = 30
+weak = true
+fuel_high = 957.03
+graphite_high = 945.91
+power_high = 407.45
+wall_high = 925.84
+fuel_low = 804.19
+coolant_low = 654.13
+fuel_end = 940.58
+graphite_end = 943.69
+power_end = 274.51
+
+[[run]]
+case = "fuel_pumps_stop"
+year = 0
+weak = false
+fuel_high = 983.64
+graphite_high = 973.99
+power_high = 272.99
+wall_high = 848.55
+fuel_low = 747.48
+coolant_low = 708.45
+fuel_end = 983.64
+graphite_end = 973.99
+power_end = 0.056293
+
+[[run]]
+case = "fuel_pumps_stop"
+year = 0
+weak = true
+fuel_high = 985.82
+graphite_high = 976.69
+power_high = 273
+wall_high = 848.56
+fuel_low = 747.64
+coolant_low = 708.45
+fuel_end = 985.82
+graphite_end = 976.69
+power_end = 0.058988
+
+[[run]]
+case = "fuel_pumps_stop"
+year = 1
+weak = false
+fuel_high = 989.85
+graphite_high = 982.07
+power_high = 272.99
+wall_high = 848.55
+fuel_low = 747.67
+coolant_low = 708.45
+fuel_end = 989.85
+graphite_end = 982.07
+power_end = 0.24879
+
+[[run]]
+case = "fuel_pumps_stop"
+year = 1
+weak = true
+fuel_high = 995.13
+graphite_high = 989.23
+power_high = 273.01
+wall_high = 848.56
+fuel_low = 747.95
+coolant_low = 708.45
+fuel_end = 995.13
+graphite_end = 989.23
+power_end = 0.35314
+
+[[run]]
+case = "fuel_pumps_stop"
+year = 5.5
+weak = false
+fuel_high = 1001.3
+graphite_high = 997.14
+power_high = 273.34
+wall_high = 848.57
+fuel_low = 748.39
+coolant_low = 708.45
+fuel_end = 1001.3
+graphite_end = 997.14
+power_end = 0.24653
+
+[[run]]
+case = "fuel_pumps_stop"
+year = 5.5
+weak = true
+fuel_high = 1012.3
+graphite_high = 1011.3
+power_high = 277.12
+wall_high = 848.58
+fuel_low = 748.77
+coolant_low = 708.45
+fuel_end = 1012.3
+graphite_end = 1011.3
+power_end = 0.30022
+
+[[run]]
+case = "fuel_pumps_stop"
+year = 16.5
+weak = false
+fuel_high = 1004.3
+graphite_high = 1001
+power_high = 274.11
+wall_high = 848.57
+fuel_low = 748.53
+coolant_low = 708.45
+fuel_end = 1004.3
+graphite_end = 1001
+power_end = 0.23952
+
+[[run]]
+case = "fuel_pumps_stop"
+year = 16.5
+weak = true
+fuel_high = 1013.4
+graphite_high = 1012.4
+power_high = 278.44
+wall_high = 848.58
+fuel_low = 748.83
+coolant_low = 708.45
+fuel_end = 1013.4
+graphite_end = 1012.4
+power_end = 0.26821
+
+[[run]]
+case = "fuel_pumps_stop"
+year = 30
+weak = false
+fuel_high = 1009.9
+graphite_high = 1008.1
+power_high = 278.28
+wall_high = 848.58
+fuel_low = 748.78
+coolant_low = 708.45
+fuel_end = 1009.9
+graphite_end = 1008.1
+power_end = 0.19226
+
+[[run]]
+case = "fuel_pumps_stop"
+year = 30
+weak = true
+fuel_high = 1038.8
+graphite_high = 1033.1
+power_high = 302.82
+wall_high = 848.59
+fuel_low = 749.43
+coolant_low = 708.45
+fuel_end = 1033.8
+graphite_end = 1033.1
+power_end = 0.19364
+
+[[run]]
+case = "one_fuel_pump_stops"
+year = 0
+weak = false
+fuel_high = 948.6
+graphite_high = 951.64
+power_high = 274.36
+wall_high = 839.47
+fuel_low = 831.19
+coolant_low = 706.61
+fuel_end = 948.6
+graphite_end = 951.64
+power_end = 269.27
+
+[[run]]
+case = "one_fuel_pump_stops"
+year = 0
+weak = true
+fuel_high = 948.7
+graphite_high = 951.74
+power_high = 274.2
+wall_high = 839.47
+fuel_low = 831.2
+coolant_low = 706.62
+fuel_end = 948.7
+graphite_end = 951.74
+power_end = 269.38
+
+[[run]]
+case = "one_fuel_pump_stops"
+year = 1
+weak = false
+fuel_high = 949.51
+graphite_high = 952.56
+power_high = 276.46
+wall_high = 839.47
+fuel_low = 831.19
+coolant_low = 706.62
+fuel_end = 949.51
+graphite_end = 952.56
+power_end = 270.24
+
+[[run]]
+case = "one_fuel_pump_stops"
+year = 1
+weak = true
+fuel_high = 949.94
+graphite_high = 953
+power_high = 277.35
+wall_high = 839.47
+fuel_low = 831.2
+coolant_low = 706.63
+fuel_end = 949.94
+graphite_end = 953
+power_end = 270.69
+
+[[run]]
+case = "one_fuel_pump_stops"
+year = 5.5
+weak = false
+fuel_high = 950.09
+graphite_high = 953.03
+power_high = 277.99
+wall_high = 839.47
+fuel_low = 831.22
+coolant_low = 706.64
+fuel_end = 949.97
+graphite_end = 953.03
+power_end = 270.72
+
+[[run]]
+case = "one_fuel_pump_stops"
+year = 5.5
+weak = true
+fuel_high = 951.37
+graphite_high = 953.6
+power_high = 280.55
+wall_high = 839.47
+fuel_low = 831.23
+coolant_low = 706.65
+fuel_end = 950.53
+graphite_end = 953.6
+power_end = 271.31
+
+[[run]]
+case = "one_fuel_pump_stops"
+year = 16.5
+weak = false
+fuel_high = 950.54
+graphite_high = 953.13
+power_high = 278.55
+wall_high = 839.47
+fuel_low = 831.22
+coolant_low = 706.64
+fuel_end = 950.08
+graphite_end = 953.13
+power_end = 270.83
+
+[[run]]
+case = "one_fuel_pump_stops"
+year = 16.5
+weak = true
+fuel_high = 951.56
+graphite_high = 953.56
+power_high = 280.69
+wall_high = 839.47
+fuel_low = 831.23
+coolant_low = 706.65
+fuel_end = 950.49
+graphite_end = 953.56
+power_end = 271.27
+
+[[run]]
+case = "one_fuel_pump_stops"
+year = 30
+weak = false
+fuel_high = 951.44
+graphite_high = 953.22
+power_high = 279.58
+wall_high = 839.47
+fuel_low = 831.23
+coolant_low = 706.65
+fuel_end = 950.16
+graphite_end = 953.22
+power_end = 270.92
+
+[[run]]
+case = "one_fuel_pump_stops"
+year = 30
+weak = true
+fuel_high = 953.35
+graphite_high = 953.95
+power_high = 285.08
+wall_high = 839.47
+fuel_low = 831.25
+coolant_low = 706.66
+fuel_end = 950.89
+graphite_end = 953.95
+power_end = 271.72
+
+[[run]]
+case = "steam_half_more"
+year = 0
+weak = false
+fuel_high = 946.72
+graphite_high = 951.37
+power_high = 328.37
+wall_high = 839.49
+fuel_low = 827.21
+coolant_low = 677.24
+fuel_end = 946.68
+graphite_end = 951.37
+power_end = 317.04
+
+[[run]]
+case = "steam_half_more"
+year = 0
+weak = true
+fuel_high = 946.74
+graphite_high = 951.28
+power_high = 327.65
+wall_high = 839.49
+fuel_low = 827.2
+coolant_low = 677.24
+fuel_end = 946.6
+graphite_end = 951.28
+power_end = 316.93
+
+[[run]]
+case = "steam_half_more"
+year = 1
+weak = false
+fuel_high = 947.7
+graphite_high = 952.41
+power_high = 326.71
+wall_high = 839.49
+fuel_low = 827.21
+coolant_low = 677.24
+fuel_end = 947.7
+graphite_end = 952.41
+power_end = 318.28
+
+[[run]]
+case = "steam_half_more"
+year = 1
+weak = true
+fuel_high = 947.67
+graphite_high = 952.37
+power_high = 326.78
+wall_high = 839.49
+fuel_low = 827.2
+coolant_low = 677.24
+fuel_end = 947.67
+graphite_end = 952.37
+power_end = 318.24
+
+[[run]]
+case = "steam_half_more"
+year = 5.5
+weak = false
+fuel_high = 947.07
+graphite_high = 951.68
+power_high = 327.34
+wall_high = 839.49
+fuel_low = 827.18
+coolant_low = 677.23
+fuel_end = 946.98
+graphite_end = 951.68
+power_end = 317.41
+
+[[run]]
+case = "steam_half_more"
+year = 5.5
+weak = true
+fuel_high = 947.24
+graphite_high = 951.46
+power_high = 327.65
+wall_high = 839.49
+fuel_low = 826.74
+coolant_low = 677.19
+fuel_end = 946.77
+graphite_end = 951.46
+power_end = 317.15
+
+[[run]]
+case = "steam_half_more"
+year = 16.5
+weak = false
+fuel_high = 947.09
+graphite_high = 951.54
+power_high = 327.58
+wall_high = 839.49
+fuel_low = 827.09
+coolant_low = 677.23
+fuel_end = 946.85
+graphite_end = 951.54
+power_end = 317.24
+
+[[run]]
+case = "steam_half_more"
+year = 16.5
+weak = true
+fuel_high = 947.26
+graphite_high = 951.36
+power_high = 327.93
+wall_high = 839.49
+fuel_low = 826.65
+coolant_low = 677.17
+fuel_end = 946.67
+graphite_end = 951.36
+power_end = 317.03
+
+[[run]]
+case = "steam_half_more"
+year = 30
+weak = false
+fuel_high = 947.21
+graphite_high = 951.23
+power_high = 328.43
+wall_high = 839.49
+fuel_low = 826.68
+coolant_low = 677.18
+fuel_end = 946.54
+graphite_end = 951.23
+power_end = 316.87
+
+[[run]]
+case = "steam_half_more"
+year = 30
+weak = true
+fuel_high = 947.86
+graphite_high = 950.87
+power_high = 331.03
+wall_high = 839.49
+fuel_low = 825.8
+coolant_low = 676.98
+fuel_end = 946.19
+graphite_end = 950.87
+power_end = 316.47
+
+[[run]]
+case = "module_blocked_fuel"
+year = 0
+weak = false
+fuel_high = 944.92
+graphite_high = 944.82
+power_high = 272.69
+wall_high = 845.81
+fuel_low = 839.62
+coolant_low = 700.89
+blocked_module_low = 707.15
+fuel_end = 941.38
+graphite_end = 944.75
+power_end = 240.46
+
+[[run]]
+case = "module_blocked_fuel"
+year = 0
+weak = true
+fuel_high = 945.38
+graphite_high = 945.01
+power_high = 272.77
+wall_high = 845.99
+fuel_low = 839.62
+coolant_low = 700.9
+blocked_module_low = 707.15
+fuel_end = 941.53
+graphite_end = 944.91
+power_end = 240.6
+
+[[run]]
+case = "module_blocked_fuel"
+year = 1
+weak = false
+fuel_high = 945.12
+graphite_high = 944.99
+power_high = 272.67
+wall_high = 845.87
+fuel_low = 839.62
+coolant_low = 701.02
+blocked_module_low = 707.15
+fuel_end = 941.59
+graphite_end = 944.97
+power_end = 240.66
+
+[[run]]
+case = "module_blocked_fuel"
+year = 1
+weak = true
+fuel_high = 945.76
+graphite_high = 945.4
+power_high = 272.78
+wall_high = 846.11
+fuel_low = 839.62
+coolant_low = 701.11
+blocked_module_low = 707.15
+fuel_end = 942.02
+graphite_end = 945.4
+power_end = 241.05
+
+[[run]]
+case = "module_blocked_fuel"
+year = 5.5
+weak = false
+fuel_high = 946.87
+graphite_high = 946.11
+power_high = 272.98
+wall_high = 846.53
+fuel_low = 839.62
+coolant_low = 701.15
+blocked_module_low = 707.15
+fuel_end = 942.48
+graphite_end = 945.87
+power_end = 241.48
+
+[[run]]
+case = "module_blocked_fuel"
+year = 5.5
+weak = true
+fuel_high = 947.96
+graphite_high = 947.11
+power_high = 274.39
+wall_high = 846.93
+fuel_low = 839.62
+coolant_low = 701.25
+blocked_module_low = 707.15
+fuel_end = 943.14
+graphite_end = 946.54
+power_end = 242.11
+
+[[run]]
+case = "module_blocked_fuel"
+year = 16.5
+weak = false
+fuel_high = 947.27
+graphite_high = 946.42
+power_high = 273.31
+wall_high = 846.68
+fuel_low = 839.62
+coolant_low = 701.17
+blocked_module_low = 707.15
+fuel_end = 942.66
+graphite_end = 946.06
+power_end = 241.66
+
+[[run]]
+case = "module_blocked_fuel"
+year = 16.5
+weak = true
+fuel_high = 948.14
+graphite_high = 947.23
+power_high = 274.8
+wall_high = 847
+fuel_low = 839.62
+coolant_low = 701.23
+blocked_module_low = 707.15
+fuel_end = 943.17
+graphite_end = 946.57
+power_end = 242.13
+
+[[run]]
+case = "module_blocked_fuel"
+year = 30
+weak = false
+fuel_high = 948.07
+graphite_high = 947.02
+power_high = 274.75
+wall_high = 846.98
+fuel_low = 839.62
+coolant_low = 701.15
+blocked_module_low = 707.15
+fuel_end = 942.95
+graphite_end = 946.34
+power_end = 241.92
+
+[[run]]
+case = "module_blocked_fuel"
+year = 30
+weak = true
+fuel_high = 950.29
+graphite_high = 948.82
+power_high = 280.07
+wall_high = 847.61
+fuel_low = 839.62
+coolant_low = 701.14
+blocked_module_low = 707.15
+fuel_end = 943.88
+graphite_end = 947.25
+power_end = 242.89
+
+[[run]]
+case = "module_blocked_coolant"
+year = 0
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.06
+wall_high = 849.58
+fuel_low = 826.58
+coolant_low = 700.11
+blocked_module_low = 935.33
+fuel_end = 935.8
+graphite_end = 938.89
+power_end = 244.28
+
+[[run]]
+case = "module_blocked_coolant"
+year = 0
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.04
+wall_high = 849.58
+fuel_low = 826.61
+coolant_low = 700.12
+blocked_module_low = 935.39
+fuel_end = 935.86
+graphite_end = 938.94
+power_end = 244.33
+
+[[run]]
+case = "module_blocked_coolant"
+year = 1
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.06
+wall_high = 849.58
+fuel_low = 826.19
+coolant_low = 699.97
+blocked_module_low = 934.7
+fuel_end = 935.17
+graphite_end = 938.25
+power_end = 243.66
+
+[[run]]
+case = "module_blocked_coolant"
+year = 1
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.03
+wall_high = 849.58
+fuel_low = 826.21
+coolant_low = 699.98
+blocked_module_low = 934.73
+fuel_end = 935.2
+graphite_end = 938.27
+power_end = 243.68
+
+[[run]]
+case = "module_blocked_coolant"
+year = 5.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 849.58
+fuel_low = 826.47
+coolant_low = 700.07
+blocked_module_low = 935.15
+fuel_end = 935.62
+graphite_end = 938.7
+power_end = 244.1
+
+[[run]]
+case = "module_blocked_coolant"
+year = 5.5
+weak = true
+fuel_high = 940.49
+graphite_high = 943.78
+power_high = 273
+wall_high = 849.58
+fuel_low = 826.43
+coolant_low = 700.06
+blocked_module_low = 935.29
+fuel_end = 935.76
+graphite_end = 938.84
+power_end = 244.24
+
+[[run]]
+case = "module_blocked_coolant"
+year = 16.5
+weak = false
+fuel_high = 939.94
+graphite_high = 943.78
+power_high = 273
+wall_high = 849.58
+fuel_low = 826.49
+coolant_low = 700.08
+blocked_module_low = 935.24
+fuel_end = 935.71
+graphite_end = 938.79
+power_end = 244.18
+
+[[run]]
+case = "module_blocked_coolant"
+year = 16.5
+weak = true
+fuel_high = 940.62
+graphite_high = 943.78
+power_high = 273
+wall_high = 849.58
+fuel_low = 826.42
+coolant_low = 700.05
+blocked_module_low = 935.35
+fuel_end = 935.82
+graphite_end = 938.91
+power_end = 244.3
+
+[[run]]
+case = "module_blocked_coolant"
+year = 30
+weak = false
+fuel_high = 940.58
+graphite_high = 943.78
+power_high = 273
+wall_high = 849.58
+fuel_low = 826.44
+coolant_low = 700.06
+blocked_module_low = 935.43
+fuel_end = 935.91
+graphite_end = 938.99
+power_end = 244.38
+
+[[run]]
+case = "module_blocked_coolant"
+year = 30
+weak = true
+fuel_high = 941.8
+graphite_high = 943.88
+power_high = 273
+wall_high = 849.58
+fuel_low = 826.2
+coolant_low = 699.97
+blocked_module_low = 935.68
+fuel_end = 936.15
+graphite_end = 939.22
+power_end = 244.64
+
+[[run]]
+case = "feed_of_a_day"
+year = 0
+weak = false
+feed_pcm = 268.01
+fuel_high = 1016.6
+graphite_high = 975.45
+power_high = 780.2
+wall_high = 880.02
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 970.9
+graphite_end = 975.45
+power_end = 306.15
+
+[[run]]
+case = "feed_of_a_day"
+year = 0
+weak = true
+feed_pcm = 268.01
+fuel_high = 1026.8
+graphite_high = 977.81
+power_high = 831.46
+wall_high = 885.37
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 973.22
+graphite_end = 977.81
+power_end = 308.63
+
+[[run]]
+case = "feed_of_a_day"
+year = 1
+weak = false
+feed_pcm = 222.04
+fuel_high = 1028.2
+graphite_high = 1004.2
+power_high = 822.04
+wall_high = 886.65
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 999.14
+graphite_end = 1004.2
+power_end = 336.41
+
+[[run]]
+case = "feed_of_a_day"
+year = 1
+weak = true
+feed_pcm = 222.04
+fuel_high = 1045.4
+graphite_high = 1015.6
+power_high = 899.62
+wall_high = 895.9
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 1010.4
+graphite_end = 1015.6
+power_end = 348.53
+
+[[run]]
+case = "feed_of_a_day"
+year = 5.5
+weak = false
+feed_pcm = 169.37
+fuel_high = 1041.3
+graphite_high = 997.63
+power_high = 799.15
+wall_high = 893.95
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 992.71
+graphite_end = 997.63
+power_end = 329.5
+
+[[run]]
+case = "feed_of_a_day"
+year = 5.5
+weak = true
+feed_pcm = 169.37
+fuel_high = 1073.6
+graphite_high = 1009.3
+power_high = 946
+wall_high = 911.63
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 1003.6
+graphite_end = 1008.7
+power_end = 341.19
+
+[[run]]
+case = "feed_of_a_day"
+year = 16.5
+weak = false
+feed_pcm = 137.67
+fuel_high = 1027.3
+graphite_high = 989.06
+power_high = 701.35
+wall_high = 886.98
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 984.29
+graphite_end = 989.06
+power_end = 320.47
+
+[[run]]
+case = "feed_of_a_day"
+year = 16.5
+weak = true
+feed_pcm = 137.67
+fuel_high = 1047.8
+graphite_high = 997.48
+power_high = 792.8
+wall_high = 898.38
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 990.83
+graphite_end = 995.72
+power_end = 327.49
+
+[[run]]
+case = "feed_of_a_day"
+year = 30
+weak = false
+feed_pcm = 134.08
+fuel_high = 1042.2
+graphite_high = 991.54
+power_high = 769.9
+wall_high = 895.08
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 984.21
+graphite_end = 988.98
+power_end = 320.38
+
+[[run]]
+case = "feed_of_a_day"
+year = 30
+weak = true
+feed_pcm = 134.08
+fuel_high = 1095.1
+graphite_high = 1012.9
+power_high = 1020.3
+wall_high = 924.38
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 995.21
+graphite_end = 1000.2
+power_end = 331.92
+
+[[run]]
+case = "coolant_stops_rods"
+year = 0
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.1
+wall_high = 908.96
+fuel_low = 810.83
+coolant_low = 644.63
+fuel_end = 826.7
+graphite_end = 836.72
+power_end = 0.001029
+
+[[run]]
+case = "coolant_stops_rods"
+year = 0
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.06
+wall_high = 909.28
+fuel_low = 810.91
+coolant_low = 644.63
+fuel_end = 826.79
+graphite_end = 836.82
+power_end = 0.0010006
+
+[[run]]
+case = "coolant_stops_rods"
+year = 1
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.09
+wall_high = 908.93
+fuel_low = 810.66
+coolant_low = 644.63
+fuel_end = 826.51
+graphite_end = 836.52
+power_end = 0.00063691
+
+[[run]]
+case = "coolant_stops_rods"
+year = 1
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.05
+wall_high = 909.33
+fuel_low = 810.76
+coolant_low = 644.63
+fuel_end = 826.63
+graphite_end = 836.64
+power_end = 0.00062328
+
+[[run]]
+case = "coolant_stops_rods"
+year = 5.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 909.97
+fuel_low = 810.93
+coolant_low = 644.63
+fuel_end = 826.81
+graphite_end = 836.84
+power_end = 0.00062634
+
+[[run]]
+case = "coolant_stops_rods"
+year = 5.5
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 910.51
+fuel_low = 811.06
+coolant_low = 644.63
+fuel_end = 826.96
+graphite_end = 837
+power_end = 0.00061497
+
+[[run]]
+case = "coolant_stops_rods"
+year = 16.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 910.18
+fuel_low = 810.98
+coolant_low = 644.63
+fuel_end = 826.87
+graphite_end = 836.9
+power_end = 0.00062436
+
+[[run]]
+case = "coolant_stops_rods"
+year = 16.5
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 910.59
+fuel_low = 811.08
+coolant_low = 644.63
+fuel_end = 826.98
+graphite_end = 837.03
+power_end = 0.00061619
+
+[[run]]
+case = "coolant_stops_rods"
+year = 30
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 910.57
+fuel_low = 811.07
+coolant_low = 644.63
+fuel_end = 826.97
+graphite_end = 837.01
+power_end = 0.00061912
+
+[[run]]
+case = "coolant_stops_rods"
+year = 30
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 911.24
+fuel_low = 811.24
+coolant_low = 644.64
+fuel_end = 827.16
+graphite_end = 837.21
+power_end = 0.00060732
+
+[[run]]
+case = "steam_lost_rods"
+year = 0
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.01
+wall_high = 903.61
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 903.88
+graphite_end = 902.38
+power_end = 0.00073113
+
+[[run]]
+case = "steam_lost_rods"
+year = 0
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 903.61
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 903.88
+graphite_end = 902.38
+power_end = 0.00073399
+
+[[run]]
+case = "steam_lost_rods"
+year = 1
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 903.19
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 903.46
+graphite_end = 901.96
+power_end = 0.00056437
+
+[[run]]
+case = "steam_lost_rods"
+year = 1
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 903.19
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 903.46
+graphite_end = 901.96
+power_end = 0.00056652
+
+[[run]]
+case = "steam_lost_rods"
+year = 5.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 903.2
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 903.46
+graphite_end = 901.97
+power_end = 0.00056985
+
+[[run]]
+case = "steam_lost_rods"
+year = 5.5
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 903.2
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 903.46
+graphite_end = 901.97
+power_end = 0.00057199
+
+[[run]]
+case = "steam_lost_rods"
+year = 16.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 903.2
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 903.46
+graphite_end = 901.97
+power_end = 0.00057077
+
+[[run]]
+case = "steam_lost_rods"
+year = 16.5
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 903.2
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 903.47
+graphite_end = 901.97
+power_end = 0.00057235
+
+[[run]]
+case = "steam_lost_rods"
+year = 30
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 903.19
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 903.45
+graphite_end = 901.96
+power_end = 0.00056836
+
+[[run]]
+case = "steam_lost_rods"
+year = 30
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 903.19
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 903.46
+graphite_end = 901.96
+power_end = 0.00057063
+
+[[run]]
+case = "coolant_stops_steam_cut"
+year = 0
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.1
+wall_high = 912.57
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 898.43
+graphite_end = 900.99
+power_end = 0.60621
+
+[[run]]
+case = "coolant_stops_steam_cut"
+year = 0
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.06
+wall_high = 913.82
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 899.64
+graphite_end = 902.24
+power_end = 0.50786
+
+[[run]]
+case = "coolant_stops_steam_cut"
+year = 1
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.09
+wall_high = 913.6
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 901.33
+graphite_end = 903.97
+power_end = 0.36779
+
+[[run]]
+case = "coolant_stops_steam_cut"
+year = 1
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.05
+wall_high = 915.71
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 903.95
+graphite_end = 906.63
+power_end = 0.37984
+
+[[run]]
+case = "coolant_stops_steam_cut"
+year = 5.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 919.19
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 907.16
+graphite_end = 909.91
+power_end = 0.3659
+
+[[run]]
+case = "coolant_stops_steam_cut"
+year = 5.5
+weak = true
+fuel_high = 941.66
+graphite_high = 943.78
+power_high = 273
+wall_high = 922.96
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 911.73
+graphite_end = 914.55
+power_end = 0.38034
+
+[[run]]
+case = "coolant_stops_steam_cut"
+year = 16.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 920.52
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 908.53
+graphite_end = 911.31
+power_end = 0.36152
+
+[[run]]
+case = "coolant_stops_steam_cut"
+year = 16.5
+weak = true
+fuel_high = 942.31
+graphite_high = 943.78
+power_high = 273
+wall_high = 923.52
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 912.13
+graphite_end = 914.96
+power_end = 0.36949
+
+[[run]]
+case = "coolant_stops_steam_cut"
+year = 30
+weak = false
+fuel_high = 941.91
+graphite_high = 943.78
+power_high = 273
+wall_high = 923.15
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 910.97
+graphite_end = 913.8
+power_end = 0.33836
+
+[[run]]
+case = "coolant_stops_steam_cut"
+year = 30
+weak = true
+fuel_high = 948.8
+graphite_high = 946.12
+power_high = 273
+wall_high = 929.61
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 918.1
+graphite_end = 921.05
+power_end = 0.34112
+
+[[run]]
+case = "coolant_stops_steam_cut_rods"
+year = 0
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.1
+wall_high = 909.75
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 880.22
+graphite_end = 882.57
+power_end = 0.00078698
+
+[[run]]
+case = "coolant_stops_steam_cut_rods"
+year = 0
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.06
+wall_high = 910.08
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 880.35
+graphite_end = 882.71
+power_end = 0.00078494
+
+[[run]]
+case = "coolant_stops_steam_cut_rods"
+year = 1
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.09
+wall_high = 909.72
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 879.96
+graphite_end = 882.31
+power_end = 0.00057575
+
+[[run]]
+case = "coolant_stops_steam_cut_rods"
+year = 1
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.05
+wall_high = 910.12
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 880.13
+graphite_end = 882.48
+power_end = 0.00057476
+
+[[run]]
+case = "coolant_stops_steam_cut_rods"
+year = 5.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 910.8
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 880.39
+graphite_end = 882.74
+power_end = 0.00057921
+
+[[run]]
+case = "coolant_stops_steam_cut_rods"
+year = 5.5
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 911.33
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 880.6
+graphite_end = 882.95
+power_end = 0.00057893
+
+[[run]]
+case = "coolant_stops_steam_cut_rods"
+year = 16.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 911.01
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 880.47
+graphite_end = 882.82
+power_end = 0.00057979
+
+[[run]]
+case = "coolant_stops_steam_cut_rods"
+year = 16.5
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 911.42
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 880.63
+graphite_end = 882.99
+power_end = 0.00057967
+
+[[run]]
+case = "coolant_stops_steam_cut_rods"
+year = 30
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 911.4
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 880.61
+graphite_end = 882.97
+power_end = 0.00057743
+
+[[run]]
+case = "coolant_stops_steam_cut_rods"
+year = 30
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 912.1
+fuel_low = 839.44
+coolant_low = 665.24
+fuel_end = 880.87
+graphite_end = 883.24
+power_end = 0.00057737
+
+[[run]]
+case = "coolant_stops_steam_cut_5_s_rods"
+year = 0
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.1
+wall_high = 910.47
+fuel_low = 839.44
+coolant_low = 675.69
+fuel_end = 881.51
+graphite_end = 883.88
+power_end = 0.00078313
+
+[[run]]
+case = "coolant_stops_steam_cut_5_s_rods"
+year = 0
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.06
+wall_high = 910.81
+fuel_low = 839.44
+coolant_low = 675.69
+fuel_end = 881.64
+graphite_end = 884.01
+power_end = 0.00078145
+
+[[run]]
+case = "coolant_stops_steam_cut_5_s_rods"
+year = 1
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.09
+wall_high = 910.43
+fuel_low = 839.44
+coolant_low = 675.69
+fuel_end = 881.25
+graphite_end = 883.61
+power_end = 0.00057495
+
+[[run]]
+case = "coolant_stops_steam_cut_5_s_rods"
+year = 1
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273.05
+wall_high = 910.85
+fuel_low = 839.44
+coolant_low = 675.69
+fuel_end = 881.41
+graphite_end = 883.78
+power_end = 0.0005742
+
+[[run]]
+case = "coolant_stops_steam_cut_5_s_rods"
+year = 5.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 911.52
+fuel_low = 839.44
+coolant_low = 675.69
+fuel_end = 881.67
+graphite_end = 884.05
+power_end = 0.00057865
+
+[[run]]
+case = "coolant_stops_steam_cut_5_s_rods"
+year = 5.5
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 912.07
+fuel_low = 839.44
+coolant_low = 675.69
+fuel_end = 881.88
+graphite_end = 884.26
+power_end = 0.0005786
+
+[[run]]
+case = "coolant_stops_steam_cut_5_s_rods"
+year = 16.5
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 911.74
+fuel_low = 839.44
+coolant_low = 675.69
+fuel_end = 881.76
+graphite_end = 884.13
+power_end = 0.00057928
+
+[[run]]
+case = "coolant_stops_steam_cut_5_s_rods"
+year = 16.5
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 912.16
+fuel_low = 839.44
+coolant_low = 675.69
+fuel_end = 881.92
+graphite_end = 884.29
+power_end = 0.00057932
+
+[[run]]
+case = "coolant_stops_steam_cut_5_s_rods"
+year = 30
+weak = false
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 912.14
+fuel_low = 839.44
+coolant_low = 675.69
+fuel_end = 881.9
+graphite_end = 884.28
+power_end = 0.00057696
+
+[[run]]
+case = "coolant_stops_steam_cut_5_s_rods"
+year = 30
+weak = true
+fuel_high = 939.77
+graphite_high = 943.78
+power_high = 273
+wall_high = 912.84
+fuel_low = 839.44
+coolant_low = 675.69
+fuel_end = 882.16
+graphite_end = 884.54
+power_end = 0.00057716
+
+[[run]]
+case = "fuel_pumps_stop_rods"
+year = 0
+weak = false
+fuel_high = 976.01
+graphite_high = 959.58
+power_high = 272.99
+wall_high = 848.55
+fuel_low = 746.88
+coolant_low = 708.45
+fuel_end = 972.44
+graphite_end = 959.58
+power_end = 0.00061189
+
+[[run]]
+case = "fuel_pumps_stop_rods"
+year = 0
+weak = true
+fuel_high = 976.91
+graphite_high = 960.54
+power_high = 273
+wall_high = 848.56
+fuel_low = 746.98
+coolant_low = 708.45
+fuel_end = 973.22
+graphite_end = 960.54
+power_end = 0.00061688
+
+[[run]]
+case = "fuel_pumps_stop_rods"
+year = 1
+weak = false
+fuel_high = 976.31
+graphite_high = 959.81
+power_high = 272.99
+wall_high = 848.55
+fuel_low = 746.91
+coolant_low = 708.45
+fuel_end = 972.63
+graphite_end = 959.81
+power_end = 0.00047308
+
+[[run]]
+case = "fuel_pumps_stop_rods"
+year = 1
+weak = true
+fuel_high = 977.54
+graphite_high = 961.13
+power_high = 273.01
+wall_high = 848.56
+fuel_low = 747.04
+coolant_low = 708.45
+fuel_end = 973.7
+graphite_end = 961.13
+power_end = 0.00047889
+
+[[run]]
+case = "fuel_pumps_stop_rods"
+year = 5.5
+weak = false
+fuel_high = 979.66
+graphite_high = 963.41
+power_high = 273.34
+wall_high = 848.57
+fuel_low = 747.27
+coolant_low = 708.45
+fuel_end = 975.55
+graphite_end = 963.41
+power_end = 0.00048682
+
+[[run]]
+case = "fuel_pumps_stop_rods"
+year = 5.5
+weak = true
+fuel_high = 984.33
+graphite_high = 965.71
+power_high = 277.12
+wall_high = 848.58
+fuel_low = 747.5
+coolant_low = 708.45
+fuel_end = 977.4
+graphite_end = 965.71
+power_end = 0.00049543
+
+[[run]]
+case = "fuel_pumps_stop_rods"
+year = 16.5
+weak = false
+fuel_high = 980.43
+graphite_high = 964.25
+power_high = 274.11
+wall_high = 848.57
+fuel_low = 747.36
+coolant_low = 708.45
+fuel_end = 976.23
+graphite_end = 964.25
+power_end = 0.00048978
+
+[[run]]
+case = "fuel_pumps_stop_rods"
+year = 16.5
+weak = true
+fuel_high = 985.43
+graphite_high = 966.08
+power_high = 278.44
+wall_high = 848.58
+fuel_low = 747.53
+coolant_low = 708.45
+fuel_end = 977.7
+graphite_end = 966.08
+power_end = 0.00049645
+
+[[run]]
+case = "fuel_pumps_stop_rods"
+year = 30
+weak = false
+fuel_high = 985.02
+graphite_high = 965.94
+power_high = 278.28
+wall_high = 848.58
+fuel_low = 747.52
+coolant_low = 708.45
+fuel_end = 977.59
+graphite_end = 965.94
+power_end = 0.00049149
+
+[[run]]
+case = "fuel_pumps_stop_rods"
+year = 30
+weak = true
+fuel_high = 995.9
+graphite_high = 969.58
+power_high = 302.82
+wall_high = 848.59
+fuel_low = 747.87
+coolant_low = 708.45
+fuel_end = 980.59
+graphite_end = 969.58
+power_end = 0.0005035
+
+[[run]]
+case = "feed_of_half_a_day"
+year = 0
+weak = false
+feed_pcm = 134
+fuel_high = 976.04
+graphite_high = 959.62
+power_high = 468.06
+wall_high = 858.8
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 955.34
+graphite_end = 959.62
+power_end = 289.56
+
+[[run]]
+case = "feed_of_half_a_day"
+year = 0
+weak = true
+feed_pcm = 134
+fuel_high = 980.36
+graphite_high = 960.8
+power_high = 486.04
+wall_high = 861.14
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 956.5
+graphite_end = 960.8
+power_end = 290.79
+
+[[run]]
+case = "feed_of_half_a_day"
+year = 1
+weak = false
+feed_pcm = 111.02
+fuel_high = 981.27
+graphite_high = 973.99
+power_high = 482.37
+wall_high = 862.64
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 969.47
+graphite_end = 973.99
+power_end = 304.63
+
+[[run]]
+case = "feed_of_half_a_day"
+year = 1
+weak = true
+feed_pcm = 111.02
+fuel_high = 988.59
+graphite_high = 979.74
+power_high = 510.31
+wall_high = 867.43
+fuel_low = 839.44
+coolant_low = 708.47
+fuel_end = 975.12
+graphite_end = 979.74
+power_end = 310.66
+
+[[run]]
+case = "feed_of_half_a_day"
+year = 5.5
+weak = false
+feed_pcm = 84.683
+fuel_high = 985.39
+graphite_high = 970.72
+power_high = 484.21
+wall_high = 865.59
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 966.25
+graphite_end = 970.72
+power_end = 301.19
+
+[[run]]
+case = "feed_of_half_a_day"
+year = 5.5
+weak = true
+feed_pcm = 84.683
+fuel_high = 997.91
+graphite_high = 977.12
+power_high = 537.75
+wall_high = 873.69
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 971.7
+graphite_end = 976.26
+power_end = 307.01
+
+[[run]]
+case = "feed_of_half_a_day"
+year = 16.5
+weak = false
+feed_pcm = 68.833
+fuel_high = 979.01
+graphite_high = 966.46
+power_high = 451.34
+wall_high = 862.55
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 962.04
+graphite_end = 966.43
+power_end = 296.69
+
+[[run]]
+case = "feed_of_half_a_day"
+year = 16.5
+weak = true
+feed_pcm = 68.833
+fuel_high = 986.87
+graphite_high = 971.05
+power_high = 485.16
+wall_high = 867.85
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 965.32
+graphite_end = 969.77
+power_end = 300.19
+
+[[run]]
+case = "feed_of_half_a_day"
+year = 30
+weak = false
+feed_pcm = 67.041
+fuel_high = 984.44
+graphite_high = 967.99
+power_high = 475.64
+wall_high = 865.62
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 962
+graphite_end = 966.39
+power_end = 296.65
+
+[[run]]
+case = "feed_of_half_a_day"
+year = 30
+weak = true
+feed_pcm = 67.041
+fuel_high = 1002.8
+graphite_high = 978.57
+power_high = 556.01
+wall_high = 877.71
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 967.56
+graphite_end = 971.98
+power_end = 302.61
+
+[[run]]
+case = "feed_of_a_quarter_day"
+year = 0
+weak = false
+feed_pcm = 67.002
+fuel_high = 957.13
+graphite_high = 951.7
+power_high = 359.36
+wall_high = 848.79
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 947.56
+graphite_end = 951.7
+power_end = 281.27
+
+[[run]]
+case = "feed_of_a_quarter_day"
+year = 0
+weak = true
+feed_pcm = 67.002
+fuel_high = 959.01
+graphite_high = 952.3
+power_high = 366.81
+wall_high = 849.85
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 948.14
+graphite_end = 952.3
+power_end = 281.89
+
+[[run]]
+case = "feed_of_a_quarter_day"
+year = 1
+weak = false
+feed_pcm = 55.511
+fuel_high = 959.53
+graphite_high = 958.89
+power_high = 365.63
+wall_high = 851.06
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 954.63
+graphite_end = 958.89
+power_end = 288.79
+
+[[run]]
+case = "feed_of_a_quarter_day"
+year = 1
+weak = true
+feed_pcm = 55.511
+fuel_high = 962.76
+graphite_high = 961.77
+power_high = 377.7
+wall_high = 853.44
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 957.45
+graphite_end = 961.77
+power_end = 291.8
+
+[[run]]
+case = "feed_of_a_quarter_day"
+year = 5.5
+weak = false
+feed_pcm = 42.341
+fuel_high = 960.98
+graphite_high = 957.26
+power_high = 367.9
+wall_high = 852.47
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 953.02
+graphite_end = 957.26
+power_end = 287.08
+
+[[run]]
+case = "feed_of_a_quarter_day"
+year = 5.5
+weak = true
+feed_pcm = 42.341
+fuel_high = 966.18
+graphite_high = 960.63
+power_high = 389.53
+wall_high = 856.34
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 955.74
+graphite_end = 960.03
+power_end = 289.98
+
+[[run]]
+case = "feed_of_a_quarter_day"
+year = 16.5
+weak = false
+feed_pcm = 34.416
+fuel_high = 958.04
+graphite_high = 955.2
+power_high = 354.16
+wall_high = 850.92
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 950.91
+graphite_end = 955.11
+power_end = 284.83
+
+[[run]]
+case = "feed_of_a_quarter_day"
+year = 16.5
+weak = true
+feed_pcm = 34.416
+fuel_high = 961.68
+graphite_high = 957.54
+power_high = 367.82
+wall_high = 853.44
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 952.55
+graphite_end = 956.78
+power_end = 286.58
+
+[[run]]
+case = "feed_of_a_quarter_day"
+year = 30
+weak = false
+feed_pcm = 33.521
+fuel_high = 960.23
+graphite_high = 955.98
+power_high = 363.63
+wall_high = 852.37
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 950.89
+graphite_end = 955.09
+power_end = 284.81
+
+[[run]]
+case = "feed_of_a_quarter_day"
+year = 30
+weak = true
+feed_pcm = 33.521
+fuel_high = 968.84
+graphite_high = 961.2
+power_high = 393.22
+wall_high = 857.89
+fuel_low = 839.43
+coolant_low = 708.47
+fuel_end = 953.68
+graphite_end = 957.88
+power_end = 287.89

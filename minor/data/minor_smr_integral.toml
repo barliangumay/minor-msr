@@ -70,8 +70,8 @@ source = "decided_from_results"
 value = 1e-5
 source = "decided"
 [fuel.purge]  # share of the salt that is replaced in a year
-value = 0.1
-source = "decided"
+value = 0.05
+source = "decided_from_results"
 
 [exchanger.modules]
 value = 6

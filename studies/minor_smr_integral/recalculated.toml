@@ -1,4 +1,4 @@
-# Written by recalculated.py. before: long_life_purge10_vessel2; lithium: the purer lithium alone; now: with the groove too. K, kg, pcm, pcm/K.
+# Written by recalculated.py. before: 10 % of the salt replaced a year; now: 5 %. Z: targets of round 33, Q: of round 38. K, kg, pcm, pcm/K.
 
 [targets]
 Z1 = true
@@ -14,36 +14,17 @@ Z5_uncertain = true
 Z5_wall = false
 Z6 = true
 Z7 = true
+Q1 = true
+Q2 = true
+Q3 = true
+Q4 = true
+Q5 = true
+Q6 = true
+Q7 = true
+Q8 = true
+Q9 = false
 
 [burnup.before]
-salt_outside = 5.9166
-last_year = 30
-keff_end = 1.05121
-keff_end_error = 0.00151591
-keff_aim = 1.0504
-keff_least = 1.04425
-u235_first = 141.327
-fed = 12894.4
-uranium_end = 3169.37
-plutonium_end = 56.4347
-conversion_start = 0.296635
-conversion_end = 0.393856
-
-[burnup.lithium]
-salt_outside = 5.9166
-last_year = 30
-keff_end = 1.05227
-keff_end_error = 0.00150653
-keff_aim = 1.0504
-keff_least = 1.04465
-u235_first = 123.388
-fed = 12873.8
-uranium_end = 3141.41
-plutonium_end = 55.6448
-conversion_start = 0.308563
-conversion_end = 0.396742
-
-[burnup.now]
 salt_outside = 6.4335
 last_year = 30
 keff_end = 1.0516
@@ -57,90 +38,35 @@ plutonium_end = 55.5779
 conversion_start = 0.309018
 conversion_end = 0.390622
 
-[coefficients.before]  # salt, its error, salt and graphite, its error
-"0" = [-4.85, 0.31, -8.51, 0.34]
-"1" = [-3.62, 0.33, -2.86, 0.34]
-"5.5" = [-1.67, 0.36, -3.35, 0.35]
-"16.5" = [-1.47, 0.25, -3.42, 0.24]
-"30" = [-1.58, 0.35, -3.06, 0.36]
+[burnup.now]
+salt_outside = 6.4335
+last_year = 30
+keff_end = 1.04401
+keff_end_error = 0.00198789
+keff_aim = 1.0504
+keff_least = 1.04283
+u235_first = 126.111
+fed = 11998
+uranium_end = 4933.42
+plutonium_end = 105.581
+conversion_start = 0.309018
+conversion_end = 0.473068
 
-[coefficients.now]  # salt, its error, salt and graphite, its error
+[coefficients.before]  # salt, its error, salt and graphite, its error
 "0" = [-5.03, 0.35, -10.1, 0.36]
 "1" = [-4.03, 0.35, -4.46, 0.36]
 "5.5" = [-2.33, 0.34, -3.75, 0.33]
 "16.5" = [-2.04, 0.25, -3.61, 0.24]
 "30" = [-1.53, 0.36, -3.5, 0.36]
 
+[coefficients.now]  # salt, its error, salt and graphite, its error
+"0" = [-5.03, 0.35, -10.1, 0.36]
+"1" = [-3.39, 0.33, -3.8, 0.33]
+"5.5" = [-1.92, 0.37, -3.44, 0.38]
+"16.5" = [-1.06, 0.26, -3.91, 0.26]
+"30" = [-1.14, 0.37, -3.83, 0.38]
+
 [rods.before]
-least_below_critical = 3439.5
-guides_cost_mean = -42.294
-guides_cost_mean_error = 54.142
-fall_s = 13.566
-fall_speed = 1.1613
-one_rod_year_0 = 1546.9
-one_rod_year_30 = 1237.1
-"below_critical_0" = 4963.7
-"below_critical_1" = 5112.4
-"below_critical_5.5" = 4103.4
-"below_critical_16.5" = 3439.5
-"below_critical_30" = 3518.3
-"allowed_year_0" = 253.1
-"allowed_year_0_weak" = 234.4
-"allowed_year_1" = 89.06
-"allowed_year_1_weak" = 65.62
-"allowed_year_5.5" = 93.75
-"allowed_year_5.5_weak" = 70.31
-"allowed_year_16.5" = 93.75
-"allowed_year_16.5_weak" = 79.69
-"allowed_year_30" = 84.38
-"allowed_year_30_weak" = 60.94
-
-[second_shutdown.before]
-rest_0_kg_0 = [1.06474, 0.0006]
-rest_15_kg_0 = [0.91767, 0.00059]
-rest_0_kg_1 = [1.06021, 0.00065]
-rest_15_kg_1 = [0.92343, 0.0005]
-rest_0_kg_30 = [1.05451, 0.00068]
-rest_15_kg_30 = [0.96281, 0.00054]
-lithium_as_burnt_0 = [1.05633, 0.00057]
-lithium_a_fifth_0 = [1.1135, 0.00067]
-
-[transients.before]
-runs = 60
-ran_away = 0
-fuel_high = 995.12
-graphite_high = 972.77
-wall_high = 912.92
-fuel_low = 747.07
-coolant_low = 675.69
-
-[uncertain.before]
-fuel_high = 1004.1
-graphite_high = 979.32
-wall_high = 928.03
-fuel_low = 737.65
-coolant_low = 668.1
-
-[tank.before]
-keff_three_errors_up = 0.78
-
-[leak.before]  # pcm that coolant salt takes from the core
-boron_1_0 = 952
-boron_1_30 = 699
-boron_3_0 = 2989
-boron_3_30 = 1882
-boron_10_0 = 10032
-boron_10_30 = 6237
-boron_30_0 = 30483
-boron_30_30 = 18132
-boron_100_0 = 101189
-boron_100_30 = 60254
-sodium_2000_0 = 1614
-sodium_2000_30 = 1042
-void_1_0 = 24
-void_1_30 = -22
-
-[rods.now]
 least_below_critical = 3300.8
 guides_cost_mean = -203.48
 guides_cost_mean_error = 52.422
@@ -164,7 +90,7 @@ one_rod_year_30 = 1194.2
 "allowed_year_30" = 98.44
 "allowed_year_30_weak" = 75
 
-[second_shutdown.now]
+[second_shutdown.before]
 rest_0_kg_0 = [1.06594, 0.00067]
 rest_15_kg_0 = [0.90335, 0.00057]
 rest_0_kg_1 = [1.05903, 0.00063]
@@ -174,7 +100,7 @@ rest_15_kg_30 = [0.96005, 0.00063]
 lithium_before_0 = [0.99958, 0.00053]
 lithium_a_fifth_0 = [1.05785, 0.00065]
 
-[transients.now]
+[transients.before]
 runs = 60
 ran_away = 0
 fuel_high = 995.9
@@ -183,17 +109,17 @@ wall_high = 912.84
 fuel_low = 746.88
 coolant_low = 675.69
 
-[uncertain.now]
+[uncertain.before]
 fuel_high = 1004.7
 graphite_high = 979.3
 wall_high = 928.01
 fuel_low = 737.6
 coolant_low = 668.1
 
-[tank.now]
+[tank.before]
 keff_three_errors_up = 0.7951
 
-[leak.now]  # pcm that coolant salt takes from the core
+[leak.before]  # pcm that coolant salt takes from the core
 boron_1_0 = 1303
 boron_1_30 = 618
 boron_3_0 = 3508
@@ -208,3 +134,72 @@ sodium_2000_0 = 1978
 sodium_2000_30 = 963
 void_1_0 = 89
 void_1_30 = 18
+
+[rods.now]
+least_below_critical = 1999.1
+guides_cost_mean = 18.816
+guides_cost_mean_error = 53.909
+fall_s = 13.566
+fall_speed = 1.1613
+one_rod_year_0 = 2085
+one_rod_year_30 = 860.27
+"below_critical_0" = 6054.9
+"below_critical_1" = 5268.2
+"below_critical_5.5" = 3659.2
+"below_critical_16.5" = 2288.4
+"below_critical_30" = 1999.1
+"allowed_year_0" = 300
+"allowed_year_0_weak" = 276.6
+"allowed_year_1" = 117.2
+"allowed_year_1_weak" = 93.75
+"allowed_year_5.5" = 98.44
+"allowed_year_5.5_weak" = 75
+"allowed_year_16.5" = 107.8
+"allowed_year_16.5_weak" = 89.06
+"allowed_year_30" = 107.8
+"allowed_year_30_weak" = 79.69
+
+[second_shutdown.now]
+rest_0_kg_0 = [1.06594, 0.00067]
+rest_15_kg_0 = [0.90335, 0.00057]
+rest_0_kg_1 = [1.05989, 0.00061]
+rest_15_kg_1 = [0.92184, 0.00053]
+rest_0_kg_30 = [1.04805, 0.00058]
+rest_15_kg_30 = [0.98621, 0.00071]
+lithium_before_0 = [0.99958, 0.00053]
+lithium_a_fifth_0 = [1.05785, 0.00065]
+
+[transients.now]
+runs = 60
+ran_away = 0
+fuel_high = 1003.5
+graphite_high = 972.12
+wall_high = 913.27
+fuel_low = 746.88
+coolant_low = 675.69
+
+[uncertain.now]
+fuel_high = 1012.4
+graphite_high = 980.39
+wall_high = 928.39
+fuel_low = 737.69
+coolant_low = 668.1
+
+[tank.now]
+keff_three_errors_up = 0.7951
+
+[leak.now]  # pcm that coolant salt takes from the core
+boron_1_0 = 1303
+boron_1_30 = 531
+boron_3_0 = 3508
+boron_3_30 = 1257
+boron_10_0 = 11468
+boron_10_30 = 4042
+boron_30_0 = 34165
+boron_30_30 = 11657
+boron_100_0 = 113728
+boron_100_30 = 37921
+sodium_2000_0 = 1978
+sodium_2000_30 = 490
+void_1_0 = 89
+void_1_30 = -34

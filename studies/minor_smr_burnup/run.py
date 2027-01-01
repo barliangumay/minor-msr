@@ -1,6 +1,6 @@
 """Thirty years of the three cores of cores.toml with fuel added on line. Writes one file per core.
 
-    PYTHONPATH=. python studies/minor_smr_burnup/run.py [--purge 0.1] [--circuit [--tag _name] | --vessel] [core ...]
+    PYTHONPATH=. python studies/minor_smr_burnup/run.py [--purge 0.1] [--circuit [--tag _name] | --vessel] [--seed N] [core ...]
 
 With --purge that share of the salt is replaced by fresh carrier melt every year; without it only
 the feed displaces salt. Files of a purged core end in its per cent per year. With --circuit the
@@ -8,7 +8,8 @@ salt outside the core is that of the design file, not scaled from the DMSR; file
 With --vessel it is that of the one-vessel layout (minor.design.integral), and so are the temperatures;
 files end in _vessel. The file without a tag was made with 5.09 m^3 and 949.8 K, _vessel2 with 5.92 m^3 and _vessel3
 with the groove; from _vessel3 on, first enrichment and lithium are those of the layout too.
-BURN_THREADS sets the threads of each core (3 without it).
+BURN_THREADS sets the threads of each core (3 without it). --seed 1 and up repeats a run with other random
+numbers; files end in _seedN. The difference shows how far chance alone moves a result.
 
 Needs OpenMC, OPENMC_CROSS_SECTIONS (validation/msre_openmc/README.md) and OPENMC_CHAIN_FILE
 (validation/depletion/README.md). An OpenMC run of the core with the salt of that moment starts
@@ -80,7 +81,7 @@ def report(salt: dict, rates) -> dict:
 
 def burn(name: str, design: dict, years=YEARS, size: dict = SIZE, warm=WARM,
          folder: Path = HERE / "work", purge: float = 0.0,
-         outside: float | None = None, operation: dict | None = None, lithium: float = 1.0) -> list[dict]:
+         outside: float | None = None, operation: dict | None = None, lithium: float = 1.0, again: int = 0) -> list[dict]:
     from minor.adapters.openmc_burnup import coefficients, transport
     from minor.adapters.openmc_msre import load_spec
     from minor.adapters.openmc_smr import enriched
@@ -134,7 +135,7 @@ def burn(name: str, design: dict, years=YEARS, size: dict = SIZE, warm=WARM,
         salt = runs[-1]["next"]
     for i in range(len(rows), len(years)):
         found = transport(spec, core, salt, volume, chain_file, nuclides,
-                          runs[-1]["rates"] if runs else None, seed=i + 1, threads=THREADS, **size)
+                          runs[-1]["rates"] if runs else None, seed=1000 * again + i + 1, threads=THREADS, **size)
         rates = found.pop("rates")
         heat = assess(core, found, limits)
         row = {"year": years[i], **found, "keff_aim": aim,
@@ -142,7 +143,8 @@ def burn(name: str, design: dict, years=YEARS, size: dict = SIZE, warm=WARM,
                "graphite_temperature": float(heat["graphite_temperature"]),
                "graphite_life": float(heat["graphite_life"]), **report(salt, rates)}
         if years[i] in warm:
-            row |= coefficients(spec, core, salt, volume, rates, seed=50 + i, threads=THREADS, **size)
+            warmer = coefficients(spec, core, salt, volume, rates, seed=1000 * again + 50 + i, threads=THREADS, **size)
+            row |= {n: v for n, v in warmer.items() if "coefficient" in n}
         run = {"year": years[i], "salt": salt, "rates": rates}
         if i + 1 < len(years):
             span = years[i + 1] - years[i]
@@ -209,6 +211,7 @@ def main():
     options.add_argument("--circuit", action="store_true", help="salt of the sized circuit")
     options.add_argument("--vessel", action="store_true", help="salt of the one-vessel layout")
     options.add_argument("--tag", default="", help="added to the names, to keep the files of an earlier round")
+    options.add_argument("--seed", type=int, default=0, help="repeat with other random numbers")
     options.add_argument("cores", nargs="*", default=[])
     given = options.parse_args()
     if given.circuit and given.vessel:
@@ -229,6 +232,7 @@ def main():
         operation = {"outlet_temperature": choices["operation"]["outlet_temperature"]}
         lithium = choices["fuel"]["lithium_6"] / (1 - load_spec()["salt"]["li7_atom_fraction"])
         picks = {n: picks[n] | {"enrichment": choices["fuel"]["enrichment"]} for n in names}
+    mark += f"_seed{given.seed}" if given.seed else ""
     if outside is not None:
         for name in names:
             made = made_with(name + mark)
@@ -237,7 +241,8 @@ def main():
                                  f"the design says {outside}: move it and its file in work/ first")
     os.environ["OMP_NUM_THREADS"] = str(THREADS)
     with ProcessPoolExecutor(TOGETHER) as pool:
-        jobs = {pool.submit(burn, n + mark, picks[n], purge=purge, outside=outside, operation=operation, lithium=lithium): n for n in names}
+        jobs = {pool.submit(burn, n + mark, picks[n], purge=purge, outside=outside, operation=operation, lithium=lithium,
+                            again=given.seed): n for n in names}
         for job in as_completed(jobs):
             name = jobs[job]
             if job.exception():

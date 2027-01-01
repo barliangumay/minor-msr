@@ -1,7 +1,7 @@
 """Is the fuel salt subcritical in the drain tank? Writes tank.toml. OpenMC, about a minute a case.
 
     PYTHONPATH=. python studies/minor_smr_integral/tank.py
-    PYTHONPATH=. python studies/minor_smr_integral/tank.py --burnt long_life_purge10_vessel3
+    PYTHONPATH=. python studies/minor_smr_integral/tank.py --burnt long_life_purge5_vessel3
 
 With --burnt the salt of every saved year of that burnup run (its file in minor_smr_burnup/work/)
 is taken instead, and tank_burnt.toml is written.

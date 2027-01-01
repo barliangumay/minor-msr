@@ -1,0 +1,219 @@
+# Written by purge.py. kg, m^3, 1/K, million USD; rate: % of the salt a year; H1 to H4: target met.
+
+[chance]
+"uranium_fed" = 12955
+"difference" = 10.15
+"keff_at_the_end" = 1.0565
+"total_coefficient_two_errors_up" = -1.0131e-05
+
+[price]
+"uranium_of_the_feed" = 13954
+"first_load" = 8.0144
+
+[rate."0"]
+"years" = 30
+"keff_at_the_end" = 1.0429
+"keff_error" = 0.0018232
+"keff_aim" = 1.0504
+"uranium_fed" = 19492
+"uranium_discarded" = 2661.3
+"salt_discarded" = 6.7422
+"salt_with_the_last_filling" = 31.685
+"lithium" = 7528.4
+"trifluorides" = 0.0043596
+"plutonium" = 347.33
+"power_peak" = 2.4095
+"salt_coefficient_two_errors_up" = 9.4771e-06
+"total_coefficient_two_errors_up" = -1.0205e-05
+"lithium_6_times_flux" = 1.2841e+38
+"H1" = false
+"H2" = true
+"H3" = true
+"H4" = false
+"allowed" = false
+"left" = false
+
+[rate."5"]
+"years" = 30
+"keff_at_the_end" = 1.0468
+"keff_error" = 0.00054
+"keff_aim" = 1.0504
+"uranium_fed" = 11998
+"uranium_discarded" = 6990.1
+"salt_discarded" = 41.564
+"salt_with_the_last_filling" = 66.507
+"lithium" = 15893
+"trifluorides" = 0.0020974
+"plutonium" = 105.58
+"power_peak" = 2.4214
+"salt_coefficient_two_errors_up" = -3.95e-06
+"total_coefficient_two_errors_up" = -2.679e-05
+"lithium_6_times_flux" = 1.386e+38
+"more_neutrons" = true
+"H1" = true
+"H2" = true
+"H3" = true
+"H4" = true
+"allowed" = true
+"left" = true
+
+[rate."7.5"]
+"years" = 30
+"keff_at_the_end" = 1.0525
+"keff_error" = 0.0018635
+"keff_aim" = 1.0504
+"uranium_fed" = 12406
+"uranium_discarded" = 8537.7
+"salt_discarded" = 60.413
+"salt_with_the_last_filling" = 85.356
+"lithium" = 20407
+"trifluorides" = 0.0015856
+"plutonium" = 73.402
+"power_peak" = 2.3601
+"salt_coefficient_two_errors_up" = 2.6901e-05
+"total_coefficient_two_errors_up" = -1.2362e-05
+"lithium_6_times_flux" = 1.4406e+38
+"H1" = true
+"H2" = true
+"H3" = true
+"H4" = true
+"allowed" = true
+"left" = false
+
+[rate."10"]
+"years" = 30
+"keff_at_the_end" = 1.0516
+"keff_error" = 0.0018837
+"keff_aim" = 1.0504
+"uranium_fed" = 12945
+"uranium_discarded" = 9764
+"salt_discarded" = 79.307
+"salt_with_the_last_filling" = 104.25
+"lithium" = 24931
+"trifluorides" = 0.0012553
+"plutonium" = 55.578
+"power_peak" = 2.4016
+"salt_coefficient_two_errors_up" = -8.13e-06
+"total_coefficient_two_errors_up" = -2.779e-05
+"lithium_6_times_flux" = 1.5062e+38
+"more_neutrons" = true
+"H1" = true
+"H2" = true
+"H3" = true
+"H4" = true
+"allowed" = true
+"left" = false
+
+[rate."15"]
+"years" = 30
+"keff_at_the_end" = 1.0514
+"keff_error" = 0.0017961
+"keff_aim" = 1.0504
+"uranium_fed" = 14054
+"uranium_discarded" = 11642
+"salt_discarded" = 117.1
+"salt_with_the_last_filling" = 142.05
+"lithium" = 33982
+"trifluorides" = 0.00086837
+"plutonium" = 36.722
+"power_peak" = 2.4701
+"salt_coefficient_two_errors_up" = 5.7218e-06
+"total_coefficient_two_errors_up" = 5.5814e-06
+"lithium_6_times_flux" = 1.6332e+38
+"H1" = true
+"H2" = true
+"H3" = false
+"H4" = true
+"allowed" = false
+"left" = false
+
+[rate."20"]
+"years" = 30
+"keff_at_the_end" = 1.0482
+"keff_error" = 0.0016327
+"keff_aim" = 1.0504
+"uranium_fed" = 15087
+"uranium_discarded" = 13102
+"salt_discarded" = 154.88
+"salt_with_the_last_filling" = 179.82
+"lithium" = 43026
+"trifluorides" = 0.0006565
+"plutonium" = 27.128
+"power_peak" = 2.4059
+"salt_coefficient_two_errors_up" = -2.7011e-06
+"total_coefficient_two_errors_up" = -1.0609e-05
+"lithium_6_times_flux" = 1.7684e+38
+"H1" = true
+"H2" = true
+"H3" = true
+"H4" = true
+"allowed" = true
+"left" = false
+
+[cost.ornl_1971]
+"lithium_per_kg" = 147.5
+"disposal_as_dear_as_uranium_per_m3" = 2.3787
+"without_disposal_0" = 281.12
+"without_disposal_5" = 177.78
+"without_disposal_7.5" = 184.13
+"without_disposal_10" = 192.32
+"without_disposal_15" = 209.14
+"without_disposal_20" = 224.89
+"with_disposal_0" = 297.16
+"with_disposal_5" = 276.65
+"with_disposal_7.5" = 327.84
+"with_disposal_10" = 380.97
+"with_disposal_15" = 487.69
+"with_disposal_20" = 593.29
+"same_cost_0_and_5_per_m3" = 2.9677
+"same_cost_5_and_7.5_per_m3" = -0.33728
+"same_cost_7.5_and_10_per_m3" = -0.43344
+"same_cost_10_and_15_per_m3" = -0.44489
+"same_cost_15_and_20_per_m3" = -0.41692
+
+[cost.berkeley_goal]
+"lithium_per_kg" = 614.8
+"disposal_as_dear_as_uranium_per_m3" = 2.3787
+"without_disposal_0" = 284.64
+"without_disposal_5" = 185.2
+"without_disposal_7.5" = 193.67
+"without_disposal_10" = 203.97
+"without_disposal_15" = 225.02
+"without_disposal_20" = 244.99
+"with_disposal_0" = 300.67
+"with_disposal_5" = 284.07
+"with_disposal_7.5" = 337.37
+"with_disposal_10" = 392.62
+"with_disposal_15" = 503.57
+"with_disposal_20" = 613.4
+"same_cost_0_and_5_per_m3" = 2.8555
+"same_cost_5_and_7.5_per_m3" = -0.44918
+"same_cost_7.5_and_10_per_m3" = -0.54534
+"same_cost_10_and_15_per_m3" = -0.55678
+"same_cost_15_and_20_per_m3" = -0.52882
+
+[cost.china_2010]
+"lithium_per_kg" = 20470
+"disposal_as_dear_as_uranium_per_m3" = 2.3787
+"without_disposal_0" = 434.11
+"without_disposal_5" = 500.77
+"without_disposal_7.5" = 598.85
+"without_disposal_10" = 698.98
+"without_disposal_15" = 899.73
+"without_disposal_20" = 1099.3
+"with_disposal_0" = 450.15
+"with_disposal_5" = 599.64
+"with_disposal_7.5" = 742.56
+"with_disposal_10" = 887.63
+"with_disposal_15" = 1178.3
+"with_disposal_20" = 1467.7
+"same_cost_0_and_5_per_m3" = -1.9141
+"same_cost_5_and_7.5_per_m3" = -5.2039
+"same_cost_7.5_and_10_per_m3" = -5.2996
+"same_cost_10_and_15_per_m3" = -5.311
+"same_cost_15_and_20_per_m3" = -5.2832
+
+[choice]
+"left" = [5]
+"cheaper_at_every_price" = [5]
+"rate" = 5

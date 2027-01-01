@@ -22,12 +22,13 @@ from minor.data.fission import ELECTRONVOLT
 from minor.data.salt import load_salt
 from minor.design.burnup import element, fuel_data, salt_volume
 from minor.design.drain import fluorine_stays
+from minor.design.integral import load_choices
 from minor.design.waste import canister
 
 HERE = Path(__file__).parent
-BURNUP = "long_life_purge10_vessel3"
+BURNUP = "long_life_purge5_vessel3"
 YEAR, AVOGADRO = 365.25 * 86400, 6.02214e23
-PURGE, WAIT, END = 0.1, 1.0, 30.0  # share a year; years in a tank; year of the last filling
+PURGE, WAIT, END = load_choices()["fuel"]["purge"], 1.0, 30.0  # share a year; years in a tank; year of the last filling
 WIDE, AIR, MIDDLE = 0.5, 313.15, 650.0  # m, K, K
 COVERS = (0.03, 0.04, 0.06, 0.1, 0.15, 0.2)  # m of mineral wool
 AGES = (0.0, 1, 2, 3, 5, 10, 20, 30, 50, 70, 100, 200, 300, 500, 1e3, 2e3, 5e3, 1e4, 2e4, 5e4, 1e5, 2e5, 5e5, 1e6)  # years

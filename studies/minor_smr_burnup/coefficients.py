@@ -20,9 +20,10 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 CASES = ("compact_purge20", "balanced_purge10", "long_life_purge10", "long_life_purge10_circuit",
-         "long_life_purge10_vessel2", "long_life_purge10_vessel3")
+         "long_life_purge10_vessel2", "long_life_purge5_vessel3", "long_life_purge10_vessel3")
+AT_EVERY_AGE = ("long_life_purge5_vessel3", "long_life_purge10_vessel3")
 PLAN = {5.5: (201, 202, 203), 16.5: (201, 202, 203, 204, 205, 206), 30: (201, 202, 203)}
-PLAN_NOW = PLAN | {0: (201, 202, 203), 1: (201, 202, 203)}  # the design of today, at every age
+PLAN_NOW = PLAN | {0: (201, 202, 203), 1: (201, 202, 203)}
 SIZE = {"particles": 15000, "batches": 90, "inactive": 30}
 TOGETHER, THREADS = 3, 3
 NAMES = ("salt_fraction", "diameter", "pitch", "enrichment")
@@ -55,16 +56,16 @@ def write(runs: list[dict]):
             if len(mine) < 2:
                 continue
             lines += ["\n[[case]]", f'core = "{case}"', f"year = {year}", f"seeds = {len(mine)}"]
-            for name in ("salt_coefficient", "total_coefficient"):
+            for name in ("salt_coefficient", "total_coefficient", *(("cold_keff",) if all("cold_keff" in r for r in mine) else ())):
                 values = [r[name] for r in mine]
                 error = sum(r[f"{name}_sigma"] ** 2 for r in mine) ** 0.5 / len(mine)
                 spread = statistics.stdev(values) / len(values) ** 0.5
-                lines += [f"{name} = [{statistics.fmean(values):.4g}, {error:.2g}]",
+                lines += [f"{name} = [{statistics.fmean(values):.{5 if name == 'cold_keff' else 4}g}, {error:.2g}]",
                           f"{name}_spread = {spread:.2g}"]
     for run in runs:
         lines += ["\n[[run]]", f'core = "{run["core"]}"', f"year = {run['year']}",
                   f"seed = {run['seed']}",
-                  *(f"{n} = {v:.4g}" for n, v in run.items() if "coefficient" in n)]
+                  *(f"{n} = {v:.{6 if 'keff' in n else 4}g}" for n, v in run.items() if "coefficient" in n or "keff" in n)]
     (HERE / "coefficients.toml").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -78,7 +79,7 @@ def main():
     wanted = [(float(y), int(s)) for y, s in (a.split(":") for a in given)] or [
         (year, seed) for year, seeds in PLAN_NOW.items() for seed in seeds]
     given = len(sys.argv) > 2
-    jobs = [(c, y, s) for y, s in wanted for c in cases if (c, y, s) not in done and (given or c == CASES[-1] or y in PLAN)]
+    jobs = [(c, y, s) for y, s in wanted for c in cases if (c, y, s) not in done and (given or c in AT_EVERY_AGE or y in PLAN)]
     with ProcessPoolExecutor(TOGETHER) as pool:
         for (case, year, seed), row in zip(jobs, pool.map(one, *zip(*jobs, strict=True)) if jobs
                                            else [], strict=True):

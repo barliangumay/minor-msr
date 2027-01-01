@@ -7,6 +7,7 @@ fuel. `boron`: with all of its boron; `sodium`: the NaF alone stays and thins th
 `void`: no coolant, but 1 % of the fuel volume is gas. Finished cases are kept.
 """
 
+import os
 import pickle
 import sys
 import tempfile
@@ -16,9 +17,9 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 HERE = Path(__file__).parent
-BURNUP = "long_life_purge10_vessel3"
+BURNUP = "long_life_purge5_vessel3"
 OUT = HERE / "leak_keff.toml"
-WORKERS, THREADS = 3, 3
+WORKERS, THREADS = int(os.environ.get("WORKERS", "3")), int(os.environ.get("THREADS", "3"))
 WARM = 900.0
 NAF_VOLUME = 21.5e-6  # m^3/mol in the melt: 42.0 g over 1.95 g/cm^3
 B10 = 0.199

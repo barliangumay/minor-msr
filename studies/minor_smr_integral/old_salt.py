@@ -24,7 +24,7 @@ from minor.design.integral_plant import block, integral_plant, integral_thermal 
 
 HERE = Path(__file__).parent
 COARSE = sys.argv[1:] == ["coarse"]
-BURNUP = "long_life_purge10_vessel3"
+BURNUP = "long_life_purge5_vessel3"
 AGES = (0, 1, 5.5, 16.5, 30)
 STEP, LAST = 0.5, 600.0  # s
 FALL, LEFT = 30.0, 0.05  # s for the steam to fall, and what is left of it

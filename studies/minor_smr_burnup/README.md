@@ -25,7 +25,7 @@ The salt coefficient, the fast feedback, falls to about a third of its fresh val
 
 The table assumes 2.43 m³ of salt outside core and plenums. The files with `circuit` in their names use 4.09 m³, the first round of the sized circuit. With it the long-life core with 10 % purge needs 424 kg of uranium a year and still runs for 30 years; with feed only it ends with keff 0.021 below its aim. The third round, with the pipes of the layout, holds 4.88 m³ and was burnt again (files `*_circuit3.toml`, `--circuit --tag 3`): with 10 % purge the long-life core is critical for 30 years on 427 kg of uranium a year and ends 25 pcm above its aim (346 pcm rms over the steps); the uranium in the salt goes from 2342 to 3139 kg. With feed only it ends with keff 0.010 below its aim. The gap between the two feed-only rounds (0.021 and 0.010) is mostly the noise of one run at the last step. The one-vessel layout holds 5.09 m³ (`long_life_purge10_vessel.toml`, `--vessel`): 428 kg a year, 272 pcm above the aim after 30 years. With the gap at the wall as downcomer it holds 5.92 m³, at an outlet of 939.8 K (`long_life_purge10_vessel2.toml`, `--vessel --tag 2`): 430 kg a year, 81 pcm above the aim. `run.py --circuit` refuses to continue a file made with another volume.
 
-The design in use has one vessel with 6.43 m³ of salt outside the core and lithium with 0.001 % lithium-6. Its run is `long_life_purge10_vessel3.toml`: 126 kg of uranium-235 at the start, 431 kg of uranium a year, critical for all 30 years (paper 8, section 3.5).
+The design in use has one vessel with 6.43 m³ of salt outside the core and lithium with 0.001 % lithium-6. Its run is `long_life_purge5_vessel3.toml`, with 5 % of the salt replaced a year: 126 kg of uranium-235 at the start, 400 kg of uranium a year, critical for all 30 years. `purge.py` compares it with five other rates (paper 8, section 3.6).
 
 ## Files
 
@@ -33,6 +33,7 @@ The design in use has one vessel with 6.43 m³ of salt outside the core and lith
 |---|---|---|---|
 | `cores.py` | `cores.toml` | search of `../minor_smr_optimisation` again, with a margin on graphite temperature | a minute |
 | `run.py [--purge 0.1] [--circuit \| --vessel] [--tag 3] [core ...]` | one file per core and purge | 30 years in 17 steps, one OpenMC run each; `--circuit` takes the salt outside the core from the design file (files `*_circuit.toml`) | hours |
+| `purge.py` | `purge.toml` | six purge rates of the design in use compared by uranium, discarded salt, limits and cost; needs their runs and one with `--seed 1` | a second |
 | `worth.py compact 2.2` | `worth.toml` | keff in OpenMC after feed is added at once | minutes |
 | `check.py` | `check.toml` | first 2.2 years of the compact core with OpenMC's own depletion | about an hour |
 | `stop.py` | `stop.toml` | how long feed alone still holds keff after the last run | a minute |
@@ -47,4 +48,4 @@ OpenMC 0.16.0 can lose the feed to rounding. `check.py` therefore brings its own
 
 ## Not in it
 
-Other purge rates, transients, afterheat, xenon in the graphite, changed properties of the burnt salt, storage of the discarded salt, safeguards, cost.
+Purge rates between 0 and 5 %, transients, afterheat, xenon in the graphite, changed properties of the burnt salt, storage of the discarded salt, safeguards, cost.

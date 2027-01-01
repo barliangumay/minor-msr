@@ -1,0 +1,27 @@
+# Written by third_round.py. K, kg, 1/K; I1 to I5: target met.
+burnup = "long_life_purge10_vessel3"
+salt_outside = 6.4335
+keff_end = 1.0516
+keff_end_sigma = 0.00188372
+keff_aim = 1.0504
+keff_least = 1.04658
+graphite_mean = 1009.01
+graphite_worst_year = 1012.31
+graphite_limit = 1023.15
+tank_keff_and_3_sigma = 0.7951
+coefficient_years = [0, 1, 5.5, 16.5, 30]
+coefficients = [-0.0001006, -4.461e-05, -3.75e-05, -3.613e-05, -3.499e-05]
+coefficient_sigmas = [3.6e-06, 3.6e-06, 3.3e-06, 2.4e-06, 3.6e-06]
+sigmas_below_zero = [27.94, 12.39, 11.36, 15.05, 9.72]
+coefficients_of_the_run = [-8.78693e-05, -2.57765e-05, -2.88732e-05, -3.57612e-05, -4.47145e-05]
+sigmas_of_the_run = [8.04, 2.49, 2.75, 3.21, 4.72]
+coefficient_mean = -4.75336e-05
+coefficient_mean_sigma = 1.41859e-06
+uranium_fed = 12944.9
+uranium_fed_before = 12894.4
+uranium_ratio = 1.00392
+I1 = true
+I2 = true
+I3 = true
+I4 = true
+I5 = true
