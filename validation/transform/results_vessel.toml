@@ -1,0 +1,359 @@
+# Written by vessel.py. K, MW, s, kg/s; the loss of delayed neutrons and the rods as a fraction.
+
+[l1.steady]
+flow = 1374.71
+core_inlet = 842.022
+core_outlet = 938.784
+hottest_coolant = 866.378
+coldest_coolant = 708.469
+
+[l1.fuel_pumps_stop]
+highest_fuel = 1009.94
+highest_graphite = 1008.09
+lowest_fuel = 748.782
+lowest_coolant = 708.453
+final_power = 0.192259
+
+[l1.fuel_pumps_stop_rods]
+highest_fuel = 985.019
+highest_graphite = 965.937
+lowest_fuel = 747.521
+lowest_coolant = 708.453
+final_power = 0.000491491
+
+[l1.steam_lost_rods]
+highest_fuel = 939.77
+highest_graphite = 943.784
+lowest_fuel = 839.434
+lowest_coolant = 708.469
+final_power = 0.000568358
+
+[base.steady]
+flow = 1360.32
+coolant_flow = 1141.97
+core_inlet = 845.699
+core_outlet = 942.627
+hottest_coolant = 869.767
+coldest_coolant = 711.218
+hottest_graphite = 947.57
+loss = 0.00103351
+decay_power = 17.3879
+rods = 0.00103351
+power_drift = 0.000680184
+
+[base.fuel_pumps_stop]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 1015.55
+at = 600
+highest_power = 277.62
+highest_graphite = 1011.45
+lowest_fuel = 752.867
+lowest_coolant = 710.895
+final_power = 0.23702
+final_flow = 44.5936
+final_core_inlet = 800.719
+final_core_outlet = 1010.35
+
+[base.fuel_pumps_stop_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 988.972
+at = 32.5
+highest_power = 277.62
+highest_graphite = 969.255
+lowest_fuel = 751.353
+lowest_coolant = 710.895
+final_power = 0.000501944
+final_flow = 36.4905
+final_core_inlet = 799.394
+final_core_outlet = 969.542
+
+[base.steam_lost_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 943.376
+at = 12.5
+highest_power = 273
+highest_graphite = 947.581
+lowest_fuel = 842.169
+lowest_coolant = 711.216
+final_power = 0.000572225
+final_flow = 1361.43
+final_core_inlet = 907.962
+final_core_outlet = 907.776
+
+[fine.steady]
+flow = 1358.52
+coolant_flow = 1142.1
+core_inlet = 839.774
+core_outlet = 938.13
+hottest_coolant = 868.084
+coldest_coolant = 709.513
+hottest_graphite = 942.649
+loss = 0.00102624
+decay_power = 17.3879
+rods = 0.00102624
+power_drift = 0.000399077
+
+[fine.fuel_pumps_stop]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 1010.04
+at = 600
+highest_power = 277.422
+highest_graphite = 1007.07
+lowest_fuel = 750.279
+lowest_coolant = 709.222
+final_power = 0.213429
+final_flow = 43.8565
+final_core_inlet = 789.04
+final_core_outlet = 1005.6
+
+[fine.fuel_pumps_stop_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 983.811
+at = 32.5
+highest_power = 277.422
+highest_graphite = 964.985
+lowest_fuel = 748.902
+lowest_coolant = 709.222
+final_power = 0.000495099
+final_flow = 35.6977
+final_core_inlet = 784.6
+final_core_outlet = 965.503
+
+[fine.steam_lost_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 938.879
+at = 11.5
+highest_power = 273
+highest_graphite = 942.655
+lowest_fuel = 837.518
+lowest_coolant = 709.51
+final_power = 0.00057031
+final_flow = 1359.58
+final_core_inlet = 902.959
+final_core_outlet = 902.767
+
+[finer.steady]
+flow = 1357.91
+coolant_flow = 1142.15
+core_inlet = 837.837
+core_outlet = 936.628
+hottest_coolant = 867.52
+coldest_coolant = 708.942
+hottest_graphite = 941.005
+loss = 0.0010235
+decay_power = 17.388
+rods = 0.0010235
+power_drift = 0.000279993
+
+[finer.fuel_pumps_stop]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 1008.13
+at = 600
+highest_power = 277.348
+highest_graphite = 1005.63
+lowest_fuel = 749.401
+lowest_coolant = 708.664
+final_power = 0.206237
+final_flow = 43.5905
+final_core_inlet = 785.792
+final_core_outlet = 1003.95
+
+[finer.fuel_pumps_stop_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 982.019
+at = 32.5
+highest_power = 277.348
+highest_graphite = 963.532
+lowest_fuel = 748.049
+lowest_coolant = 708.664
+final_power = 0.000493013
+final_flow = 35.429
+final_core_inlet = 779.423
+final_core_outlet = 964.127
+
+[finer.steam_lost_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 937.377
+at = 11.5
+highest_power = 273
+highest_graphite = 941.009
+lowest_fuel = 835.964
+lowest_coolant = 708.939
+final_power = 0.000570027
+final_flow = 1358.94
+final_core_inlet = 901.288
+final_core_outlet = 901.095
+
+[l1_base.steady]
+flow = 1362.12
+coolant_flow = 1142
+core_inlet = 851.073
+core_outlet = 947.859
+hottest_coolant = 869.727
+coldest_coolant = 711.207
+hottest_graphite = 952.786
+loss = 0.00103489
+decay_power = 17.3879
+rods = 0.00103489
+power_drift = 0.000867434
+
+[l1_base.fuel_pumps_stop]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 1021.08
+at = 600
+highest_power = 277.675
+highest_graphite = 1016.67
+lowest_fuel = 755.216
+lowest_coolant = 710.915
+final_power = 0.266021
+final_flow = 45.5222
+final_core_inlet = 803.288
+final_core_outlet = 1015.84
+
+[l1_base.fuel_pumps_stop_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 994.327
+at = 32.5
+highest_power = 277.675
+highest_graphite = 974.318
+lowest_fuel = 753.779
+lowest_coolant = 710.915
+final_power = 0.000500614
+final_flow = 37.3266
+final_core_inlet = 800.117
+final_core_outlet = 974.526
+
+[l1_base.steam_lost_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 948.608
+at = 13
+highest_power = 273
+highest_graphite = 952.801
+lowest_fuel = 847.548
+lowest_coolant = 711.206
+final_power = 0.000572987
+final_flow = 1363.04
+final_core_inlet = 912.41
+final_core_outlet = 912.223
+
+[l1_fine.steady]
+flow = 1360.43
+coolant_flow = 1142.13
+core_inlet = 845.323
+core_outlet = 943.527
+hottest_coolant = 868.043
+coldest_coolant = 709.502
+hottest_graphite = 948.03
+loss = 0.0010277
+decay_power = 17.3879
+rods = 0.0010277
+power_drift = 0.000593423
+
+[l1_fine.fuel_pumps_stop]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 1015.84
+at = 600
+highest_power = 277.478
+highest_graphite = 1012.54
+lowest_fuel = 752.707
+lowest_coolant = 709.241
+final_power = 0.237716
+final_flow = 44.875
+final_core_inlet = 792.532
+final_core_outlet = 1011.37
+
+[l1_fine.fuel_pumps_stop_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 989.335
+at = 32.5
+highest_power = 277.478
+highest_graphite = 970.259
+lowest_fuel = 751.408
+lowest_coolant = 709.241
+final_power = 0.000492732
+final_flow = 36.5933
+final_core_inlet = 786.109
+final_core_outlet = 970.701
+
+[l1_fine.steam_lost_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 944.276
+at = 12.5
+highest_power = 273
+highest_graphite = 948.039
+lowest_fuel = 843.071
+lowest_coolant = 709.5
+final_power = 0.000572205
+final_flow = 1361.28
+final_core_inlet = 907.55
+final_core_outlet = 907.358
+
+[l1_finer.steady]
+flow = 1359.85
+coolant_flow = 1142.18
+core_inlet = 843.447
+core_outlet = 942.082
+hottest_coolant = 867.478
+coldest_coolant = 708.931
+hottest_graphite = 946.441
+loss = 0.00102498
+decay_power = 17.388
+rods = 0.00102498
+power_drift = 0.000504174
+
+[l1_finer.fuel_pumps_stop]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 1014.02
+at = 600
+highest_power = 277.405
+highest_graphite = 1011.13
+lowest_fuel = 751.855
+lowest_coolant = 708.68
+final_power = 0.229034
+final_flow = 44.6396
+final_core_inlet = 789.702
+final_core_outlet = 1009.81
+
+[l1_finer.fuel_pumps_stop_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 987.618
+at = 32.5
+highest_power = 277.405
+highest_graphite = 968.884
+lowest_fuel = 750.585
+lowest_coolant = 708.68
+final_power = 0.000490164
+final_flow = 36.3454
+final_core_inlet = 781.461
+final_core_outlet = 969.403
+
+[l1_finer.steam_lost_rods]
+fuel_freezes_at = inf
+coolant_freezes_at = inf
+highest_fuel = 942.831
+at = 12.5
+highest_power = 273
+highest_graphite = 946.449
+lowest_fuel = 841.577
+lowest_coolant = 708.928
+final_power = 0.000567419
+final_flow = 1360.68
+final_core_inlet = 905.926
+final_core_outlet = 905.733

@@ -46,7 +46,7 @@ CASES = {
     "fuel_pumps_stop_rods": {"pumps_off": 1.0, "sink_left": old_salt.LEFT, "cut_at": old_salt.CUTBACK, "rods": old_salt.RODS},
     "steam_lost_rods": {"sink_left": 0.0, "rods": old_salt.RODS},
 }
-MODELS = {"base": {}, "fine": {"refine": 2.0}, "l1_base": {"laws": "l1"}, "l1_fine": {"laws": "l1", "refine": 2.0}}
+MODELS = {"base": {}, "fine": {"refine": 2.0}, "finer": {"refine": 3.0}, "l1_base": {"laws": "l1"}, "l1_fine": {"laws": "l1", "refine": 2.0}, "l1_finer": {"laws": "l1", "refine": 3.0}}
 
 
 def text_of(refine: float = 1.0, **options) -> str:

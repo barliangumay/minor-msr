@@ -11,7 +11,7 @@ PYTHONPATH=. uv run python validation/transform/smr.py             # MINOR-SMR, 
 PYTHONPATH=. uv run python validation/transform/closures.py        # laws of TRANSFORM put into L1, two friction runs, a minute
 MEMORY=5g WORKERS=1 PYTHONPATH=. uv run python validation/transform/smr.py l1_base l1_fine l1_finest   # laws of L1 in TRANSFORM
 MEMORY=4g PYTHONPATH=. uv run python validation/transform/msre.py both_loops_l1 both_loops_l1_fine
-MEMORY=4g WORKERS=1 PYTHONPATH=. uv run python validation/transform/vessel.py   # MINOR-SMR in one vessel, five models
+MEMORY=4g WORKERS=1 PYTHONPATH=. uv run python validation/transform/vessel.py   # MINOR-SMR in one vessel, six models, three quarters of an hour
 ```
 
 Names of cases after the script run only those. `WORKERS` is the number of models at a time and `MEMORY` the limit of each. With twice the cells (`*_fine`) a model needs `MEMORY=4g`, with three times (`finest`) `MEMORY=5g`; run these with `WORKERS=1`.
@@ -25,7 +25,7 @@ Names of cases after the script run only those. `WORKERS` is the number of model
 | `results_vessel.toml` | the one-vessel plant with salt of 30 years: at rest and in three events |
 | `results_closures.toml` | L1 with heat transfer laws of TRANSFORM, and with its friction changed |
 
-The results are discussed in paper 6, section 3.3 and the method in chapter 22 of the manual. The margins were fixed in the plan before the first result.
+The results are discussed in paper 6, section 3.3, those of the vessel in paper 8, section 3.5.7, and the method in chapter 22 of the manual. The margins were fixed in the plan before the first result.
 
 ## What to know before changing the adapter
 
