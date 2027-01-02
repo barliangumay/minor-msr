@@ -175,10 +175,17 @@ def test_parts_do_not_run_into_each_other(found):
     assert pitch > 1.5 * s["tank_tube"]
 
 
+BARE_VESSEL = {"head_depth_share": 0.25, "head_wall": 0.0, "lagging_head": 1.0, "lagging_wall": 1.0}
+
+
 def test_the_study_of_the_coolers_holds_for_the_present_design():
     text = (Path(__file__).parent.parent / "studies/minor_smr_integral/coolers.toml").read_text(encoding="utf-8")
     cases = {(c["working"], c["side"]): c for c in tomllib.loads(text)["case"]}
     found, now = build(), cases[3, "air"]
+    assert found["loss"]["peak"] < found["checks"]["graphite_without_power"][1]
+    bare = load_choices()  # the study was made before the vessel got its lagging and the deeper head
+    bare["vessel"] |= BARE_VESSEL
+    found = work_out(bare)
     # the guard vessel has come closer since, and is a little smaller
     assert found["loss"]["peak"] == pytest.approx(now["graphite_peak"], abs=2)
     # the groove brings 2 % more salt into the tank
@@ -227,12 +234,13 @@ def test_the_design_review_led_to_the_design():
     found, chosen = build(), review["layout"]["combined"]
     assert not review["layout"]["design"]["R1"] and not review["layout"]["design"]["failed"]
     before = load_choices()  # with the pipes and the gap that the second round replaced
-    before["vessel"] |= {"standoff": 0.00635, "downcomer": 0, "head_wall": 0.0}
+    before["vessel"] |= {"standoff": 0.00635, "downcomer": 0} | BARE_VESSEL
     before["guard"]["gap"] = 0.15
     before["air"]["stacks"] = 3
     before["internals"] |= {"groove_depth": 0.0, "mouth_loss": 0.0}
     three = load_choices()
     three["air"]["stacks"] = 3
+    three["vessel"] |= BARE_VESSEL
     assert chosen["salt_outside"] == pytest.approx(work_out(before)["outside"], rel=1e-3)
     assert chosen["gas_cold"] == pytest.approx(work_out(three)["air"]["inlet"], abs=0.5)
     assert all(chosen[target] for target in ("R1", "R2", "R3", "R4", "R7"))

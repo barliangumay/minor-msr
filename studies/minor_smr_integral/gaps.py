@@ -51,7 +51,7 @@ def main():
     result = {"rods": rods(far["rods"], limits)}
 
     # vessel wall: heated inside by radiation and by the salt, cooled outside; the heat made in it is taken as if at the inside
-    wall, area = size["wall"], module["air"]["heat"] / (2 * math.pi * size["outer"] * 2 * size["end"] + math.pi * size["outer"] ** 2)
+    wall, area = size["wall"], module["air"]["flux"]
     heat = far["outside"]["vessel_heat_mean_W_cm3"] * 1e6
     def stress(rise):
         return EXPANSION * YOUNG * rise / 2 / (1 - POISSON)

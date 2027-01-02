@@ -1,0 +1,11 @@
+# Written by studies/minor_smr_integral/week.py, cells half as wide. One of two coolant loops works; fault: one gas cooler lost and 10 % more decay heat too. K, s.
+
+[plain]
+peak = 966.56
+peak_time = 24882
+wall_peak = 875.57
+
+[fault]
+peak = 978.72
+peak_time = 24876
+wall_peak = 886.33

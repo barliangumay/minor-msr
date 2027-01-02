@@ -5,8 +5,8 @@ salt_lowest = 837.41
 salt_highest = 872.03
 steepest_K_per_s = 0.0919
 limit = 2.782e+08
-stress = 1.241e+08
-range = 4.804e+07
+stress = 1.255e+08
+range = 4.891e+07
 at = 616
 
 [per_cent_a_minute_10]
@@ -14,6 +14,6 @@ salt_lowest = 836.61
 salt_highest = 874.09
 steepest_K_per_s = 0.181
 limit = 2.747e+08
-stress = 1.314e+08
-range = 6.485e+07
+stress = 1.331e+08
+range = 6.559e+07
 at = 322

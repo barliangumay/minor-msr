@@ -14,6 +14,7 @@ import argparse  # noqa: E402
 import copy  # noqa: E402
 import math  # noqa: E402
 import sys  # noqa: E402
+import tomllib  # noqa: E402
 import warnings  # noqa: E402
 from concurrent.futures import ProcessPoolExecutor  # noqa: E402
 from dataclasses import replace  # noqa: E402
@@ -72,7 +73,7 @@ def quick(values) -> tuple[float, dict[str, float]]:
     choices = with_values(values)
     full = integral.cool_down, integral.without_power
     integral.cool_down = lambda *a, **k: {"peak": 0.0}
-    integral.without_power = lambda *a, **k: {"peak": 0.0}
+    integral.without_power = lambda *a, **k: {"peak": 0.0, "wall_peak": 0.0}
     try:
         built = integral.work_out(choices)
         checks = built["checks"] | fits(built, choices)
@@ -188,6 +189,11 @@ def spread() -> list[str]:
     with ProcessPoolExecutor(WORKERS) as pool:
         rows = list(pool.map(one, draws))
     plain = decided.limits()
+    week = tomllib.loads((HERE / "week.toml").read_text(encoding="utf-8"))  # same draws, model in cells, run before this
+    for case, end in (("draws_one_loop", ""), ("draws_fault", "_one_cooler_lost")):
+        for part in ("graphite", "wall"):
+            for row, value in zip(rows, week[case][part], strict=True):
+                row[f"{part}_without_power{end}"] = (value, plain[f"{part}_without_power{end}"][1])
     columns = np.array([[d[n] - 1 for n in RANGE] for d in draws])
     lines = ["# Written by freeze.py --spread. Share of the limit that is used: the plain layout, the median and the worst of 59 draws; which input moves it most.",
              "[range]", *(f"{n} = {r}" for n, r in RANGE.items())]

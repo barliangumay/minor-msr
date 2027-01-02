@@ -1,0 +1,5101 @@
+# Written by vessel_joints.py. Pa, m, share of the limit (used). r, z: place, z over the middle of the core. Damage with a tenth of the life.
+
+[depth_25.vessel.load.flange]
+mean = 1.2347e+07
+mean_used = 0.56051
+with_bending = 2.3556e+07
+with_bending_used = 0.74452
+r = 2.8414
+z = 7.5588
+
+[depth_25.vessel.load.head]
+mean = 5.3077e+07
+mean_used = 2.4253
+with_bending = 1.0294e+08
+with_bending_used = 3.1214
+r = 2.7494
+z = -3.1815
+
+[depth_25.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.93892
+with_bending = 2.0713e+07
+with_bending_used = 0.63283
+r = 2.8414
+z = 2.405
+
+[depth_25.vessel.load.wall]
+mean = 2.0718e+07
+mean_used = 0.94948
+with_bending = 2.1289e+07
+with_bending_used = 0.65044
+r = 2.8414
+z = -1.7249
+
+[depth_25.vessel.faults.flange]
+mean = 3.1465e+07
+mean_used = 1.345
+with_bending = 6.3098e+07
+with_bending_used = 1.7494
+r = 2.8414
+z = 7.5588
+
+[depth_25.vessel.faults.head]
+mean = 6.6726e+07
+mean_used = 2.6745
+with_bending = 1.2938e+08
+with_bending_used = 3.4412
+r = 2.7494
+z = -3.1815
+
+[depth_25.vessel.faults.salt_ends]
+mean = 2.9886e+07
+mean_used = 1.2781
+with_bending = 3.6357e+07
+with_bending_used = 1.0196
+r = 2.8414
+z = 3.28
+
+[depth_25.vessel.faults.wall]
+mean = 3.0114e+07
+mean_used = 1.2878
+with_bending = 3.1457e+07
+with_bending_used = 0.89683
+r = 2.8414
+z = 6.5787
+
+[depth_25.vessel.faults_900_K.flange]
+mean = 9.22e+07
+mean_used = 0.59009
+with_bending = 1.6235e+08
+with_bending_used = 0.95457
+r = 2.8429
+z = 8.0873
+
+[depth_25.vessel.faults_900_K.head]
+mean = 6.6726e+07
+mean_used = 1.1457
+with_bending = 1.2938e+08
+with_bending_used = 1.4739
+r = 2.7494
+z = -3.1815
+
+[depth_25.vessel.faults_900_K.salt_ends]
+mean = 2.9886e+07
+mean_used = 0.5486
+with_bending = 3.6357e+07
+with_bending_used = 0.43746
+r = 2.8414
+z = 3.28
+
+[depth_25.vessel.faults_900_K.wall]
+mean = 3.0114e+07
+mean_used = 0.55278
+with_bending = 3.1457e+07
+with_bending_used = 0.38496
+r = 2.8414
+z = 6.5787
+
+[depth_25.vessel.range.stop.flange]
+range = 1.0657e+08
+used = 0.28622
+r = 2.8414
+z = 7.7255
+
+[depth_25.vessel.range.stop.head]
+range = 1.4646e+08
+used = 0.42743
+r = 0.050479
+z = -3.7404
+
+[depth_25.vessel.range.stop.salt_ends]
+range = 1.5475e+08
+used = 0.45099
+r = 2.8414
+z = 2.955
+
+[depth_25.vessel.range.stop.wall]
+range = 1.0325e+08
+used = 0.30149
+r = 2.8414
+z = 1.7883
+
+[depth_25.vessel.range.all_pumps_fast_coast.flange]
+range = 1.0657e+08
+used = 0.28622
+r = 2.8414
+z = 7.7255
+
+[depth_25.vessel.range.all_pumps_fast_coast.head]
+range = 2.0021e+08
+used = 0.58928
+r = 2.681
+z = -3.2405
+
+[depth_25.vessel.range.all_pumps_fast_coast.salt_ends]
+range = 2.1298e+08
+used = 0.62721
+r = 2.8414
+z = 2.855
+
+[depth_25.vessel.range.all_pumps_fast_coast.wall]
+range = 1.7981e+08
+used = 0.52962
+r = 2.8414
+z = 1.7883
+
+[depth_25.vessel.range.steam_lost_rods_30_s.flange]
+range = 1.0657e+08
+used = 0.28622
+r = 2.8414
+z = 7.7255
+
+[depth_25.vessel.range.steam_lost_rods_30_s.head]
+range = 2.4163e+08
+used = 0.83969
+r = 0.050479
+z = -3.7404
+
+[depth_25.vessel.range.steam_lost_rods_30_s.salt_ends]
+range = 2.7074e+08
+used = 0.94127
+r = 2.8414
+z = 2.93
+
+[depth_25.vessel.range.steam_lost_rods_30_s.wall]
+range = 1.9983e+08
+used = 0.6914
+r = 2.8414
+z = 1.7883
+
+[depth_25.vessel.range.coolant_lost_rods_30_s.flange]
+range = 1.0657e+08
+used = 0.28622
+r = 2.8414
+z = 7.7255
+
+[depth_25.vessel.range.coolant_lost_rods_30_s.head]
+range = 2.3225e+08
+used = 0.79425
+r = 0.050479
+z = -3.7404
+
+[depth_25.vessel.range.coolant_lost_rods_30_s.salt_ends]
+range = 2.6807e+08
+used = 0.91975
+r = 2.8414
+z = 2.93
+
+[depth_25.vessel.range.coolant_lost_rods_30_s.wall]
+range = 2.0375e+08
+used = 0.70153
+r = 2.8414
+z = 1.7883
+
+[depth_25.vessel.range.any_two.flange]
+range = 1.0657e+08
+used = 0.28622
+r = 2.8414
+z = 7.7255
+
+[depth_25.vessel.range.any_two.head]
+range = 3.0049e+08
+used = 1.0551
+r = 2.681
+z = -3.2405
+
+[depth_25.vessel.range.any_two.salt_ends]
+range = 3.255e+08
+used = 1.1336
+r = 2.8414
+z = 2.88
+
+[depth_25.vessel.range.any_two.wall]
+range = 2.7167e+08
+used = 0.95572
+r = 2.8414
+z = 1.7883
+
+[depth_25.vessel.years.flange]
+creep_mean = 3.6497e-08
+creep_most = 3.1214e-07
+damage = 0.00016079
+r = 2.8414
+z = 7.6922
+steps = 23
+
+[depth_25.vessel.years.head]
+creep_mean = 0.0003107
+creep_most = 0.0028201
+damage = 3.4127
+r = 2.1647
+z = -3.4772
+steps = 23
+
+[depth_25.vessel.years.salt_ends]
+creep_mean = 0.0011026
+creep_most = 0.010535
+damage = 32.825
+r = 2.8414
+z = 2.98
+steps = 23
+
+[depth_25.vessel.years.wall]
+creep_mean = 6.6435e-06
+creep_most = 0.00034472
+damage = 0.13407
+r = 2.8414
+z = -0.82615
+steps = 23
+
+[depth_25.vessel.hot_event.flange]
+creep_mean = 0.00018806
+creep_most = 0.00074236
+damage = 2.3906
+r = 2.8414
+z = 7.6922
+steps = 169
+
+[depth_25.vessel.hot_event.head]
+creep_mean = 0.00024535
+creep_most = 0.0014546
+damage = 10.957
+r = 0.050479
+z = -3.7404
+steps = 169
+
+[depth_25.vessel.hot_event.salt_ends]
+creep_mean = 8.1764e-05
+creep_most = 0.00084967
+damage = 3.086
+r = 2.8414
+z = 2.13
+steps = 169
+
+[depth_25.vessel.hot_event.wall]
+creep_mean = 7.0875e-05
+creep_most = 0.00082632
+damage = 2.9429
+r = 2.8414
+z = 1.7883
+steps = 169
+
+[depth_25.vessel.event_900_K.flange]
+creep_mean = 5.2216e-06
+creep_most = 4.0296e-05
+damage = 0.072294
+r = 2.8414
+z = 7.6922
+steps = 31
+
+[depth_25.vessel.event_900_K.head]
+creep_mean = 1.4209e-05
+creep_most = 0.00020367
+damage = 0.85574
+r = 0.050479
+z = -3.7404
+steps = 31
+
+[depth_25.vessel.event_900_K.salt_ends]
+creep_mean = 2.4196e-06
+creep_most = 4.561e-05
+damage = 0.081584
+r = 2.8414
+z = 2.13
+steps = 31
+
+[depth_25.vessel.event_900_K.wall]
+creep_mean = 2.1268e-06
+creep_most = 4.3e-05
+damage = 0.074718
+r = 2.8414
+z = 1.7883
+steps = 31
+
+[depth_25.vessel.event_930_K.flange]
+creep_mean = 3.6574e-05
+creep_most = 0.00021898
+damage = 0.53618
+r = 2.8414
+z = 7.6922
+steps = 73
+
+[depth_25.vessel.event_930_K.head]
+creep_mean = 6.6216e-05
+creep_most = 0.00065749
+damage = 3.2962
+r = 0.050479
+z = -3.7404
+steps = 73
+
+[depth_25.vessel.event_930_K.salt_ends]
+creep_mean = 1.8608e-05
+creep_most = 0.0002655
+damage = 0.66287
+r = 2.8414
+z = 2.13
+steps = 73
+
+[depth_25.vessel.event_930_K.wall]
+creep_mean = 1.6697e-05
+creep_most = 0.00025482
+damage = 0.62208
+r = 2.8414
+z = 1.7883
+steps = 73
+
+[depth_25.opening.load.line]
+mean = 6.6211e+06
+mean_used = 0.21519
+with_bending = 9.0191e+06
+with_bending_used = 0.28842
+r = 0.0815
+z = -11.379
+
+[depth_25.opening.load.opening]
+mean = 2.9225e+07
+mean_used = 0.93055
+with_bending = 5.3084e+07
+with_bending_used = 1.6902
+r = 0.10375
+z = -11.305
+
+[depth_25.opening.faults.line]
+mean = 8.3588e+06
+mean_used = 0.23831
+with_bending = 1.1386e+07
+with_bending_used = 0.3194
+r = 0.0815
+z = -11.379
+
+[depth_25.opening.faults.opening]
+mean = 3.6895e+07
+mean_used = 1.0305
+with_bending = 6.7015e+07
+with_bending_used = 1.8718
+r = 0.10375
+z = -11.305
+
+[depth_25.opening.faults_900_K.line]
+mean = 8.3588e+06
+mean_used = 0.10229
+with_bending = 1.1386e+07
+with_bending_used = 0.13703
+r = 0.0815
+z = -11.379
+
+[depth_25.opening.faults_900_K.opening]
+mean = 3.6895e+07
+mean_used = 0.44204
+with_bending = 6.7015e+07
+with_bending_used = 0.80292
+r = 0.10375
+z = -11.305
+
+[depth_25.opening.range.stop.line]
+range = 2.8225e+07
+used = 0.082874
+r = 0.0815
+z = -11.379
+
+[depth_25.opening.range.stop.opening]
+range = 1.6524e+08
+used = 0.48242
+r = 0.32562
+z = -11.28
+
+[depth_25.opening.range.all_pumps_fast_coast.line]
+range = 8.9763e+07
+used = 0.26581
+r = 0.0815
+z = -11.379
+
+[depth_25.opening.range.all_pumps_fast_coast.opening]
+range = 1.937e+08
+used = 0.5732
+r = 0.10375
+z = -11.305
+
+[depth_25.opening.range.steam_lost_rods_30_s.line]
+range = 7.1662e+07
+used = 0.23783
+r = 0.0815
+z = -11.379
+
+[depth_25.opening.range.steam_lost_rods_30_s.opening]
+range = 2.7182e+08
+used = 0.94682
+r = 0.32562
+z = -11.28
+
+[depth_25.opening.range.coolant_lost_rods_30_s.line]
+range = 8.099e+07
+used = 0.30078
+r = 0.0815
+z = -11.386
+
+[depth_25.opening.range.coolant_lost_rods_30_s.opening]
+range = 2.618e+08
+used = 0.88726
+r = 0.32562
+z = -11.28
+
+[depth_25.opening.range.any_two.line]
+range = 1.5253e+08
+used = 0.56353
+r = 0.0815
+z = -11.379
+
+[depth_25.opening.range.any_two.opening]
+range = 2.9985e+08
+used = 1.0677
+r = 0.10375
+z = -11.305
+
+[depth_25.opening.years.line]
+creep_mean = 2.3184e-07
+creep_most = 1.3825e-06
+damage = 0.00013958
+r = 0.0815
+z = -11.379
+steps = 21
+
+[depth_25.opening.years.opening]
+creep_mean = 0.00013643
+creep_most = 0.0030978
+damage = 18.773
+r = 0.29187
+z = -11.281
+steps = 21
+
+[depth_25.opening.hot_event.line]
+creep_mean = 5.306e-05
+creep_most = 0.00011769
+damage = 0.14434
+r = 0.0815
+z = -11.379
+steps = 175
+
+[depth_25.opening.hot_event.opening]
+creep_mean = 0.0002337
+creep_most = 0.0016155
+damage = 83.609
+r = 0.29187
+z = -11.281
+steps = 175
+
+[depth_25.opening.event_900_K.line]
+creep_mean = 1.8368e-08
+creep_most = 1.4054e-07
+damage = 4.5779e-05
+r = 0.0815
+z = -11.379
+steps = 33
+
+[depth_25.opening.event_900_K.opening]
+creep_mean = 1.6074e-05
+creep_most = 0.00024148
+damage = 2.2012
+r = 0.29187
+z = -11.281
+steps = 33
+
+[depth_25.opening.event_930_K.line]
+creep_mean = 1.6977e-07
+creep_most = 1.3987e-06
+damage = 0.00074889
+r = 0.0815
+z = -11.379
+steps = 76
+
+[depth_25.opening.event_930_K.opening]
+creep_mean = 7.3541e-05
+creep_most = 0.00074068
+damage = 15.258
+r = 0.29187
+z = -11.281
+steps = 76
+
+[depth_30.vessel.load.flange]
+mean = 1.2353e+07
+mean_used = 0.56081
+with_bending = 2.3572e+07
+with_bending_used = 0.74505
+r = 2.8414
+z = 7.5588
+
+[depth_30.vessel.load.head]
+mean = 4.488e+07
+mean_used = 2.0485
+with_bending = 7.8411e+07
+with_bending_used = 2.3765
+r = 2.7687
+z = -3.1923
+
+[depth_30.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.93892
+with_bending = 2.0713e+07
+with_bending_used = 0.63283
+r = 2.8414
+z = 2.405
+
+[depth_30.vessel.load.wall]
+mean = 2.0518e+07
+mean_used = 0.94028
+with_bending = 2.104e+07
+with_bending_used = 0.64282
+r = 2.8414
+z = -1.7249
+
+[depth_30.vessel.faults.flange]
+mean = 3.1474e+07
+mean_used = 1.3454
+with_bending = 6.3115e+07
+with_bending_used = 1.7499
+r = 2.8414
+z = 7.5588
+
+[depth_30.vessel.faults.head]
+mean = 5.6403e+07
+mean_used = 2.2582
+with_bending = 9.8494e+07
+with_bending_used = 2.6185
+r = 2.7687
+z = -3.1923
+
+[depth_30.vessel.faults.salt_ends]
+mean = 2.9894e+07
+mean_used = 1.2784
+with_bending = 3.6366e+07
+with_bending_used = 1.0198
+r = 2.8414
+z = 3.28
+
+[depth_30.vessel.faults.wall]
+mean = 3.0122e+07
+mean_used = 1.2882
+with_bending = 3.1465e+07
+with_bending_used = 0.89708
+r = 2.8414
+z = 6.5787
+
+[depth_30.vessel.faults_900_K.flange]
+mean = 9.2223e+07
+mean_used = 0.59024
+with_bending = 1.6239e+08
+with_bending_used = 0.95481
+r = 2.8429
+z = 8.0873
+
+[depth_30.vessel.faults_900_K.head]
+mean = 5.6403e+07
+mean_used = 0.96735
+with_bending = 9.8494e+07
+with_bending_used = 1.1216
+r = 2.7687
+z = -3.1923
+
+[depth_30.vessel.faults_900_K.salt_ends]
+mean = 2.9894e+07
+mean_used = 0.54875
+with_bending = 3.6366e+07
+with_bending_used = 0.43756
+r = 2.8414
+z = 3.28
+
+[depth_30.vessel.faults_900_K.wall]
+mean = 3.0122e+07
+mean_used = 0.55293
+with_bending = 3.1465e+07
+with_bending_used = 0.38507
+r = 2.8414
+z = 6.5787
+
+[depth_30.vessel.range.stop.flange]
+range = 1.0656e+08
+used = 0.28621
+r = 2.8414
+z = 7.7255
+
+[depth_30.vessel.range.stop.head]
+range = 1.4168e+08
+used = 0.41347
+r = 0.051656
+z = -3.8808
+
+[depth_30.vessel.range.stop.salt_ends]
+range = 1.5475e+08
+used = 0.45099
+r = 2.8414
+z = 2.955
+
+[depth_30.vessel.range.stop.wall]
+range = 1.0325e+08
+used = 0.30149
+r = 2.8414
+z = 1.7883
+
+[depth_30.vessel.range.all_pumps_fast_coast.flange]
+range = 1.0656e+08
+used = 0.28621
+r = 2.8414
+z = 7.7255
+
+[depth_30.vessel.range.all_pumps_fast_coast.head]
+range = 1.9268e+08
+used = 0.56712
+r = 2.674
+z = -3.2931
+
+[depth_30.vessel.range.all_pumps_fast_coast.salt_ends]
+range = 2.1298e+08
+used = 0.62721
+r = 2.8414
+z = 2.855
+
+[depth_30.vessel.range.all_pumps_fast_coast.wall]
+range = 1.7981e+08
+used = 0.52962
+r = 2.8414
+z = 1.7883
+
+[depth_30.vessel.range.steam_lost_rods_30_s.flange]
+range = 1.0656e+08
+used = 0.28621
+r = 2.8414
+z = 7.7255
+
+[depth_30.vessel.range.steam_lost_rods_30_s.head]
+range = 2.3877e+08
+used = 0.82966
+r = 0.051656
+z = -3.8808
+
+[depth_30.vessel.range.steam_lost_rods_30_s.salt_ends]
+range = 2.7074e+08
+used = 0.94127
+r = 2.8414
+z = 2.93
+
+[depth_30.vessel.range.steam_lost_rods_30_s.wall]
+range = 1.9983e+08
+used = 0.6914
+r = 2.8414
+z = 1.7883
+
+[depth_30.vessel.range.coolant_lost_rods_30_s.flange]
+range = 1.0656e+08
+used = 0.28621
+r = 2.8414
+z = 7.7255
+
+[depth_30.vessel.range.coolant_lost_rods_30_s.head]
+range = 2.2878e+08
+used = 0.78232
+r = 0.051656
+z = -3.8808
+
+[depth_30.vessel.range.coolant_lost_rods_30_s.salt_ends]
+range = 2.6807e+08
+used = 0.91975
+r = 2.8414
+z = 2.93
+
+[depth_30.vessel.range.coolant_lost_rods_30_s.wall]
+range = 2.0375e+08
+used = 0.70153
+r = 2.8414
+z = 1.7883
+
+[depth_30.vessel.range.any_two.flange]
+range = 1.0656e+08
+used = 0.28621
+r = 2.8414
+z = 7.7255
+
+[depth_30.vessel.range.any_two.head]
+range = 2.9519e+08
+used = 1.0141
+r = 2.674
+z = -3.2931
+
+[depth_30.vessel.range.any_two.salt_ends]
+range = 3.255e+08
+used = 1.1336
+r = 2.8414
+z = 2.88
+
+[depth_30.vessel.range.any_two.wall]
+range = 2.7167e+08
+used = 0.95572
+r = 2.8414
+z = 1.7883
+
+[depth_30.vessel.years.flange]
+creep_mean = 3.6497e-08
+creep_most = 3.121e-07
+damage = 0.00016073
+r = 2.8414
+z = 7.6922
+steps = 23
+
+[depth_30.vessel.years.head]
+creep_mean = 0.00019272
+creep_most = 0.0029046
+damage = 3.5893
+r = 0.051656
+z = -3.8808
+steps = 23
+
+[depth_30.vessel.years.salt_ends]
+creep_mean = 0.0011026
+creep_most = 0.010534
+damage = 32.821
+r = 2.8414
+z = 2.98
+steps = 23
+
+[depth_30.vessel.years.wall]
+creep_mean = 6.6304e-06
+creep_most = 0.00034447
+damage = 0.13391
+r = 2.8414
+z = -0.82615
+steps = 23
+
+[depth_30.vessel.hot_event.flange]
+creep_mean = 0.000188
+creep_most = 0.0007422
+damage = 2.3889
+r = 2.8414
+z = 7.6922
+steps = 186
+
+[depth_30.vessel.hot_event.head]
+creep_mean = 0.00023698
+creep_most = 0.0015076
+damage = 11.853
+r = 0.051656
+z = -3.8808
+steps = 186
+
+[depth_30.vessel.hot_event.salt_ends]
+creep_mean = 8.171e-05
+creep_most = 0.00084942
+damage = 3.0835
+r = 2.8414
+z = 2.13
+steps = 186
+
+[depth_30.vessel.hot_event.wall]
+creep_mean = 7.082e-05
+creep_most = 0.00082607
+damage = 2.9404
+r = 2.8414
+z = 1.7883
+steps = 186
+
+[depth_30.vessel.event_900_K.flange]
+creep_mean = 5.2203e-06
+creep_most = 4.0278e-05
+damage = 0.072235
+r = 2.8414
+z = 7.6922
+steps = 32
+
+[depth_30.vessel.event_900_K.head]
+creep_mean = 1.6149e-05
+creep_most = 0.00022141
+damage = 0.98349
+r = 0.051656
+z = -3.8808
+steps = 32
+
+[depth_30.vessel.event_900_K.salt_ends]
+creep_mean = 2.418e-06
+creep_most = 4.5587e-05
+damage = 0.08151
+r = 2.8414
+z = 2.13
+steps = 32
+
+[depth_30.vessel.event_900_K.wall]
+creep_mean = 2.1253e-06
+creep_most = 4.2979e-05
+damage = 0.074651
+r = 2.8414
+z = 1.7883
+steps = 32
+
+[depth_30.vessel.event_930_K.flange]
+creep_mean = 3.6562e-05
+creep_most = 0.00021888
+damage = 0.53578
+r = 2.8414
+z = 7.6922
+steps = 76
+
+[depth_30.vessel.event_930_K.head]
+creep_mean = 7.2799e-05
+creep_most = 0.00068996
+damage = 3.6271
+r = 0.051656
+z = -3.8808
+steps = 76
+
+[depth_30.vessel.event_930_K.salt_ends]
+creep_mean = 1.8595e-05
+creep_most = 0.00026536
+damage = 0.6623
+r = 2.8414
+z = 2.13
+steps = 76
+
+[depth_30.vessel.event_930_K.wall]
+creep_mean = 1.6684e-05
+creep_most = 0.00025469
+damage = 0.62154
+r = 2.8414
+z = 1.7883
+steps = 76
+
+[depth_30.opening.load.line]
+mean = 6.6345e+06
+mean_used = 0.21563
+with_bending = 8.003e+06
+with_bending_used = 0.25593
+r = 0.0815
+z = -9.5052
+
+[depth_30.opening.load.opening]
+mean = 2.4284e+07
+mean_used = 0.77312
+with_bending = 4.4278e+07
+with_bending_used = 1.4096
+r = 0.10375
+z = -9.4312
+
+[depth_30.opening.faults.line]
+mean = 8.3758e+06
+mean_used = 0.23879
+with_bending = 1.0103e+07
+with_bending_used = 0.28342
+r = 0.0815
+z = -9.5052
+
+[depth_30.opening.faults.opening]
+mean = 3.0658e+07
+mean_used = 0.85617
+with_bending = 5.5899e+07
+with_bending_used = 1.5611
+r = 0.10375
+z = -9.4312
+
+[depth_30.opening.faults_900_K.line]
+mean = 8.3758e+06
+mean_used = 0.1025
+with_bending = 1.0103e+07
+with_bending_used = 0.12159
+r = 0.0815
+z = -9.5052
+
+[depth_30.opening.faults_900_K.opening]
+mean = 3.0658e+07
+mean_used = 0.36726
+with_bending = 5.5899e+07
+with_bending_used = 0.66963
+r = 0.10375
+z = -9.4312
+
+[depth_30.opening.range.stop.line]
+range = 2.9182e+07
+used = 0.085681
+r = 0.0815
+z = -9.5052
+
+[depth_30.opening.range.stop.opening]
+range = 1.6005e+08
+used = 0.46725
+r = 0.32562
+z = -9.4062
+
+[depth_30.opening.range.all_pumps_fast_coast.line]
+range = 8.9604e+07
+used = 0.26534
+r = 0.0815
+z = -9.5052
+
+[depth_30.opening.range.all_pumps_fast_coast.opening]
+range = 1.9393e+08
+used = 0.57386
+r = 0.10375
+z = -9.4312
+
+[depth_30.opening.range.steam_lost_rods_30_s.line]
+range = 7.2644e+07
+used = 0.2411
+r = 0.0815
+z = -9.5052
+
+[depth_30.opening.range.steam_lost_rods_30_s.opening]
+range = 2.665e+08
+used = 0.92821
+r = 0.32562
+z = -9.4062
+
+[depth_30.opening.range.coolant_lost_rods_30_s.line]
+range = 8.1704e+07
+used = 0.30343
+r = 0.0815
+z = -9.5127
+
+[depth_30.opening.range.coolant_lost_rods_30_s.opening]
+range = 2.5649e+08
+used = 0.8692
+r = 0.32562
+z = -9.4062
+
+[depth_30.opening.range.any_two.line]
+range = 1.5227e+08
+used = 0.56258
+r = 0.0815
+z = -9.5052
+
+[depth_30.opening.range.any_two.opening]
+range = 3.002e+08
+used = 1.0689
+r = 0.10375
+z = -9.4312
+
+[depth_30.opening.years.line]
+creep_mean = 2.6028e-07
+creep_most = 1.5942e-06
+damage = 0.00016206
+r = 0.0815
+z = -9.5052
+steps = 21
+
+[depth_30.opening.years.opening]
+creep_mean = 0.00018614
+creep_most = 0.0036988
+damage = 13.513
+r = 0.29187
+z = -9.4073
+steps = 21
+
+[depth_30.opening.hot_event.line]
+creep_mean = 5.235e-05
+creep_most = 0.00012155
+damage = 0.14963
+r = 0.0815
+z = -9.5052
+steps = 178
+
+[depth_30.opening.hot_event.opening]
+creep_mean = 0.00026214
+creep_most = 0.0016689
+damage = 68.93
+r = 0.29187
+z = -9.4073
+steps = 178
+
+[depth_30.opening.event_900_K.line]
+creep_mean = 2.0207e-08
+creep_most = 1.5886e-07
+damage = 5.2287e-05
+r = 0.0815
+z = -9.5052
+steps = 35
+
+[depth_30.opening.event_900_K.opening]
+creep_mean = 1.8676e-05
+creep_most = 0.00026455
+damage = 1.6907
+r = 0.29187
+z = -9.4073
+steps = 35
+
+[depth_30.opening.event_930_K.line]
+creep_mean = 1.9272e-07
+creep_most = 1.6075e-06
+damage = 0.00087147
+r = 0.0815
+z = -9.5052
+steps = 79
+
+[depth_30.opening.event_930_K.opening]
+creep_mean = 8.203e-05
+creep_most = 0.00077845
+damage = 12.01
+r = 0.29187
+z = -9.4073
+steps = 79
+
+[depth_35.vessel.load.flange]
+mean = 1.236e+07
+mean_used = 0.56111
+with_bending = 2.3589e+07
+with_bending_used = 0.74557
+r = 2.8414
+z = 7.5588
+
+[depth_35.vessel.load.head]
+mean = 3.6948e+07
+mean_used = 1.6854
+with_bending = 6.0915e+07
+with_bending_used = 1.8483
+r = 2.7579
+z = -3.2402
+
+[depth_35.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.93892
+with_bending = 2.0713e+07
+with_bending_used = 0.63283
+r = 2.8414
+z = 2.405
+
+[depth_35.vessel.load.wall]
+mean = 2.0376e+07
+mean_used = 0.9338
+with_bending = 2.086e+07
+with_bending_used = 0.63732
+r = 2.8414
+z = -1.7249
+
+[depth_35.vessel.faults.flange]
+mean = 3.1483e+07
+mean_used = 1.3458
+with_bending = 6.3132e+07
+with_bending_used = 1.7503
+r = 2.8414
+z = 7.5588
+
+[depth_35.vessel.faults.head]
+mean = 4.6414e+07
+mean_used = 1.8572
+with_bending = 7.6474e+07
+with_bending_used = 2.0354
+r = 2.7579
+z = -3.2402
+
+[depth_35.vessel.faults.salt_ends]
+mean = 2.9902e+07
+mean_used = 1.2788
+with_bending = 3.6374e+07
+with_bending_used = 1.0201
+r = 2.8414
+z = 3.28
+
+[depth_35.vessel.faults.wall]
+mean = 3.013e+07
+mean_used = 1.2885
+with_bending = 3.1474e+07
+with_bending_used = 0.89732
+r = 2.8414
+z = 6.5787
+
+[depth_35.vessel.faults_900_K.flange]
+mean = 9.2246e+07
+mean_used = 0.59039
+with_bending = 1.6243e+08
+with_bending_used = 0.95505
+r = 2.8429
+z = 8.0873
+
+[depth_35.vessel.faults_900_K.head]
+mean = 4.6414e+07
+mean_used = 0.79556
+with_bending = 7.6474e+07
+with_bending_used = 0.87182
+r = 2.7579
+z = -3.2402
+
+[depth_35.vessel.faults_900_K.salt_ends]
+mean = 2.9902e+07
+mean_used = 0.5489
+with_bending = 3.6374e+07
+with_bending_used = 0.43765
+r = 2.8414
+z = 3.28
+
+[depth_35.vessel.faults_900_K.wall]
+mean = 3.013e+07
+mean_used = 0.55308
+with_bending = 3.1474e+07
+with_bending_used = 0.38517
+r = 2.8414
+z = 6.5787
+
+[depth_35.vessel.range.stop.flange]
+range = 1.0655e+08
+used = 0.28619
+r = 2.8414
+z = 7.7255
+
+[depth_35.vessel.range.stop.head]
+range = 1.3886e+08
+used = 0.40524
+r = 0.05293
+z = -4.0213
+
+[depth_35.vessel.range.stop.salt_ends]
+range = 1.5475e+08
+used = 0.45099
+r = 2.8414
+z = 2.955
+
+[depth_35.vessel.range.stop.wall]
+range = 1.0325e+08
+used = 0.30149
+r = 2.8414
+z = 1.7883
+
+[depth_35.vessel.range.all_pumps_fast_coast.flange]
+range = 1.0655e+08
+used = 0.28619
+r = 2.8414
+z = 7.7255
+
+[depth_35.vessel.range.all_pumps_fast_coast.head]
+range = 1.8807e+08
+used = 0.5535
+r = 2.6994
+z = -3.3139
+
+[depth_35.vessel.range.all_pumps_fast_coast.salt_ends]
+range = 2.1298e+08
+used = 0.62721
+r = 2.8414
+z = 2.855
+
+[depth_35.vessel.range.all_pumps_fast_coast.wall]
+range = 1.7981e+08
+used = 0.52962
+r = 2.8414
+z = 1.7883
+
+[depth_35.vessel.range.steam_lost_rods_30_s.flange]
+range = 1.0655e+08
+used = 0.28619
+r = 2.8414
+z = 7.7255
+
+[depth_35.vessel.range.steam_lost_rods_30_s.head]
+range = 2.3713e+08
+used = 0.8239
+r = 0.05293
+z = -4.0213
+
+[depth_35.vessel.range.steam_lost_rods_30_s.salt_ends]
+range = 2.7074e+08
+used = 0.94127
+r = 2.8414
+z = 2.93
+
+[depth_35.vessel.range.steam_lost_rods_30_s.wall]
+range = 1.9983e+08
+used = 0.6914
+r = 2.8414
+z = 1.7883
+
+[depth_35.vessel.range.coolant_lost_rods_30_s.flange]
+range = 1.0655e+08
+used = 0.28619
+r = 2.8414
+z = 7.7255
+
+[depth_35.vessel.range.coolant_lost_rods_30_s.head]
+range = 2.2675e+08
+used = 0.77532
+r = 0.05293
+z = -4.0213
+
+[depth_35.vessel.range.coolant_lost_rods_30_s.salt_ends]
+range = 2.6807e+08
+used = 0.91975
+r = 2.8414
+z = 2.93
+
+[depth_35.vessel.range.coolant_lost_rods_30_s.wall]
+range = 2.0375e+08
+used = 0.70153
+r = 2.8414
+z = 1.7883
+
+[depth_35.vessel.range.any_two.flange]
+range = 1.0655e+08
+used = 0.28619
+r = 2.8414
+z = 7.7255
+
+[depth_35.vessel.range.any_two.head]
+range = 2.8508e+08
+used = 0.98942
+r = 2.6669
+z = -3.3476
+
+[depth_35.vessel.range.any_two.salt_ends]
+range = 3.255e+08
+used = 1.1336
+r = 2.8414
+z = 2.88
+
+[depth_35.vessel.range.any_two.wall]
+range = 2.7167e+08
+used = 0.95572
+r = 2.8414
+z = 1.7883
+
+[depth_35.vessel.years.flange]
+creep_mean = 3.6496e-08
+creep_most = 3.1207e-07
+damage = 0.00016067
+r = 2.8414
+z = 7.6922
+steps = 23
+
+[depth_35.vessel.years.head]
+creep_mean = 0.00018906
+creep_most = 0.0032733
+damage = 4.3589
+r = 0.05293
+z = -4.0213
+steps = 23
+
+[depth_35.vessel.years.salt_ends]
+creep_mean = 0.0011026
+creep_most = 0.010534
+damage = 32.818
+r = 2.8414
+z = 2.98
+steps = 23
+
+[depth_35.vessel.years.wall]
+creep_mean = 6.6174e-06
+creep_most = 0.00034426
+damage = 0.13378
+r = 2.8414
+z = -0.90785
+steps = 23
+
+[depth_35.vessel.hot_event.flange]
+creep_mean = 0.00018794
+creep_most = 0.00074204
+damage = 2.3876
+r = 2.8414
+z = 7.6922
+steps = 200
+
+[depth_35.vessel.hot_event.head]
+creep_mean = 0.00025324
+creep_most = 0.0015503
+damage = 12.624
+r = 0.05293
+z = -4.0213
+steps = 200
+
+[depth_35.vessel.hot_event.salt_ends]
+creep_mean = 8.166e-05
+creep_most = 0.00084919
+damage = 3.0815
+r = 2.8414
+z = 2.13
+steps = 200
+
+[depth_35.vessel.hot_event.wall]
+creep_mean = 7.077e-05
+creep_most = 0.00082585
+damage = 2.9385
+r = 2.8414
+z = 1.7883
+steps = 200
+
+[depth_35.vessel.event_900_K.flange]
+creep_mean = 5.2191e-06
+creep_most = 4.0261e-05
+damage = 0.072183
+r = 2.8414
+z = 7.6922
+steps = 33
+
+[depth_35.vessel.event_900_K.head]
+creep_mean = 1.7827e-05
+creep_most = 0.00023713
+damage = 1.1038
+r = 0.05293
+z = -4.0213
+steps = 33
+
+[depth_35.vessel.event_900_K.salt_ends]
+creep_mean = 2.4165e-06
+creep_most = 4.5564e-05
+damage = 0.081443
+r = 2.8414
+z = 2.13
+steps = 33
+
+[depth_35.vessel.event_900_K.wall]
+creep_mean = 2.1238e-06
+creep_most = 4.2957e-05
+damage = 0.07459
+r = 2.8414
+z = 1.7883
+steps = 33
+
+[depth_35.vessel.event_930_K.flange]
+creep_mean = 3.6546e-05
+creep_most = 0.00021876
+damage = 0.53531
+r = 2.8414
+z = 7.6922
+steps = 80
+
+[depth_35.vessel.event_930_K.head]
+creep_mean = 7.8131e-05
+creep_most = 0.00071722
+damage = 3.923
+r = 0.05293
+z = -4.0213
+steps = 80
+
+[depth_35.vessel.event_930_K.salt_ends]
+creep_mean = 1.858e-05
+creep_most = 0.00026519
+damage = 0.66165
+r = 2.8414
+z = 2.13
+steps = 80
+
+[depth_35.vessel.event_930_K.wall]
+creep_mean = 1.667e-05
+creep_most = 0.00025452
+damage = 0.62092
+r = 2.8414
+z = 1.7883
+steps = 80
+
+[depth_35.opening.load.line]
+mean = 6.6496e+06
+mean_used = 0.21612
+with_bending = 7.2841e+06
+with_bending_used = 0.23295
+r = 0.0815
+z = -8.1671
+
+[depth_35.opening.load.opening]
+mean = 2.0754e+07
+mean_used = 0.66063
+with_bending = 3.7974e+07
+with_bending_used = 1.2088
+r = 0.10375
+z = -8.0931
+
+[depth_35.opening.faults.line]
+mean = 8.3948e+06
+mean_used = 0.23934
+with_bending = 9.1959e+06
+with_bending_used = 0.25797
+r = 0.0815
+z = -8.1671
+
+[depth_35.opening.faults.opening]
+mean = 2.6201e+07
+mean_used = 0.73159
+with_bending = 4.794e+07
+with_bending_used = 1.3386
+r = 0.10375
+z = -8.0931
+
+[depth_35.opening.faults_900_K.line]
+mean = 8.3948e+06
+mean_used = 0.10273
+with_bending = 9.1959e+06
+with_bending_used = 0.11067
+r = 0.0815
+z = -8.1671
+
+[depth_35.opening.faults_900_K.opening]
+mean = 2.6201e+07
+mean_used = 0.31382
+with_bending = 4.794e+07
+with_bending_used = 0.5742
+r = 0.10375
+z = -8.0931
+
+[depth_35.opening.range.stop.line]
+range = 2.992e+07
+used = 0.08785
+r = 0.0815
+z = -8.1671
+
+[depth_35.opening.range.stop.opening]
+range = 1.5631e+08
+used = 0.45632
+r = 0.32562
+z = -8.0672
+
+[depth_35.opening.range.all_pumps_fast_coast.line]
+range = 8.9452e+07
+used = 0.26489
+r = 0.0815
+z = -8.1671
+
+[depth_35.opening.range.all_pumps_fast_coast.opening]
+range = 1.9416e+08
+used = 0.57454
+r = 0.10375
+z = -8.0931
+
+[depth_35.opening.range.steam_lost_rods_30_s.line]
+range = 7.3407e+07
+used = 0.24363
+r = 0.0815
+z = -8.1671
+
+[depth_35.opening.range.steam_lost_rods_30_s.opening]
+range = 2.6261e+08
+used = 0.91462
+r = 0.32562
+z = -8.0672
+
+[depth_35.opening.range.coolant_lost_rods_30_s.line]
+range = 8.2199e+07
+used = 0.30526
+r = 0.0815
+z = -8.1746
+
+[depth_35.opening.range.coolant_lost_rods_30_s.opening]
+range = 2.5262e+08
+used = 0.85603
+r = 0.32562
+z = -8.0672
+
+[depth_35.opening.range.any_two.line]
+range = 1.5203e+08
+used = 0.56167
+r = 0.0815
+z = -8.1671
+
+[depth_35.opening.range.any_two.opening]
+range = 3.0057e+08
+used = 1.0701
+r = 0.10375
+z = -8.0931
+
+[depth_35.opening.years.line]
+creep_mean = 2.8691e-07
+creep_most = 1.7904e-06
+damage = 0.00018323
+r = 0.0815
+z = -8.1671
+steps = 21
+
+[depth_35.opening.years.opening]
+creep_mean = 0.00022708
+creep_most = 0.004207
+damage = 10.561
+r = 0.29187
+z = -8.0685
+steps = 21
+
+[depth_35.opening.hot_event.line]
+creep_mean = 5.0975e-05
+creep_most = 0.0001239
+damage = 0.15283
+r = 0.0815
+z = -8.1671
+steps = 181
+
+[depth_35.opening.hot_event.opening]
+creep_mean = 0.00029957
+creep_most = 0.0017102
+damage = 59.518
+r = 0.29187
+z = -8.0685
+steps = 181
+
+[depth_35.opening.event_900_K.line]
+creep_mean = 2.1997e-08
+creep_most = 1.7583e-07
+damage = 5.842e-05
+r = 0.0815
+z = -8.1671
+steps = 36
+
+[depth_35.opening.event_900_K.opening]
+creep_mean = 2.0724e-05
+creep_most = 0.00028255
+damage = 1.4317
+r = 0.32562
+z = -8.0672
+steps = 36
+
+[depth_35.opening.event_930_K.line]
+creep_mean = 2.0996e-07
+creep_most = 1.7913e-06
+damage = 0.00098132
+r = 0.0815
+z = -8.1671
+steps = 81
+
+[depth_35.opening.event_930_K.opening]
+creep_mean = 8.8479e-05
+creep_most = 0.00080745
+damage = 10.014
+r = 0.29187
+z = -8.0685
+steps = 81
+
+[depth_40.vessel.load.flange]
+mean = 1.2366e+07
+mean_used = 0.5614
+with_bending = 2.3606e+07
+with_bending_used = 0.7461
+r = 2.8414
+z = 7.5588
+
+[depth_40.vessel.load.head]
+mean = 3.0572e+07
+mean_used = 1.3942
+with_bending = 4.8193e+07
+with_bending_used = 1.4628
+r = 2.7721
+z = -3.2493
+
+[depth_40.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.93892
+with_bending = 2.0713e+07
+with_bending_used = 0.63283
+r = 2.8414
+z = 2.405
+
+[depth_40.vessel.load.wall]
+mean = 2.0274e+07
+mean_used = 0.92914
+with_bending = 2.0727e+07
+with_bending_used = 0.63326
+r = 2.8414
+z = -1.7249
+
+[depth_40.vessel.faults.flange]
+mean = 3.1492e+07
+mean_used = 1.3462
+with_bending = 6.3148e+07
+with_bending_used = 1.7508
+r = 2.8414
+z = 7.5588
+
+[depth_40.vessel.faults.head]
+mean = 3.8383e+07
+mean_used = 1.5355
+with_bending = 6.0455e+07
+with_bending_used = 1.6096
+r = 2.7721
+z = -3.2493
+
+[depth_40.vessel.faults.salt_ends]
+mean = 2.991e+07
+mean_used = 1.2791
+with_bending = 3.6382e+07
+with_bending_used = 1.0203
+r = 2.8414
+z = 3.28
+
+[depth_40.vessel.faults.wall]
+mean = 3.0138e+07
+mean_used = 1.2889
+with_bending = 3.1482e+07
+with_bending_used = 0.89756
+r = 2.8414
+z = 6.5787
+
+[depth_40.vessel.faults_900_K.flange]
+mean = 9.2269e+07
+mean_used = 0.59053
+with_bending = 1.6248e+08
+with_bending_used = 0.95529
+r = 2.8429
+z = 8.0873
+
+[depth_40.vessel.faults_900_K.head]
+mean = 3.8383e+07
+mean_used = 0.65771
+with_bending = 6.0455e+07
+with_bending_used = 0.68944
+r = 2.7721
+z = -3.2493
+
+[depth_40.vessel.faults_900_K.salt_ends]
+mean = 2.991e+07
+mean_used = 0.54905
+with_bending = 3.6382e+07
+with_bending_used = 0.43775
+r = 2.8414
+z = 3.28
+
+[depth_40.vessel.faults_900_K.wall]
+mean = 3.0138e+07
+mean_used = 0.55323
+with_bending = 3.1482e+07
+with_bending_used = 0.38528
+r = 2.8414
+z = 6.5787
+
+[depth_40.vessel.range.stop.flange]
+range = 1.0655e+08
+used = 0.28618
+r = 2.8414
+z = 7.7255
+
+[depth_40.vessel.range.stop.head]
+range = 1.3704e+08
+used = 0.39991
+r = 0.054288
+z = -4.1617
+
+[depth_40.vessel.range.stop.salt_ends]
+range = 1.5475e+08
+used = 0.45099
+r = 2.8414
+z = 2.955
+
+[depth_40.vessel.range.stop.wall]
+range = 1.0325e+08
+used = 0.30149
+r = 2.8414
+z = 1.7883
+
+[depth_40.vessel.range.all_pumps_fast_coast.flange]
+range = 1.0655e+08
+used = 0.28618
+r = 2.8414
+z = 7.7255
+
+[depth_40.vessel.range.all_pumps_fast_coast.head]
+range = 1.853e+08
+used = 0.54536
+r = 2.6908
+z = -3.3683
+
+[depth_40.vessel.range.all_pumps_fast_coast.salt_ends]
+range = 2.1298e+08
+used = 0.62721
+r = 2.8414
+z = 2.855
+
+[depth_40.vessel.range.all_pumps_fast_coast.wall]
+range = 1.7981e+08
+used = 0.52962
+r = 2.8414
+z = 1.7883
+
+[depth_40.vessel.range.steam_lost_rods_30_s.flange]
+range = 1.0655e+08
+used = 0.28618
+r = 2.8414
+z = 7.7255
+
+[depth_40.vessel.range.steam_lost_rods_30_s.head]
+range = 2.3607e+08
+used = 0.82016
+r = 0.054288
+z = -4.1617
+
+[depth_40.vessel.range.steam_lost_rods_30_s.salt_ends]
+range = 2.7074e+08
+used = 0.94127
+r = 2.8414
+z = 2.93
+
+[depth_40.vessel.range.steam_lost_rods_30_s.wall]
+range = 1.9983e+08
+used = 0.6914
+r = 2.8414
+z = 1.7883
+
+[depth_40.vessel.range.coolant_lost_rods_30_s.flange]
+range = 1.0655e+08
+used = 0.28618
+r = 2.8414
+z = 7.7255
+
+[depth_40.vessel.range.coolant_lost_rods_30_s.head]
+range = 2.2543e+08
+used = 0.77076
+r = 0.054288
+z = -4.1617
+
+[depth_40.vessel.range.coolant_lost_rods_30_s.salt_ends]
+range = 2.6807e+08
+used = 0.91975
+r = 2.8414
+z = 2.93
+
+[depth_40.vessel.range.coolant_lost_rods_30_s.wall]
+range = 2.0375e+08
+used = 0.70153
+r = 2.8414
+z = 1.7883
+
+[depth_40.vessel.range.any_two.flange]
+range = 1.0655e+08
+used = 0.28618
+r = 2.8414
+z = 7.7255
+
+[depth_40.vessel.range.any_two.head]
+range = 2.8134e+08
+used = 0.97746
+r = 0.054288
+z = -4.1617
+
+[depth_40.vessel.range.any_two.salt_ends]
+range = 3.255e+08
+used = 1.1336
+r = 2.8414
+z = 2.88
+
+[depth_40.vessel.range.any_two.wall]
+range = 2.7167e+08
+used = 0.95572
+r = 2.8414
+z = 1.7883
+
+[depth_40.vessel.years.flange]
+creep_mean = 3.6496e-08
+creep_most = 3.1204e-07
+damage = 0.00016062
+r = 2.8414
+z = 7.6922
+steps = 23
+
+[depth_40.vessel.years.head]
+creep_mean = 0.00021639
+creep_most = 0.0036103
+damage = 5.1161
+r = 0.054288
+z = -4.1617
+steps = 23
+
+[depth_40.vessel.years.salt_ends]
+creep_mean = 0.0011026
+creep_most = 0.010534
+damage = 32.817
+r = 2.8414
+z = 2.98
+steps = 23
+
+[depth_40.vessel.years.wall]
+creep_mean = 6.6058e-06
+creep_most = 0.00034405
+damage = 0.13365
+r = 2.8414
+z = -0.90785
+steps = 23
+
+[depth_40.vessel.hot_event.flange]
+creep_mean = 0.00018791
+creep_most = 0.00074196
+damage = 2.3868
+r = 2.8414
+z = 7.6922
+steps = 210
+
+[depth_40.vessel.hot_event.head]
+creep_mean = 0.00026591
+creep_most = 0.0015848
+damage = 13.275
+r = 0.054288
+z = -4.1617
+steps = 210
+
+[depth_40.vessel.hot_event.salt_ends]
+creep_mean = 8.1622e-05
+creep_most = 0.00084905
+damage = 3.0801
+r = 2.8414
+z = 2.13
+steps = 210
+
+[depth_40.vessel.hot_event.wall]
+creep_mean = 7.0732e-05
+creep_most = 0.0008257
+damage = 2.9372
+r = 2.8414
+z = 1.7883
+steps = 210
+
+[depth_40.vessel.event_900_K.flange]
+creep_mean = 5.2179e-06
+creep_most = 4.0244e-05
+damage = 0.072135
+r = 2.8414
+z = 7.6922
+steps = 34
+
+[depth_40.vessel.event_900_K.head]
+creep_mean = 1.9238e-05
+creep_most = 0.00025041
+damage = 1.211
+r = 0.054288
+z = -4.1617
+steps = 34
+
+[depth_40.vessel.event_900_K.salt_ends]
+creep_mean = 2.4149e-06
+creep_most = 4.5542e-05
+damage = 0.08138
+r = 2.8414
+z = 2.13
+steps = 34
+
+[depth_40.vessel.event_900_K.wall]
+creep_mean = 2.1223e-06
+creep_most = 4.2937e-05
+damage = 0.074532
+r = 2.8414
+z = 1.7883
+steps = 34
+
+[depth_40.vessel.event_930_K.flange]
+creep_mean = 3.6535e-05
+creep_most = 0.00021868
+damage = 0.53498
+r = 2.8414
+z = 7.6922
+steps = 84
+
+[depth_40.vessel.event_930_K.head]
+creep_mean = 8.2451e-05
+creep_most = 0.00073966
+damage = 4.1784
+r = 0.054288
+z = -4.1617
+steps = 84
+
+[depth_40.vessel.event_930_K.salt_ends]
+creep_mean = 1.8568e-05
+creep_most = 0.00026506
+damage = 0.66115
+r = 2.8414
+z = 2.13
+steps = 84
+
+[depth_40.vessel.event_930_K.wall]
+creep_mean = 1.6658e-05
+creep_most = 0.0002544
+damage = 0.62045
+r = 2.8414
+z = 1.7883
+steps = 84
+
+[depth_40.opening.load.line]
+mean = 6.6606e+06
+mean_used = 0.21648
+with_bending = 7.1108e+06
+with_bending_used = 0.23111
+r = 0.0815
+z = -7.2085
+
+[depth_40.opening.load.opening]
+mean = 1.8105e+07
+mean_used = 0.57624
+with_bending = 3.3234e+07
+with_bending_used = 1.0578
+r = 0.10375
+z = -7.0895
+
+[depth_40.opening.faults.line]
+mean = 8.4087e+06
+mean_used = 0.23973
+with_bending = 8.9771e+06
+with_bending_used = 0.25594
+r = 0.0815
+z = -7.2085
+
+[depth_40.opening.faults.opening]
+mean = 2.2857e+07
+mean_used = 0.63814
+with_bending = 4.1956e+07
+with_bending_used = 1.1714
+r = 0.10375
+z = -7.0895
+
+[depth_40.opening.faults_900_K.line]
+mean = 8.4087e+06
+mean_used = 0.1029
+with_bending = 8.9771e+06
+with_bending_used = 0.10986
+r = 0.0815
+z = -7.2085
+
+[depth_40.opening.faults_900_K.opening]
+mean = 2.2857e+07
+mean_used = 0.27373
+with_bending = 4.1956e+07
+with_bending_used = 0.50246
+r = 0.10375
+z = -7.0895
+
+[depth_40.opening.range.stop.line]
+range = 3.0521e+07
+used = 0.089615
+r = 0.0815
+z = -7.1635
+
+[depth_40.opening.range.stop.opening]
+range = 1.5348e+08
+used = 0.44805
+r = 0.32562
+z = -7.0627
+
+[depth_40.opening.range.all_pumps_fast_coast.line]
+range = 8.9305e+07
+used = 0.26446
+r = 0.0815
+z = -7.1635
+
+[depth_40.opening.range.all_pumps_fast_coast.opening]
+range = 1.944e+08
+used = 0.57524
+r = 0.10375
+z = -7.0895
+
+[depth_40.opening.range.steam_lost_rods_30_s.line]
+range = 7.4032e+07
+used = 0.2457
+r = 0.0815
+z = -7.1635
+
+[depth_40.opening.range.steam_lost_rods_30_s.opening]
+range = 2.5963e+08
+used = 0.90418
+r = 0.32562
+z = -7.0627
+
+[depth_40.opening.range.coolant_lost_rods_30_s.line]
+range = 8.2554e+07
+used = 0.30658
+r = 0.0815
+z = -7.171
+
+[depth_40.opening.range.coolant_lost_rods_30_s.opening]
+range = 2.4965e+08
+used = 0.84591
+r = 0.32562
+z = -7.0627
+
+[depth_40.opening.range.any_two.line]
+range = 1.5179e+08
+used = 0.56079
+r = 0.0815
+z = -7.1635
+
+[depth_40.opening.range.any_two.opening]
+range = 3.0095e+08
+used = 1.0714
+r = 0.10375
+z = -7.0895
+
+[depth_40.opening.years.line]
+creep_mean = 3.1261e-07
+creep_most = 1.9764e-06
+damage = 0.00020358
+r = 0.0815
+z = -7.1635
+steps = 21
+
+[depth_40.opening.years.opening]
+creep_mean = 0.00026157
+creep_most = 0.0046425
+damage = 8.7051
+r = 0.29187
+z = -7.0642
+steps = 21
+
+[depth_40.opening.hot_event.line]
+creep_mean = 4.9233e-05
+creep_most = 0.00012531
+damage = 0.15474
+r = 0.0815
+z = -7.1635
+steps = 184
+
+[depth_40.opening.hot_event.opening]
+creep_mean = 0.0003307
+creep_most = 0.0017439
+damage = 52.991
+r = 0.29187
+z = -7.0642
+steps = 184
+
+[depth_40.opening.event_900_K.line]
+creep_mean = 2.3785e-08
+creep_most = 1.92e-07
+damage = 6.4348e-05
+r = 0.0815
+z = -7.1635
+steps = 37
+
+[depth_40.opening.event_900_K.opening]
+creep_mean = 2.2395e-05
+creep_most = 0.00029722
+damage = 1.5625
+r = 0.32562
+z = -7.0627
+steps = 37
+
+[depth_40.opening.event_930_K.line]
+creep_mean = 2.232e-07
+creep_most = 1.9581e-06
+damage = 0.0010826
+r = 0.0815
+z = -7.1635
+steps = 82
+
+[depth_40.opening.event_930_K.opening]
+creep_mean = 9.3595e-05
+creep_most = 0.00083077
+damage = 8.6711
+r = 0.29187
+z = -7.0642
+steps = 82
+
+[depth_45.vessel.load.flange]
+mean = 1.2373e+07
+mean_used = 0.5617
+with_bending = 2.3622e+07
+with_bending_used = 0.74663
+r = 2.8414
+z = 7.5588
+
+[depth_45.vessel.load.head]
+mean = 2.5318e+07
+mean_used = 1.1546
+with_bending = 3.8343e+07
+with_bending_used = 1.1644
+r = 2.7828
+z = -3.2571
+
+[depth_45.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.93892
+with_bending = 2.0713e+07
+with_bending_used = 0.63283
+r = 2.8414
+z = 2.405
+
+[depth_45.vessel.load.wall]
+mean = 2.02e+07
+mean_used = 0.92573
+with_bending = 2.0627e+07
+with_bending_used = 0.6302
+r = 2.8414
+z = -1.7249
+
+[depth_45.vessel.faults.flange]
+mean = 3.1502e+07
+mean_used = 1.3466
+with_bending = 6.3165e+07
+with_bending_used = 1.7513
+r = 2.8414
+z = 7.5588
+
+[depth_45.vessel.faults.head]
+mean = 3.1766e+07
+mean_used = 1.2707
+with_bending = 4.8051e+07
+with_bending_used = 1.2801
+r = 2.7828
+z = -3.2571
+
+[depth_45.vessel.faults.salt_ends]
+mean = 2.9918e+07
+mean_used = 1.2795
+with_bending = 3.639e+07
+with_bending_used = 1.0205
+r = 2.8414
+z = 3.28
+
+[depth_45.vessel.faults.wall]
+mean = 3.0147e+07
+mean_used = 1.2892
+with_bending = 3.1491e+07
+with_bending_used = 0.8978
+r = 2.8414
+z = 6.5787
+
+[depth_45.vessel.faults_900_K.flange]
+mean = 9.2293e+07
+mean_used = 0.59068
+with_bending = 1.6252e+08
+with_bending_used = 0.95553
+r = 2.8429
+z = 8.0873
+
+[depth_45.vessel.faults_900_K.head]
+mean = 3.1766e+07
+mean_used = 0.5443
+with_bending = 4.8051e+07
+with_bending_used = 0.5483
+r = 2.7828
+z = -3.2571
+
+[depth_45.vessel.faults_900_K.salt_ends]
+mean = 2.9918e+07
+mean_used = 0.5492
+with_bending = 3.639e+07
+with_bending_used = 0.43785
+r = 2.8414
+z = 3.28
+
+[depth_45.vessel.faults_900_K.wall]
+mean = 3.0147e+07
+mean_used = 0.55338
+with_bending = 3.1491e+07
+with_bending_used = 0.38538
+r = 2.8414
+z = 6.5787
+
+[depth_45.vessel.range.stop.flange]
+range = 1.0654e+08
+used = 0.28616
+r = 2.8414
+z = 7.7255
+
+[depth_45.vessel.range.stop.head]
+range = 1.3575e+08
+used = 0.39615
+r = 0.055721
+z = -4.3022
+
+[depth_45.vessel.range.stop.salt_ends]
+range = 1.5475e+08
+used = 0.45099
+r = 2.8414
+z = 2.955
+
+[depth_45.vessel.range.stop.wall]
+range = 1.0325e+08
+used = 0.30149
+r = 2.8414
+z = 1.7883
+
+[depth_45.vessel.range.all_pumps_fast_coast.flange]
+range = 1.0654e+08
+used = 0.28616
+r = 2.8414
+z = 7.7255
+
+[depth_45.vessel.range.all_pumps_fast_coast.head]
+range = 1.8372e+08
+used = 0.54071
+r = 2.7371
+z = -3.3443
+
+[depth_45.vessel.range.all_pumps_fast_coast.salt_ends]
+range = 2.1298e+08
+used = 0.62721
+r = 2.8414
+z = 2.855
+
+[depth_45.vessel.range.all_pumps_fast_coast.wall]
+range = 1.7981e+08
+used = 0.52962
+r = 2.8414
+z = 1.7883
+
+[depth_45.vessel.range.steam_lost_rods_30_s.flange]
+range = 1.0654e+08
+used = 0.28616
+r = 2.8414
+z = 7.7255
+
+[depth_45.vessel.range.steam_lost_rods_30_s.head]
+range = 2.353e+08
+used = 0.81744
+r = 0.055721
+z = -4.3022
+
+[depth_45.vessel.range.steam_lost_rods_30_s.salt_ends]
+range = 2.7074e+08
+used = 0.94127
+r = 2.8414
+z = 2.93
+
+[depth_45.vessel.range.steam_lost_rods_30_s.wall]
+range = 1.9983e+08
+used = 0.6914
+r = 2.8414
+z = 1.7883
+
+[depth_45.vessel.range.coolant_lost_rods_30_s.flange]
+range = 1.0654e+08
+used = 0.28616
+r = 2.8414
+z = 7.7255
+
+[depth_45.vessel.range.coolant_lost_rods_30_s.head]
+range = 2.2449e+08
+used = 0.76747
+r = 0.055721
+z = -4.3022
+
+[depth_45.vessel.range.coolant_lost_rods_30_s.salt_ends]
+range = 2.6807e+08
+used = 0.91975
+r = 2.8414
+z = 2.93
+
+[depth_45.vessel.range.coolant_lost_rods_30_s.wall]
+range = 2.0375e+08
+used = 0.70153
+r = 2.8414
+z = 1.7883
+
+[depth_45.vessel.range.any_two.flange]
+range = 1.0654e+08
+used = 0.28616
+r = 2.8414
+z = 7.7255
+
+[depth_45.vessel.range.any_two.head]
+range = 2.8129e+08
+used = 0.97721
+r = 0.055721
+z = -4.3022
+
+[depth_45.vessel.range.any_two.salt_ends]
+range = 3.255e+08
+used = 1.1336
+r = 2.8414
+z = 2.88
+
+[depth_45.vessel.range.any_two.wall]
+range = 2.7167e+08
+used = 0.95572
+r = 2.8414
+z = 1.7883
+
+[depth_45.vessel.years.flange]
+creep_mean = 3.6495e-08
+creep_most = 3.12e-07
+damage = 0.00016058
+r = 2.8414
+z = 7.6922
+steps = 23
+
+[depth_45.vessel.years.head]
+creep_mean = 0.00024015
+creep_most = 0.0039091
+damage = 5.8301
+r = 0.055721
+z = -4.3022
+steps = 23
+
+[depth_45.vessel.years.salt_ends]
+creep_mean = 0.0011026
+creep_most = 0.010534
+damage = 32.817
+r = 2.8414
+z = 2.98
+steps = 23
+
+[depth_45.vessel.years.wall]
+creep_mean = 6.5932e-06
+creep_most = 0.00034387
+damage = 0.13355
+r = 2.8414
+z = -0.90785
+steps = 23
+
+[depth_45.vessel.hot_event.flange]
+creep_mean = 0.0001879
+creep_most = 0.00074194
+damage = 2.3863
+r = 2.8414
+z = 7.6922
+steps = 216
+
+[depth_45.vessel.hot_event.head]
+creep_mean = 0.00027608
+creep_most = 0.001613
+damage = 13.828
+r = 0.055721
+z = -4.3022
+steps = 216
+
+[depth_45.vessel.hot_event.salt_ends]
+creep_mean = 8.1593e-05
+creep_most = 0.00084896
+damage = 3.0792
+r = 2.8414
+z = 2.13
+steps = 216
+
+[depth_45.vessel.hot_event.wall]
+creep_mean = 7.07e-05
+creep_most = 0.00082561
+damage = 2.9363
+r = 2.8414
+z = 1.7883
+steps = 216
+
+[depth_45.vessel.event_900_K.flange]
+creep_mean = 5.2169e-06
+creep_most = 4.0231e-05
+damage = 0.072097
+r = 2.8414
+z = 7.6922
+steps = 35
+
+[depth_45.vessel.event_900_K.head]
+creep_mean = 2.0425e-05
+creep_most = 0.0002616
+damage = 1.305
+r = 0.055721
+z = -4.3022
+steps = 35
+
+[depth_45.vessel.event_900_K.salt_ends]
+creep_mean = 2.4135e-06
+creep_most = 4.5523e-05
+damage = 0.081329
+r = 2.8414
+z = 2.13
+steps = 35
+
+[depth_45.vessel.event_900_K.wall]
+creep_mean = 2.1209e-06
+creep_most = 4.2919e-05
+damage = 0.074485
+r = 2.8414
+z = 1.7883
+steps = 35
+
+[depth_45.vessel.event_930_K.flange]
+creep_mean = 3.6528e-05
+creep_most = 0.00021863
+damage = 0.53475
+r = 2.8414
+z = 7.6922
+steps = 87
+
+[depth_45.vessel.event_930_K.head]
+creep_mean = 8.5995e-05
+creep_most = 0.00075824
+damage = 4.3982
+r = 0.055721
+z = -4.3022
+steps = 87
+
+[depth_45.vessel.event_930_K.salt_ends]
+creep_mean = 1.8559e-05
+creep_most = 0.00026497
+damage = 0.66081
+r = 2.8414
+z = 2.13
+steps = 87
+
+[depth_45.vessel.event_930_K.wall]
+creep_mean = 1.6649e-05
+creep_most = 0.00025431
+damage = 0.62012
+r = 2.8414
+z = 1.7883
+steps = 87
+
+[depth_45.opening.load.line]
+mean = 6.6689e+06
+mean_used = 0.21675
+with_bending = 7.162e+06
+with_bending_used = 0.23277
+r = 0.0815
+z = -6.4204
+
+[depth_45.opening.load.opening]
+mean = 1.6045e+07
+mean_used = 0.5106
+with_bending = 2.9537e+07
+with_bending_used = 0.93997
+r = 0.10375
+z = -6.3089
+
+[depth_45.opening.faults.line]
+mean = 8.4192e+06
+mean_used = 0.24003
+with_bending = 9.0417e+06
+with_bending_used = 0.25777
+r = 0.0815
+z = -6.4204
+
+[depth_45.opening.faults.opening]
+mean = 2.0256e+07
+mean_used = 0.56544
+with_bending = 3.729e+07
+with_bending_used = 1.0409
+r = 0.10375
+z = -6.3089
+
+[depth_45.opening.faults_900_K.line]
+mean = 8.4192e+06
+mean_used = 0.10303
+with_bending = 9.0417e+06
+with_bending_used = 0.11064
+r = 0.0815
+z = -6.4204
+
+[depth_45.opening.faults_900_K.opening]
+mean = 2.0256e+07
+mean_used = 0.24255
+with_bending = 3.729e+07
+with_bending_used = 0.44651
+r = 0.10375
+z = -6.3089
+
+[depth_45.opening.range.stop.line]
+range = 3.1033e+07
+used = 0.091119
+r = 0.0815
+z = -6.3829
+
+[depth_45.opening.range.stop.opening]
+range = 1.5127e+08
+used = 0.44158
+r = 0.32562
+z = -6.2813
+
+[depth_45.opening.range.all_pumps_fast_coast.line]
+range = 8.916e+07
+used = 0.26403
+r = 0.0815
+z = -6.3829
+
+[depth_45.opening.range.all_pumps_fast_coast.opening]
+range = 1.9465e+08
+used = 0.57596
+r = 0.10375
+z = -6.3089
+
+[depth_45.opening.range.steam_lost_rods_30_s.line]
+range = 7.4567e+07
+used = 0.24748
+r = 0.0815
+z = -6.3829
+
+[depth_45.opening.range.steam_lost_rods_30_s.opening]
+range = 2.5726e+08
+used = 0.89585
+r = 0.32562
+z = -6.2813
+
+[depth_45.opening.range.coolant_lost_rods_30_s.line]
+range = 8.2812e+07
+used = 0.30755
+r = 0.0815
+z = -6.3904
+
+[depth_45.opening.range.coolant_lost_rods_30_s.opening]
+range = 2.4729e+08
+used = 0.83785
+r = 0.32562
+z = -6.2813
+
+[depth_45.opening.range.any_two.line]
+range = 1.5155e+08
+used = 0.55993
+r = 0.0815
+z = -6.3829
+
+[depth_45.opening.range.any_two.opening]
+range = 3.0133e+08
+used = 1.0727
+r = 0.10375
+z = -6.3089
+
+[depth_45.opening.years.line]
+creep_mean = 3.3847e-07
+creep_most = 2.1591e-06
+damage = 0.00022383
+r = 0.0815
+z = -6.3829
+steps = 22
+
+[depth_45.opening.years.opening]
+creep_mean = 0.00029128
+creep_most = 0.0050211
+damage = 9.17
+r = 0.32562
+z = -6.2813
+steps = 22
+
+[depth_45.opening.hot_event.line]
+creep_mean = 4.7235e-05
+creep_most = 0.00012608
+damage = 0.15575
+r = 0.0815
+z = -6.3829
+steps = 187
+
+[depth_45.opening.hot_event.opening]
+creep_mean = 0.00035739
+creep_most = 0.0017728
+damage = 48.224
+r = 0.29187
+z = -6.2829
+steps = 187
+
+[depth_45.opening.event_900_K.line]
+creep_mean = 2.5639e-08
+creep_most = 2.0795e-07
+damage = 7.0276e-05
+r = 0.0815
+z = -6.3829
+steps = 38
+
+[depth_45.opening.event_900_K.opening]
+creep_mean = 2.3805e-05
+creep_most = 0.00030962
+damage = 1.6775
+r = 0.32562
+z = -6.2813
+steps = 38
+
+[depth_45.opening.event_930_K.line]
+creep_mean = 2.3388e-07
+creep_most = 2.1152e-06
+damage = 0.0011792
+r = 0.0815
+z = -6.3829
+steps = 84
+
+[depth_45.opening.event_930_K.opening]
+creep_mean = 9.7826e-05
+creep_most = 0.0008504
+damage = 7.7108
+r = 0.29187
+z = -6.2829
+steps = 84
+
+[depth_50.vessel.load.flange]
+mean = 1.2379e+07
+mean_used = 0.562
+with_bending = 2.3639e+07
+with_bending_used = 0.74715
+r = 2.8414
+z = 7.5588
+
+[depth_50.vessel.load.head]
+mean = 2.104e+07
+mean_used = 0.96422
+with_bending = 3.0787e+07
+with_bending_used = 0.93568
+r = 2.772
+z = -3.3111
+
+[depth_50.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.93891
+with_bending = 2.0713e+07
+with_bending_used = 0.63283
+r = 2.8414
+z = 2.405
+
+[depth_50.vessel.load.wall]
+mean = 2.0145e+07
+mean_used = 0.92321
+with_bending = 2.0551e+07
+with_bending_used = 0.62787
+r = 2.8414
+z = -1.7249
+
+[depth_50.vessel.faults.flange]
+mean = 3.1511e+07
+mean_used = 1.347
+with_bending = 6.3182e+07
+with_bending_used = 1.7517
+r = 2.8414
+z = 7.5588
+
+[depth_50.vessel.faults.head]
+mean = 2.6572e+07
+mean_used = 1.0682
+with_bending = 3.855e+07
+with_bending_used = 1.0277
+r = 2.772
+z = -3.3111
+
+[depth_50.vessel.faults.salt_ends]
+mean = 2.9926e+07
+mean_used = 1.2798
+with_bending = 3.6398e+07
+with_bending_used = 1.0208
+r = 2.8414
+z = 3.28
+
+[depth_50.vessel.faults.wall]
+mean = 3.0155e+07
+mean_used = 1.2896
+with_bending = 3.1499e+07
+with_bending_used = 0.89805
+r = 2.8414
+z = 6.5787
+
+[depth_50.vessel.faults_900_K.flange]
+mean = 9.2316e+07
+mean_used = 0.59083
+with_bending = 1.6256e+08
+with_bending_used = 0.95577
+r = 2.8429
+z = 8.0873
+
+[depth_50.vessel.faults_900_K.head]
+mean = 2.6572e+07
+mean_used = 0.4578
+with_bending = 3.855e+07
+with_bending_used = 0.44022
+r = 2.772
+z = -3.3111
+
+[depth_50.vessel.faults_900_K.salt_ends]
+mean = 2.9926e+07
+mean_used = 0.54935
+with_bending = 3.6398e+07
+with_bending_used = 0.43795
+r = 2.8414
+z = 3.28
+
+[depth_50.vessel.faults_900_K.wall]
+mean = 3.0155e+07
+mean_used = 0.55353
+with_bending = 3.1499e+07
+with_bending_used = 0.38548
+r = 2.8414
+z = 6.5787
+
+[depth_50.vessel.range.stop.flange]
+range = 1.0654e+08
+used = 0.28615
+r = 2.8414
+z = 7.7255
+
+[depth_50.vessel.range.stop.head]
+range = 1.3479e+08
+used = 0.39332
+r = 0.057221
+z = -4.4427
+
+[depth_50.vessel.range.stop.salt_ends]
+range = 1.5475e+08
+used = 0.45099
+r = 2.8414
+z = 2.955
+
+[depth_50.vessel.range.stop.wall]
+range = 1.0325e+08
+used = 0.30149
+r = 2.8414
+z = 1.7883
+
+[depth_50.vessel.range.all_pumps_fast_coast.flange]
+range = 1.0654e+08
+used = 0.28615
+r = 2.8414
+z = 7.7255
+
+[depth_50.vessel.range.all_pumps_fast_coast.head]
+range = 1.8286e+08
+used = 0.53817
+r = 2.772
+z = -3.3111
+
+[depth_50.vessel.range.all_pumps_fast_coast.salt_ends]
+range = 2.1298e+08
+used = 0.62721
+r = 2.8414
+z = 2.855
+
+[depth_50.vessel.range.all_pumps_fast_coast.wall]
+range = 1.7981e+08
+used = 0.52962
+r = 2.8414
+z = 1.7883
+
+[depth_50.vessel.range.steam_lost_rods_30_s.flange]
+range = 1.0654e+08
+used = 0.28615
+r = 2.8414
+z = 7.7255
+
+[depth_50.vessel.range.steam_lost_rods_30_s.head]
+range = 2.347e+08
+used = 0.81528
+r = 0.057221
+z = -4.4427
+
+[depth_50.vessel.range.steam_lost_rods_30_s.salt_ends]
+range = 2.7074e+08
+used = 0.94127
+r = 2.8414
+z = 2.93
+
+[depth_50.vessel.range.steam_lost_rods_30_s.wall]
+range = 1.9983e+08
+used = 0.6914
+r = 2.8414
+z = 1.7883
+
+[depth_50.vessel.range.coolant_lost_rods_30_s.flange]
+range = 1.0654e+08
+used = 0.28615
+r = 2.8414
+z = 7.7255
+
+[depth_50.vessel.range.coolant_lost_rods_30_s.head]
+range = 2.2375e+08
+used = 0.76491
+r = 0.057221
+z = -4.4427
+
+[depth_50.vessel.range.coolant_lost_rods_30_s.salt_ends]
+range = 2.6807e+08
+used = 0.91975
+r = 2.8414
+z = 2.93
+
+[depth_50.vessel.range.coolant_lost_rods_30_s.wall]
+range = 2.0375e+08
+used = 0.70153
+r = 2.8414
+z = 1.7883
+
+[depth_50.vessel.range.any_two.flange]
+range = 1.0654e+08
+used = 0.28615
+r = 2.8414
+z = 7.7255
+
+[depth_50.vessel.range.any_two.head]
+range = 2.8118e+08
+used = 0.9768
+r = 0.51428
+z = -4.419
+
+[depth_50.vessel.range.any_two.salt_ends]
+range = 3.255e+08
+used = 1.1336
+r = 2.8414
+z = 2.88
+
+[depth_50.vessel.range.any_two.wall]
+range = 2.7167e+08
+used = 0.95572
+r = 2.8414
+z = 1.7883
+
+[depth_50.vessel.years.flange]
+creep_mean = 3.6495e-08
+creep_most = 3.1197e-07
+damage = 0.00016054
+r = 2.8414
+z = 7.6922
+steps = 23
+
+[depth_50.vessel.years.head]
+creep_mean = 0.00026086
+creep_most = 0.0041727
+damage = 6.4928
+r = 0.057221
+z = -4.4427
+steps = 23
+
+[depth_50.vessel.years.salt_ends]
+creep_mean = 0.0011025
+creep_most = 0.010534
+damage = 32.818
+r = 2.8414
+z = 2.98
+steps = 23
+
+[depth_50.vessel.years.wall]
+creep_mean = 6.5823e-06
+creep_most = 0.00034369
+damage = 0.13345
+r = 2.8414
+z = -0.98955
+steps = 23
+
+[depth_50.vessel.hot_event.flange]
+creep_mean = 0.00018789
+creep_most = 0.00074193
+damage = 2.3861
+r = 2.8414
+z = 7.6922
+steps = 221
+
+[depth_50.vessel.hot_event.head]
+creep_mean = 0.00028448
+creep_most = 0.0016367
+damage = 14.307
+r = 0.057221
+z = -4.4427
+steps = 221
+
+[depth_50.vessel.hot_event.salt_ends]
+creep_mean = 8.1567e-05
+creep_most = 0.00084889
+damage = 3.0785
+r = 2.8414
+z = 2.13
+steps = 221
+
+[depth_50.vessel.hot_event.wall]
+creep_mean = 7.0671e-05
+creep_most = 0.00082554
+damage = 2.9357
+r = 2.8414
+z = 1.7883
+steps = 221
+
+[depth_50.vessel.event_900_K.flange]
+creep_mean = 5.2165e-06
+creep_most = 4.0224e-05
+damage = 0.072079
+r = 2.8414
+z = 7.6922
+steps = 36
+
+[depth_50.vessel.event_900_K.head]
+creep_mean = 2.1436e-05
+creep_most = 0.00027116
+damage = 1.3882
+r = 0.057221
+z = -4.4427
+steps = 36
+
+[depth_50.vessel.event_900_K.salt_ends]
+creep_mean = 2.4125e-06
+creep_most = 4.5512e-05
+damage = 0.081298
+r = 2.8414
+z = 2.13
+steps = 36
+
+[depth_50.vessel.event_900_K.wall]
+creep_mean = 2.1198e-06
+creep_most = 4.2908e-05
+damage = 0.074456
+r = 2.8414
+z = 1.7883
+steps = 36
+
+[depth_50.vessel.event_930_K.flange]
+creep_mean = 3.6523e-05
+creep_most = 0.00021858
+damage = 0.53459
+r = 2.8414
+z = 7.6922
+steps = 89
+
+[depth_50.vessel.event_930_K.head]
+creep_mean = 8.8955e-05
+creep_most = 0.00077388
+damage = 4.5893
+r = 0.057221
+z = -4.4427
+steps = 89
+
+[depth_50.vessel.event_930_K.salt_ends]
+creep_mean = 1.8551e-05
+creep_most = 0.0002649
+damage = 0.66054
+r = 2.8414
+z = 2.13
+steps = 89
+
+[depth_50.vessel.event_930_K.wall]
+creep_mean = 1.6641e-05
+creep_most = 0.00025424
+damage = 0.61986
+r = 2.8414
+z = 1.7883
+steps = 89
+
+[depth_50.opening.load.line]
+mean = 6.6752e+06
+mean_used = 0.21695
+with_bending = 7.2018e+06
+with_bending_used = 0.23406
+r = 0.0815
+z = -5.796
+
+[depth_50.opening.load.opening]
+mean = 1.4397e+07
+mean_used = 0.45808
+with_bending = 2.6572e+07
+with_bending_used = 0.84547
+r = 0.10375
+z = -5.6843
+
+[depth_50.opening.faults.line]
+mean = 8.4272e+06
+mean_used = 0.24026
+with_bending = 9.0919e+06
+with_bending_used = 0.2592
+r = 0.0815
+z = -5.796
+
+[depth_50.opening.faults.opening]
+mean = 1.8175e+07
+mean_used = 0.50729
+with_bending = 3.3546e+07
+with_bending_used = 0.93629
+r = 0.10375
+z = -5.6843
+
+[depth_50.opening.faults_900_K.line]
+mean = 8.4272e+06
+mean_used = 0.10313
+with_bending = 9.0919e+06
+with_bending_used = 0.11126
+r = 0.0815
+z = -5.796
+
+[depth_50.opening.faults_900_K.opening]
+mean = 1.8175e+07
+mean_used = 0.2176
+with_bending = 3.3546e+07
+with_bending_used = 0.40162
+r = 0.10375
+z = -5.6843
+
+[depth_50.opening.range.stop.line]
+range = 3.1485e+07
+used = 0.092446
+r = 0.0815
+z = -5.7585
+
+[depth_50.opening.range.stop.opening]
+range = 1.5118e+08
+used = 0.44136
+r = 0.22875
+z = -5.6807
+
+[depth_50.opening.range.all_pumps_fast_coast.line]
+range = 8.9016e+07
+used = 0.2636
+r = 0.0815
+z = -5.7585
+
+[depth_50.opening.range.all_pumps_fast_coast.opening]
+range = 1.9491e+08
+used = 0.57672
+r = 0.10375
+z = -5.6843
+
+[depth_50.opening.range.steam_lost_rods_30_s.line]
+range = 7.5041e+07
+used = 0.24906
+r = 0.0815
+z = -5.7585
+
+[depth_50.opening.range.steam_lost_rods_30_s.opening]
+range = 2.5532e+08
+used = 0.88903
+r = 0.32562
+z = -5.6559
+
+[depth_50.opening.range.coolant_lost_rods_30_s.line]
+range = 8.2999e+07
+used = 0.30824
+r = 0.0815
+z = -5.766
+
+[depth_50.opening.range.coolant_lost_rods_30_s.opening]
+range = 2.4536e+08
+used = 0.83126
+r = 0.32562
+z = -5.6559
+
+[depth_50.opening.range.any_two.line]
+range = 1.5132e+08
+used = 0.55907
+r = 0.0815
+z = -5.7585
+
+[depth_50.opening.range.any_two.opening]
+range = 3.0174e+08
+used = 1.074
+r = 0.10375
+z = -5.6843
+
+[depth_50.opening.years.line]
+creep_mean = 3.6539e-07
+creep_most = 2.3441e-06
+damage = 0.00024458
+r = 0.0815
+z = -5.7585
+steps = 22
+
+[depth_50.opening.years.opening]
+creep_mean = 0.00031755
+creep_most = 0.0053601
+damage = 10.225
+r = 0.32562
+z = -5.6559
+steps = 22
+
+[depth_50.opening.hot_event.line]
+creep_mean = 4.506e-05
+creep_most = 0.0001264
+damage = 0.15614
+r = 0.0815
+z = -5.7585
+steps = 189
+
+[depth_50.opening.hot_event.opening]
+creep_mean = 0.00038084
+creep_most = 0.0017986
+damage = 44.614
+r = 0.29187
+z = -5.6578
+steps = 189
+
+[depth_50.opening.event_900_K.line]
+creep_mean = 2.7617e-08
+creep_most = 2.2413e-07
+damage = 7.6366e-05
+r = 0.0815
+z = -5.7585
+steps = 39
+
+[depth_50.opening.event_900_K.opening]
+creep_mean = 2.5026e-05
+creep_most = 0.00032038
+damage = 1.7807
+r = 0.32562
+z = -5.6559
+steps = 39
+
+[depth_50.opening.event_930_K.line]
+creep_mean = 2.4324e-07
+creep_most = 2.2679e-06
+damage = 0.0012743
+r = 0.0815
+z = -5.7585
+steps = 86
+
+[depth_50.opening.event_930_K.opening]
+creep_mean = 0.00010145
+creep_most = 0.00086759
+damage = 6.9937
+r = 0.29187
+z = -5.6578
+steps = 86
+
+[depth_25_fine.vessel.load.flange]
+mean = 1.1912e+07
+mean_used = 0.54206
+with_bending = 2.3662e+07
+with_bending_used = 0.74517
+r = 2.8414
+z = 7.5672
+
+[depth_25_fine.vessel.load.head]
+mean = 5.4626e+07
+mean_used = 2.507
+with_bending = 1.0326e+08
+with_bending_used = 3.1435
+r = 2.7574
+z = -3.1733
+
+[depth_25_fine.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.94305
+with_bending = 2.0714e+07
+with_bending_used = 0.63564
+r = 2.8414
+z = 2.4113
+
+[depth_25_fine.vessel.load.wall]
+mean = 2.0998e+07
+mean_used = 0.96655
+with_bending = 2.1525e+07
+with_bending_used = 0.66053
+r = 2.8414
+z = -1.7861
+
+[depth_25_fine.vessel.faults.flange]
+mean = 3.15e+07
+mean_used = 1.3466
+with_bending = 6.3344e+07
+with_bending_used = 1.7498
+r = 2.8414
+z = 7.5672
+
+[depth_25_fine.vessel.faults.head]
+mean = 6.8674e+07
+mean_used = 2.7647
+with_bending = 1.2977e+08
+with_bending_used = 3.4655
+r = 2.7574
+z = -3.1733
+
+[depth_25_fine.vessel.faults.salt_ends]
+mean = 2.9884e+07
+mean_used = 1.278
+with_bending = 3.6327e+07
+with_bending_used = 1.0191
+r = 2.8414
+z = 3.2862
+
+[depth_25_fine.vessel.faults.wall]
+mean = 3.0116e+07
+mean_used = 1.2879
+with_bending = 3.1481e+07
+with_bending_used = 0.89751
+r = 2.8414
+z = 6.6384
+
+[depth_25_fine.vessel.faults_900_K.flange]
+mean = 9.3298e+07
+mean_used = 0.58707
+with_bending = 1.6394e+08
+with_bending_used = 0.96708
+r = 2.8421
+z = 8.0814
+
+[depth_25_fine.vessel.faults_900_K.head]
+mean = 6.8674e+07
+mean_used = 1.1845
+with_bending = 1.2977e+08
+with_bending_used = 1.4845
+r = 2.7574
+z = -3.1733
+
+[depth_25_fine.vessel.faults_900_K.salt_ends]
+mean = 2.9884e+07
+mean_used = 0.54857
+with_bending = 3.6327e+07
+with_bending_used = 0.43726
+r = 2.8414
+z = 3.2862
+
+[depth_25_fine.vessel.faults_900_K.wall]
+mean = 3.0116e+07
+mean_used = 0.55282
+with_bending = 3.1481e+07
+with_bending_used = 0.38525
+r = 2.8414
+z = 6.6384
+
+[depth_25_fine.vessel.operation]
+flange = 1.0658e+08
+head = 1.4646e+08
+salt_ends = 1.5562e+08
+wall = 1.0304e+08
+
+[depth_25_fine.opening.load.line]
+mean = 6.6312e+06
+mean_used = 0.21552
+with_bending = 8.3498e+06
+with_bending_used = 0.26774
+r = 0.0815
+z = -11.38
+
+[depth_25_fine.opening.load.opening]
+mean = 2.9852e+07
+mean_used = 0.95314
+with_bending = 5.4228e+07
+with_bending_used = 1.7314
+r = 0.10062
+z = -11.305
+
+[depth_25_fine.opening.faults.line]
+mean = 8.3715e+06
+mean_used = 0.23867
+with_bending = 1.0541e+07
+with_bending_used = 0.29649
+r = 0.0815
+z = -11.38
+
+[depth_25_fine.opening.faults.opening]
+mean = 3.7686e+07
+mean_used = 1.0555
+with_bending = 6.846e+07
+with_bending_used = 1.9174
+r = 0.10062
+z = -11.305
+
+[depth_25_fine.opening.faults_900_K.line]
+mean = 8.3715e+06
+mean_used = 0.10245
+with_bending = 1.0541e+07
+with_bending_used = 0.12721
+r = 0.0815
+z = -11.38
+
+[depth_25_fine.opening.faults_900_K.opening]
+mean = 3.7686e+07
+mean_used = 0.45281
+with_bending = 6.846e+07
+with_bending_used = 0.82256
+r = 0.10062
+z = -11.305
+
+[depth_25_fine.opening.operation]
+line = 2.6406e+07
+opening = 1.6555e+08
+
+[depth_30_fine.vessel.load.flange]
+mean = 1.1919e+07
+mean_used = 0.54235
+with_bending = 2.3679e+07
+with_bending_used = 0.74569
+r = 2.8414
+z = 7.5672
+
+[depth_30_fine.vessel.load.head]
+mean = 4.4526e+07
+mean_used = 2.0421
+with_bending = 7.8498e+07
+with_bending_used = 2.3911
+r = 2.7617
+z = -3.2016
+
+[depth_30_fine.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.94305
+with_bending = 2.0714e+07
+with_bending_used = 0.63564
+r = 2.8414
+z = 2.4113
+
+[depth_30_fine.vessel.load.wall]
+mean = 2.0738e+07
+mean_used = 0.95456
+with_bending = 2.1232e+07
+with_bending_used = 0.65154
+r = 2.8414
+z = -1.7861
+
+[depth_30_fine.vessel.faults.flange]
+mean = 3.1509e+07
+mean_used = 1.347
+with_bending = 6.336e+07
+with_bending_used = 1.7503
+r = 2.8414
+z = 7.5672
+
+[depth_30_fine.vessel.faults.head]
+mean = 5.5957e+07
+mean_used = 2.2512
+with_bending = 9.8605e+07
+with_bending_used = 2.6347
+r = 2.7617
+z = -3.2016
+
+[depth_30_fine.vessel.faults.salt_ends]
+mean = 2.9892e+07
+mean_used = 1.2783
+with_bending = 3.6335e+07
+with_bending_used = 1.0194
+r = 2.8414
+z = 3.2862
+
+[depth_30_fine.vessel.faults.wall]
+mean = 3.0125e+07
+mean_used = 1.2883
+with_bending = 3.1489e+07
+with_bending_used = 0.89776
+r = 2.8414
+z = 6.6384
+
+[depth_30_fine.vessel.faults_900_K.flange]
+mean = 9.3322e+07
+mean_used = 0.58722
+with_bending = 1.6398e+08
+with_bending_used = 0.96732
+r = 2.8421
+z = 8.0814
+
+[depth_30_fine.vessel.faults_900_K.head]
+mean = 5.5957e+07
+mean_used = 0.96449
+with_bending = 9.8605e+07
+with_bending_used = 1.1286
+r = 2.7617
+z = -3.2016
+
+[depth_30_fine.vessel.faults_900_K.salt_ends]
+mean = 2.9892e+07
+mean_used = 0.54872
+with_bending = 3.6335e+07
+with_bending_used = 0.43736
+r = 2.8414
+z = 3.2862
+
+[depth_30_fine.vessel.faults_900_K.wall]
+mean = 3.0125e+07
+mean_used = 0.55297
+with_bending = 3.1489e+07
+with_bending_used = 0.38536
+r = 2.8414
+z = 6.6384
+
+[depth_30_fine.vessel.operation]
+flange = 1.0657e+08
+head = 1.4168e+08
+salt_ends = 1.5562e+08
+wall = 1.0302e+08
+
+[depth_30_fine.opening.load.line]
+mean = 6.6424e+06
+mean_used = 0.21589
+with_bending = 7.419e+06
+with_bending_used = 0.23789
+r = 0.0815
+z = -9.5071
+
+[depth_30_fine.opening.load.opening]
+mean = 2.4806e+07
+mean_used = 0.79192
+with_bending = 4.523e+07
+with_bending_used = 1.444
+r = 0.10062
+z = -9.4313
+
+[depth_30_fine.opening.faults.line]
+mean = 8.3857e+06
+mean_used = 0.23908
+with_bending = 9.3662e+06
+with_bending_used = 0.26345
+r = 0.0815
+z = -9.5071
+
+[depth_30_fine.opening.faults.opening]
+mean = 3.1316e+07
+mean_used = 0.87699
+with_bending = 5.7101e+07
+with_bending_used = 1.5991
+r = 0.10062
+z = -9.4313
+
+[depth_30_fine.opening.faults_900_K.line]
+mean = 8.3857e+06
+mean_used = 0.10262
+with_bending = 9.3662e+06
+with_bending_used = 0.11303
+r = 0.0815
+z = -9.5071
+
+[depth_30_fine.opening.faults_900_K.opening]
+mean = 3.1316e+07
+mean_used = 0.37622
+with_bending = 5.7101e+07
+with_bending_used = 0.68599
+r = 0.10062
+z = -9.4313
+
+[depth_30_fine.opening.operation]
+line = 2.7317e+07
+opening = 1.6036e+08
+
+[depth_35_fine.vessel.load.flange]
+mean = 1.1925e+07
+mean_used = 0.54263
+with_bending = 2.3696e+07
+with_bending_used = 0.74622
+r = 2.8414
+z = 7.5672
+
+[depth_35_fine.vessel.load.head]
+mean = 3.7204e+07
+mean_used = 1.7052
+with_bending = 6.1067e+07
+with_bending_used = 1.8614
+r = 2.7645
+z = -3.2303
+
+[depth_35_fine.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.94305
+with_bending = 2.0714e+07
+with_bending_used = 0.63564
+r = 2.8414
+z = 2.4113
+
+[depth_35_fine.vessel.load.wall]
+mean = 2.0553e+07
+mean_used = 0.94603
+with_bending = 2.1018e+07
+with_bending_used = 0.64498
+r = 2.8414
+z = -1.7861
+
+[depth_35_fine.vessel.faults.flange]
+mean = 3.1518e+07
+mean_used = 1.3473
+with_bending = 6.3377e+07
+with_bending_used = 1.7507
+r = 2.8414
+z = 7.5672
+
+[depth_35_fine.vessel.faults.head]
+mean = 4.6736e+07
+mean_used = 1.879
+with_bending = 7.6662e+07
+with_bending_used = 2.0498
+r = 2.7645
+z = -3.2303
+
+[depth_35_fine.vessel.faults.salt_ends]
+mean = 2.99e+07
+mean_used = 1.2787
+with_bending = 3.6344e+07
+with_bending_used = 1.0196
+r = 2.8414
+z = 3.2862
+
+[depth_35_fine.vessel.faults.wall]
+mean = 3.0133e+07
+mean_used = 1.2886
+with_bending = 3.1498e+07
+with_bending_used = 0.898
+r = 2.8414
+z = 6.6384
+
+[depth_35_fine.vessel.faults_900_K.flange]
+mean = 9.3345e+07
+mean_used = 0.58737
+with_bending = 1.6402e+08
+with_bending_used = 0.96757
+r = 2.8421
+z = 8.0814
+
+[depth_35_fine.vessel.faults_900_K.head]
+mean = 4.6736e+07
+mean_used = 0.80499
+with_bending = 7.6662e+07
+with_bending_used = 0.87812
+r = 2.7645
+z = -3.2303
+
+[depth_35_fine.vessel.faults_900_K.salt_ends]
+mean = 2.99e+07
+mean_used = 0.54887
+with_bending = 3.6344e+07
+with_bending_used = 0.43745
+r = 2.8414
+z = 3.2862
+
+[depth_35_fine.vessel.faults_900_K.wall]
+mean = 3.0133e+07
+mean_used = 0.55312
+with_bending = 3.1498e+07
+with_bending_used = 0.38546
+r = 2.8414
+z = 6.6384
+
+[depth_35_fine.vessel.operation]
+flange = 1.0657e+08
+head = 1.3887e+08
+salt_ends = 1.5562e+08
+wall = 1.0302e+08
+
+[depth_35_fine.opening.load.line]
+mean = 6.6501e+06
+mean_used = 0.21614
+with_bending = 7.0756e+06
+with_bending_used = 0.22997
+r = 0.0815
+z = -8.2102
+
+[depth_35_fine.opening.load.opening]
+mean = 2.12e+07
+mean_used = 0.67673
+with_bending = 3.879e+07
+with_bending_used = 1.2382
+r = 0.10062
+z = -8.0931
+
+[depth_35_fine.opening.faults.line]
+mean = 8.3955e+06
+mean_used = 0.23935
+with_bending = 8.9327e+06
+with_bending_used = 0.25467
+r = 0.0815
+z = -8.2102
+
+[depth_35_fine.opening.faults.opening]
+mean = 2.6764e+07
+mean_used = 0.74942
+with_bending = 4.897e+07
+with_bending_used = 1.3712
+r = 0.10062
+z = -8.0931
+
+[depth_35_fine.opening.faults_900_K.line]
+mean = 8.3955e+06
+mean_used = 0.10274
+with_bending = 8.9327e+06
+with_bending_used = 0.10931
+r = 0.0815
+z = -8.2102
+
+[depth_35_fine.opening.faults_900_K.opening]
+mean = 2.6764e+07
+mean_used = 0.32149
+with_bending = 4.897e+07
+with_bending_used = 0.58824
+r = 0.10062
+z = -8.0931
+
+[depth_35_fine.opening.operation]
+line = 2.7995e+07
+opening = 1.5661e+08
+
+[depth_40_fine.vessel.load.flange]
+mean = 1.1931e+07
+mean_used = 0.54292
+with_bending = 2.3713e+07
+with_bending_used = 0.74675
+r = 2.8414
+z = 7.5672
+
+[depth_40_fine.vessel.load.head]
+mean = 3.0747e+07
+mean_used = 1.409
+with_bending = 4.8209e+07
+with_bending_used = 1.4706
+r = 2.7662
+z = -3.2598
+
+[depth_40_fine.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.94305
+with_bending = 2.0714e+07
+with_bending_used = 0.63564
+r = 2.8414
+z = 2.4113
+
+[depth_40_fine.vessel.load.wall]
+mean = 2.0418e+07
+mean_used = 0.93983
+with_bending = 2.0859e+07
+with_bending_used = 0.64009
+r = 2.8414
+z = -1.7861
+
+[depth_40_fine.vessel.faults.flange]
+mean = 3.1527e+07
+mean_used = 1.3477
+with_bending = 6.3394e+07
+with_bending_used = 1.7512
+r = 2.8414
+z = 7.5672
+
+[depth_40_fine.vessel.faults.head]
+mean = 3.8603e+07
+mean_used = 1.5517
+with_bending = 6.0478e+07
+with_bending_used = 1.6183
+r = 2.7662
+z = -3.2598
+
+[depth_40_fine.vessel.faults.salt_ends]
+mean = 2.9908e+07
+mean_used = 1.279
+with_bending = 3.6352e+07
+with_bending_used = 1.0198
+r = 2.8414
+z = 3.2862
+
+[depth_40_fine.vessel.faults.wall]
+mean = 3.0141e+07
+mean_used = 1.289
+with_bending = 3.1506e+07
+with_bending_used = 0.89824
+r = 2.8414
+z = 6.6384
+
+[depth_40_fine.vessel.faults_900_K.flange]
+mean = 9.3369e+07
+mean_used = 0.58751
+with_bending = 1.6406e+08
+with_bending_used = 0.96781
+r = 2.8421
+z = 8.0814
+
+[depth_40_fine.vessel.faults_900_K.head]
+mean = 3.8603e+07
+mean_used = 0.66478
+with_bending = 6.0478e+07
+with_bending_used = 0.69326
+r = 2.7662
+z = -3.2598
+
+[depth_40_fine.vessel.faults_900_K.salt_ends]
+mean = 2.9908e+07
+mean_used = 0.54902
+with_bending = 3.6352e+07
+with_bending_used = 0.43755
+r = 2.8414
+z = 3.2862
+
+[depth_40_fine.vessel.faults_900_K.wall]
+mean = 3.0141e+07
+mean_used = 0.55327
+with_bending = 3.1506e+07
+with_bending_used = 0.38557
+r = 2.8414
+z = 6.6384
+
+[depth_40_fine.vessel.operation]
+flange = 1.0656e+08
+head = 1.3705e+08
+salt_ends = 1.5562e+08
+wall = 1.0302e+08
+
+[depth_40_fine.opening.load.line]
+mean = 6.6612e+06
+mean_used = 0.2165
+with_bending = 7.1183e+06
+with_bending_used = 0.23135
+r = 0.0815
+z = -7.2029
+
+[depth_40_fine.opening.load.opening]
+mean = 1.8495e+07
+mean_used = 0.59031
+with_bending = 3.3947e+07
+with_bending_used = 1.0835
+r = 0.10062
+z = -7.0895
+
+[depth_40_fine.opening.faults.line]
+mean = 8.4094e+06
+mean_used = 0.23975
+with_bending = 8.9865e+06
+with_bending_used = 0.2562
+r = 0.0815
+z = -7.2029
+
+[depth_40_fine.opening.faults.opening]
+mean = 2.3349e+07
+mean_used = 0.65372
+with_bending = 4.2857e+07
+with_bending_used = 1.1999
+r = 0.10062
+z = -7.0895
+
+[depth_40_fine.opening.faults_900_K.line]
+mean = 8.4094e+06
+mean_used = 0.10291
+with_bending = 8.9865e+06
+with_bending_used = 0.10997
+r = 0.0815
+z = -7.2029
+
+[depth_40_fine.opening.faults_900_K.opening]
+mean = 2.3349e+07
+mean_used = 0.28044
+with_bending = 4.2857e+07
+with_bending_used = 0.51473
+r = 0.10062
+z = -7.0895
+
+[depth_40_fine.opening.operation]
+line = 2.8529e+07
+opening = 1.5378e+08
+
+[depth_45_fine.vessel.load.flange]
+mean = 1.1937e+07
+mean_used = 0.5432
+with_bending = 2.3729e+07
+with_bending_used = 0.74727
+r = 2.8414
+z = 7.5672
+
+[depth_45_fine.vessel.load.head]
+mean = 2.5598e+07
+mean_used = 1.1729
+with_bending = 3.8439e+07
+with_bending_used = 1.1731
+r = 2.7777
+z = -3.2684
+
+[depth_45_fine.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.94305
+with_bending = 2.0714e+07
+with_bending_used = 0.63564
+r = 2.8414
+z = 2.4113
+
+[depth_45_fine.vessel.load.wall]
+mean = 2.0318e+07
+mean_used = 0.93524
+with_bending = 2.0738e+07
+with_bending_used = 0.63637
+r = 2.8414
+z = -1.7861
+
+[depth_45_fine.vessel.faults.flange]
+mean = 3.1536e+07
+mean_used = 1.3481
+with_bending = 6.3411e+07
+with_bending_used = 1.7517
+r = 2.8414
+z = 7.5672
+
+[depth_45_fine.vessel.faults.head]
+mean = 3.2116e+07
+mean_used = 1.2908
+with_bending = 4.8176e+07
+with_bending_used = 1.2897
+r = 2.7777
+z = -3.2684
+
+[depth_45_fine.vessel.faults.salt_ends]
+mean = 2.9916e+07
+mean_used = 1.2794
+with_bending = 3.636e+07
+with_bending_used = 1.0201
+r = 2.8414
+z = 3.2862
+
+[depth_45_fine.vessel.faults.wall]
+mean = 3.0149e+07
+mean_used = 1.2893
+with_bending = 3.1515e+07
+with_bending_used = 0.89848
+r = 2.8414
+z = 6.6384
+
+[depth_45_fine.vessel.faults_900_K.flange]
+mean = 9.3392e+07
+mean_used = 0.58766
+with_bending = 1.6411e+08
+with_bending_used = 0.96805
+r = 2.8421
+z = 8.0814
+
+[depth_45_fine.vessel.faults_900_K.head]
+mean = 3.2116e+07
+mean_used = 0.55299
+with_bending = 4.8176e+07
+with_bending_used = 0.55252
+r = 2.7777
+z = -3.2684
+
+[depth_45_fine.vessel.faults_900_K.salt_ends]
+mean = 2.9916e+07
+mean_used = 0.54917
+with_bending = 3.636e+07
+with_bending_used = 0.43765
+r = 2.8414
+z = 3.2862
+
+[depth_45_fine.vessel.faults_900_K.wall]
+mean = 3.0149e+07
+mean_used = 0.55342
+with_bending = 3.1515e+07
+with_bending_used = 0.38567
+r = 2.8414
+z = 6.6384
+
+[depth_45_fine.vessel.operation]
+flange = 1.0656e+08
+head = 1.3576e+08
+salt_ends = 1.5562e+08
+wall = 1.0302e+08
+
+[depth_45_fine.opening.load.line]
+mean = 6.6736e+06
+mean_used = 0.2169
+with_bending = 7.1615e+06
+with_bending_used = 0.23276
+r = 0.0815
+z = -6.4223
+
+[depth_45_fine.opening.load.opening]
+mean = 1.6391e+07
+mean_used = 0.52309
+with_bending = 3.017e+07
+with_bending_used = 0.96282
+r = 0.10062
+z = -6.3089
+
+[depth_45_fine.opening.faults.line]
+mean = 8.4251e+06
+mean_used = 0.2402
+with_bending = 9.0411e+06
+with_bending_used = 0.25776
+r = 0.0815
+z = -6.4223
+
+[depth_45_fine.opening.faults.opening]
+mean = 2.0693e+07
+mean_used = 0.57927
+with_bending = 3.8088e+07
+with_bending_used = 1.0662
+r = 0.10062
+z = -6.3089
+
+[depth_45_fine.opening.faults_900_K.line]
+mean = 8.4251e+06
+mean_used = 0.1031
+with_bending = 9.0411e+06
+with_bending_used = 0.11064
+r = 0.0815
+z = -6.4223
+
+[depth_45_fine.opening.faults_900_K.opening]
+mean = 2.0693e+07
+mean_used = 0.2485
+with_bending = 3.8088e+07
+with_bending_used = 0.4574
+r = 0.10062
+z = -6.3089
+
+[depth_45_fine.opening.operation]
+line = 2.8968e+07
+opening = 1.5173e+08
+
+[depth_50_fine.vessel.load.flange]
+mean = 1.1944e+07
+mean_used = 0.54348
+with_bending = 2.3746e+07
+with_bending_used = 0.7478
+r = 2.8414
+z = 7.5672
+
+[depth_50_fine.vessel.load.head]
+mean = 2.1042e+07
+mean_used = 0.96857
+with_bending = 3.0825e+07
+with_bending_used = 0.94135
+r = 2.777
+z = -3.2996
+
+[depth_50_fine.vessel.load.salt_ends]
+mean = 2.0488e+07
+mean_used = 0.94305
+with_bending = 2.0714e+07
+with_bending_used = 0.63564
+r = 2.8414
+z = 2.4113
+
+[depth_50_fine.vessel.load.wall]
+mean = 2.0243e+07
+mean_used = 0.9318
+with_bending = 2.0645e+07
+with_bending_used = 0.63351
+r = 2.8414
+z = -1.7861
+
+[depth_50_fine.vessel.faults.flange]
+mean = 3.1545e+07
+mean_used = 1.3485
+with_bending = 6.3427e+07
+with_bending_used = 1.7521
+r = 2.8414
+z = 7.5672
+
+[depth_50_fine.vessel.faults.head]
+mean = 2.6575e+07
+mean_used = 1.073
+with_bending = 3.8594e+07
+with_bending_used = 1.0339
+r = 2.777
+z = -3.2996
+
+[depth_50_fine.vessel.faults.salt_ends]
+mean = 2.9925e+07
+mean_used = 1.2797
+with_bending = 3.6368e+07
+with_bending_used = 1.0203
+r = 2.8414
+z = 3.2862
+
+[depth_50_fine.vessel.faults.wall]
+mean = 3.0157e+07
+mean_used = 1.2897
+with_bending = 3.1523e+07
+with_bending_used = 0.89873
+r = 2.8414
+z = 6.6384
+
+[depth_50_fine.vessel.faults_900_K.flange]
+mean = 9.3416e+07
+mean_used = 0.58781
+with_bending = 1.6415e+08
+with_bending_used = 0.9683
+r = 2.8421
+z = 8.0814
+
+[depth_50_fine.vessel.faults_900_K.head]
+mean = 2.6575e+07
+mean_used = 0.45992
+with_bending = 3.8594e+07
+with_bending_used = 0.44292
+r = 2.777
+z = -3.2996
+
+[depth_50_fine.vessel.faults_900_K.salt_ends]
+mean = 2.9925e+07
+mean_used = 0.54932
+with_bending = 3.6368e+07
+with_bending_used = 0.43775
+r = 2.8414
+z = 3.2862
+
+[depth_50_fine.vessel.faults_900_K.wall]
+mean = 3.0157e+07
+mean_used = 0.55357
+with_bending = 3.1523e+07
+with_bending_used = 0.38577
+r = 2.8414
+z = 6.6384
+
+[depth_50_fine.vessel.operation]
+flange = 1.0655e+08
+head = 1.348e+08
+salt_ends = 1.5562e+08
+wall = 1.0302e+08
+
+[depth_50_fine.opening.load.line]
+mean = 6.6831e+06
+mean_used = 0.21721
+with_bending = 7.1952e+06
+with_bending_used = 0.23384
+r = 0.0815
+z = -5.7941
+
+[depth_50_fine.opening.load.opening]
+mean = 1.4708e+07
+mean_used = 0.46931
+with_bending = 2.714e+07
+with_bending_used = 0.86602
+r = 0.10062
+z = -5.6844
+
+[depth_50_fine.opening.faults.line]
+mean = 8.4372e+06
+mean_used = 0.24054
+with_bending = 9.0836e+06
+with_bending_used = 0.25896
+r = 0.0815
+z = -5.7941
+
+[depth_50_fine.opening.faults.opening]
+mean = 1.8568e+07
+mean_used = 0.51972
+with_bending = 3.4263e+07
+with_bending_used = 0.95904
+r = 0.10062
+z = -5.6844
+
+[depth_50_fine.opening.faults_900_K.line]
+mean = 8.4372e+06
+mean_used = 0.10325
+with_bending = 9.0836e+06
+with_bending_used = 0.11115
+r = 0.0815
+z = -5.7941
+
+[depth_50_fine.opening.faults_900_K.opening]
+mean = 1.8568e+07
+mean_used = 0.22295
+with_bending = 3.4263e+07
+with_bending_used = 0.41141
+r = 0.10062
+z = -5.6844
+
+[depth_50_fine.opening.operation]
+line = 2.9337e+07
+opening = 1.517e+08
+
+[changed.vessel.load.flange]
+mean = 1.1025e+07
+mean_used = 0.34007
+with_bending = 5.8702e+07
+with_bending_used = 0.37301
+r = 2.8429
+z = 8.0473
+
+[changed.vessel.load.head]
+mean = 1.9304e+07
+mean_used = 0.88467
+with_bending = 2.6452e+07
+with_bending_used = 0.82063
+r = 2.7802
+z = -3.3202
+
+[changed.vessel.load.salt_ends]
+mean = 1.3816e+07
+mean_used = 0.63317
+with_bending = 1.3716e+07
+with_bending_used = 0.44187
+r = 2.8414
+z = 3.255
+
+[changed.vessel.load.wall]
+mean = 1.7905e+07
+mean_used = 0.82054
+with_bending = 1.8265e+07
+with_bending_used = 0.55804
+r = 2.8414
+z = -1.7249
+
+[changed.vessel.faults.flange]
+mean = 3.3765e+07
+mean_used = 0.9136
+with_bending = 1.6047e+08
+with_bending_used = 0.89443
+r = 2.8429
+z = 8.0473
+
+[changed.vessel.faults.head]
+mean = 2.4421e+07
+mean_used = 0.98174
+with_bending = 3.3133e+07
+with_bending_used = 0.90167
+r = 2.7802
+z = -3.3202
+
+[changed.vessel.faults.salt_ends]
+mean = 3.3315e+07
+mean_used = 1.4247
+with_bending = 3.7209e+07
+with_bending_used = 1.0515
+r = 2.8414
+z = 3.255
+
+[changed.vessel.faults.wall]
+mean = 3.3446e+07
+mean_used = 1.4299
+with_bending = 3.4057e+07
+with_bending_used = 0.95836
+r = 2.8414
+z = 6.2319
+
+[changed.vessel.faults_900_K.flange]
+mean = 9.6383e+07
+mean_used = 0.53431
+with_bending = 1.6047e+08
+with_bending_used = 0.88956
+r = 2.8429
+z = 8.0473
+
+[changed.vessel.faults_900_K.head]
+mean = 2.4421e+07
+mean_used = 0.42075
+with_bending = 3.3133e+07
+with_bending_used = 0.38647
+r = 2.7802
+z = -3.3202
+
+[changed.vessel.faults_900_K.salt_ends]
+mean = 3.3315e+07
+mean_used = 0.61155
+with_bending = 3.7209e+07
+with_bending_used = 0.4513
+r = 2.8414
+z = 3.255
+
+[changed.vessel.faults_900_K.wall]
+mean = 3.3446e+07
+mean_used = 0.61375
+with_bending = 3.4057e+07
+with_bending_used = 0.41117
+r = 2.8414
+z = 6.2319
+
+[changed.vessel.range.stop.flange]
+range = 5.3086e+07
+used = 0.14258
+r = 3.0327
+z = 8.6655
+
+[changed.vessel.range.stop.head]
+range = 1.0109e+08
+used = 0.2952
+r = 2.8414
+z = -2.2425
+
+[changed.vessel.range.stop.salt_ends]
+range = 9.9963e+07
+used = 0.29197
+r = 2.8414
+z = 2.58
+
+[changed.vessel.range.stop.wall]
+range = 1.0013e+08
+used = 0.29237
+r = 2.8414
+z = -1.7249
+
+[changed.vessel.range.all_pumps_fast_coast.flange]
+range = 5.3086e+07
+used = 0.14258
+r = 3.0327
+z = 8.6655
+
+[changed.vessel.range.all_pumps_fast_coast.head]
+range = 1.8228e+08
+used = 0.53777
+r = 0.058734
+z = -4.5791
+
+[changed.vessel.range.all_pumps_fast_coast.salt_ends]
+range = 2.1291e+08
+used = 0.63086
+r = 2.8414
+z = 2.855
+
+[changed.vessel.range.all_pumps_fast_coast.wall]
+range = 1.7979e+08
+used = 0.52954
+r = 2.8414
+z = 1.7883
+
+[changed.vessel.range.steam_lost_rods_30_s.flange]
+range = 5.3086e+07
+used = 0.14258
+r = 3.0327
+z = 8.6655
+
+[changed.vessel.range.steam_lost_rods_30_s.head]
+range = 1.9684e+08
+used = 0.68105
+r = 2.8414
+z = -2.2425
+
+[changed.vessel.range.steam_lost_rods_30_s.salt_ends]
+range = 1.9173e+08
+used = 0.66348
+r = 2.8414
+z = 2.53
+
+[changed.vessel.range.steam_lost_rods_30_s.wall]
+range = 1.9588e+08
+used = 0.67773
+r = 2.8414
+z = -1.7249
+
+[changed.vessel.range.coolant_lost_rods_30_s.flange]
+range = 5.3086e+07
+used = 0.14258
+r = 3.0327
+z = 8.6655
+
+[changed.vessel.range.coolant_lost_rods_30_s.head]
+range = 2.0078e+08
+used = 0.6913
+r = 2.8414
+z = -2.2425
+
+[changed.vessel.range.coolant_lost_rods_30_s.salt_ends]
+range = 1.9516e+08
+used = 0.67197
+r = 2.8414
+z = 1.8699
+
+[changed.vessel.range.coolant_lost_rods_30_s.wall]
+range = 1.9982e+08
+used = 0.68801
+r = 2.8414
+z = -1.7249
+
+[changed.vessel.range.any_two.flange]
+range = 5.3086e+07
+used = 0.14258
+r = 3.0327
+z = 8.6655
+
+[changed.vessel.range.any_two.head]
+range = 2.809e+08
+used = 0.98166
+r = 0.058734
+z = -4.5791
+
+[changed.vessel.range.any_two.salt_ends]
+range = 3.2523e+08
+used = 1.1485
+r = 2.8414
+z = 2.88
+
+[changed.vessel.range.any_two.wall]
+range = 2.7164e+08
+used = 0.95561
+r = 2.8414
+z = 1.7883
+
+[changed.vessel.years.flange]
+creep_mean = 1.6329e-09
+creep_most = 1.9483e-08
+damage = 6.2196e-07
+r = 2.8414
+z = 6.8605
+steps = 21
+
+[changed.vessel.years.head]
+creep_mean = 1.3874e-05
+creep_most = 0.00043469
+damage = 0.19932
+r = 2.8414
+z = -2.6092
+steps = 21
+
+[changed.vessel.years.salt_ends]
+creep_mean = 4.42e-05
+creep_most = 0.00045291
+damage = 0.24404
+r = 2.8414
+z = 2.805
+steps = 21
+
+[changed.vessel.years.wall]
+creep_mean = 1.4374e-05
+creep_most = 0.00042965
+damage = 0.19592
+r = 2.8414
+z = 1.7065
+steps = 21
+
+[changed.vessel.hot_event.flange]
+creep_mean = 1.5085e-07
+creep_most = 1.6894e-06
+damage = 0.0010442
+r = 2.8414
+z = 6.8605
+steps = 148
+
+[changed.vessel.hot_event.head]
+creep_mean = 8.1235e-05
+creep_most = 0.00083721
+damage = 2.9379
+r = 2.8414
+z = -2.3425
+steps = 148
+
+[changed.vessel.hot_event.salt_ends]
+creep_mean = 9.5856e-05
+creep_most = 0.00087562
+damage = 3.2071
+r = 2.8414
+z = 1.8699
+steps = 148
+
+[changed.vessel.hot_event.wall]
+creep_mean = 9.2554e-05
+creep_most = 0.00087593
+damage = 3.212
+r = 2.8414
+z = 1.7883
+steps = 148
+
+[changed.vessel.event_900_K.flange]
+creep_mean = 1.5224e-09
+creep_most = 1.4864e-08
+damage = 3.07e-06
+r = 2.8414
+z = 6.8605
+steps = 21
+
+[changed.vessel.event_900_K.head]
+creep_mean = 2.4397e-06
+creep_most = 4.578e-05
+damage = 0.081226
+r = 2.8414
+z = -2.4758
+steps = 21
+
+[changed.vessel.event_900_K.salt_ends]
+creep_mean = 2.996e-06
+creep_most = 5.0834e-05
+damage = 0.095033
+r = 2.8414
+z = 1.8699
+steps = 21
+
+[changed.vessel.event_900_K.wall]
+creep_mean = 2.9772e-06
+creep_most = 5.0972e-05
+damage = 0.095421
+r = 2.8414
+z = 1.7883
+steps = 21
+
+[changed.vessel.event_930_K.flange]
+creep_mean = 9.9709e-09
+creep_most = 1.0419e-07
+damage = 3.3993e-05
+r = 2.8414
+z = 6.8605
+steps = 45
+
+[changed.vessel.event_930_K.head]
+creep_mean = 1.8133e-05
+creep_most = 0.00026129
+damage = 0.63897
+r = 2.8414
+z = -2.4092
+steps = 45
+
+[changed.vessel.event_930_K.salt_ends]
+creep_mean = 2.1628e-05
+creep_most = 0.00028155
+damage = 0.7191
+r = 2.8414
+z = 1.8699
+steps = 45
+
+[changed.vessel.event_930_K.wall]
+creep_mean = 2.1447e-05
+creep_most = 0.00028198
+damage = 0.72092
+r = 2.8414
+z = 1.7883
+steps = 45
+
+[changed.opening.load.line]
+mean = 7.0233e+06
+mean_used = 0.22827
+with_bending = 7.7063e+06
+with_bending_used = 0.25047
+r = 0.0815
+z = -5.277
+
+[changed.opening.load.opening]
+mean = 1.4486e+07
+mean_used = 0.46776
+with_bending = 2.7763e+07
+with_bending_used = 0.89645
+r = 0.10375
+z = -5.1694
+
+[changed.opening.faults.line]
+mean = 8.8785e+06
+mean_used = 0.25313
+with_bending = 9.742e+06
+with_bending_used = 0.27774
+r = 0.0815
+z = -5.277
+
+[changed.opening.faults.opening]
+mean = 1.8313e+07
+mean_used = 0.5187
+with_bending = 3.5096e+07
+with_bending_used = 0.99408
+r = 0.10375
+z = -5.1694
+
+[changed.opening.faults_900_K.line]
+mean = 8.8785e+06
+mean_used = 0.10865
+with_bending = 9.742e+06
+with_bending_used = 0.11922
+r = 0.0815
+z = -5.277
+
+[changed.opening.faults_900_K.opening]
+mean = 1.8313e+07
+mean_used = 0.2226
+with_bending = 3.5096e+07
+with_bending_used = 0.4266
+r = 0.10375
+z = -5.1694
+
+[changed.opening.range.stop.line]
+range = 1.0223e+07
+used = 0.030074
+r = 0.0815
+z = -5.262
+
+[changed.opening.range.stop.opening]
+range = 5.2611e+07
+used = 0.15442
+r = 0.32562
+z = -5.1401
+
+[changed.opening.range.all_pumps_fast_coast.line]
+range = 8.9304e+07
+used = 0.26482
+r = 0.0815
+z = -5.2395
+
+[changed.opening.range.all_pumps_fast_coast.opening]
+range = 1.9472e+08
+used = 0.57652
+r = 0.29187
+z = -5.1421
+
+[changed.opening.range.steam_lost_rods_30_s.line]
+range = 5.3764e+07
+used = 0.20025
+r = 0.0815
+z = -5.2395
+
+[changed.opening.range.steam_lost_rods_30_s.opening]
+range = 1.5962e+08
+used = 0.5627
+r = 0.32562
+z = -5.1401
+
+[changed.opening.range.coolant_lost_rods_30_s.line]
+range = 6.9765e+07
+used = 0.29299
+r = 0.0815
+z = -5.2395
+
+[changed.opening.range.coolant_lost_rods_30_s.opening]
+range = 1.4978e+08
+used = 0.51994
+r = 0.32562
+z = -5.1401
+
+[changed.opening.range.any_two.line]
+range = 1.5165e+08
+used = 0.56185
+r = 0.0815
+z = -5.2395
+
+[changed.opening.range.any_two.opening]
+range = 3.0045e+08
+used = 1.0591
+r = 0.29187
+z = -5.1421
+
+[changed.opening.years.line]
+creep_mean = 6.3642e-09
+creep_most = 1.475e-08
+damage = 2.9596e-06
+r = 0.0815
+z = -5.262
+steps = 21
+
+[changed.opening.years.opening]
+creep_mean = 3.9971e-06
+creep_most = 9.7371e-05
+damage = 0.032337
+r = 0.29187
+z = -5.1421
+steps = 21
+
+[changed.opening.hot_event.line]
+creep_mean = 2.5988e-08
+creep_most = 1.1957e-07
+damage = 0.00024158
+r = 0.0815
+z = -5.247
+steps = 87
+
+[changed.opening.hot_event.opening]
+creep_mean = 1.9205e-05
+creep_most = 0.00035506
+damage = 0.89547
+r = 0.27
+z = -5.1458
+steps = 87
+
+[changed.opening.event_900_K.line]
+creep_mean = 1.8594e-10
+creep_most = 5.8044e-10
+damage = 3.9271e-07
+r = 0.0815
+z = -5.2545
+steps = 18
+
+[changed.opening.event_900_K.opening]
+creep_mean = 1.9753e-07
+creep_most = 5.5407e-06
+damage = 0.0058838
+r = 0.29187
+z = -5.1421
+steps = 18
+
+[changed.opening.event_930_K.line]
+creep_mean = 1.2248e-09
+creep_most = 4.5488e-09
+damage = 4.9901e-06
+r = 0.0815
+z = -5.2545
+steps = 23
+
+[changed.opening.event_930_K.opening]
+creep_mean = 1.4582e-06
+creep_most = 4.2023e-05
+damage = 0.070198
+r = 0.29187
+z = -5.1421
+steps = 23
+
+[changed_fine.vessel.load.flange]
+mean = 1.1023e+07
+mean_used = 0.34362
+with_bending = 5.9326e+07
+with_bending_used = 0.37713
+r = 2.8421
+z = 8.0414
+
+[changed_fine.vessel.load.head]
+mean = 1.9305e+07
+mean_used = 0.88859
+with_bending = 2.648e+07
+with_bending_used = 0.82428
+r = 2.7755
+z = -3.3322
+
+[changed_fine.vessel.load.salt_ends]
+mean = 1.3852e+07
+mean_used = 0.63762
+with_bending = 1.3723e+07
+with_bending_used = 0.44181
+r = 2.8414
+z = 3.2487
+
+[changed_fine.vessel.load.wall]
+mean = 1.8058e+07
+mean_used = 0.83121
+with_bending = 1.8417e+07
+with_bending_used = 0.56515
+r = 2.8414
+z = -1.7861
+
+[changed_fine.vessel.faults.flange]
+mean = 3.3606e+07
+mean_used = 0.919
+with_bending = 1.6131e+08
+with_bending_used = 0.8995
+r = 2.8421
+z = 8.0414
+
+[changed_fine.vessel.faults.head]
+mean = 2.4422e+07
+mean_used = 0.9861
+with_bending = 3.3174e+07
+with_bending_used = 0.90581
+r = 2.7755
+z = -3.3322
+
+[changed_fine.vessel.faults.salt_ends]
+mean = 3.3314e+07
+mean_used = 1.4247
+with_bending = 3.72e+07
+with_bending_used = 1.0514
+r = 2.8414
+z = 3.2612
+
+[changed_fine.vessel.faults.wall]
+mean = 3.3447e+07
+mean_used = 1.4299
+with_bending = 3.3908e+07
+with_bending_used = 0.95761
+r = 2.8414
+z = 6.173
+
+[changed_fine.vessel.faults_900_K.flange]
+mean = 9.6471e+07
+mean_used = 0.5348
+with_bending = 1.6131e+08
+with_bending_used = 0.89425
+r = 2.8421
+z = 8.0414
+
+[changed_fine.vessel.faults_900_K.head]
+mean = 2.4422e+07
+mean_used = 0.42267
+with_bending = 3.3174e+07
+with_bending_used = 0.38829
+r = 2.7755
+z = -3.3322
+
+[changed_fine.vessel.faults_900_K.salt_ends]
+mean = 3.3314e+07
+mean_used = 0.61152
+with_bending = 3.72e+07
+with_bending_used = 0.45124
+r = 2.8414
+z = 3.2612
+
+[changed_fine.vessel.faults_900_K.wall]
+mean = 3.3447e+07
+mean_used = 0.61373
+with_bending = 3.3908e+07
+with_bending_used = 0.4109
+r = 2.8414
+z = 6.173
+
+[changed_fine.vessel.range.stop.flange]
+range = 5.4368e+07
+used = 0.14603
+r = 2.9014
+z = 8.8188
+
+[changed_fine.vessel.range.stop.head]
+range = 1.011e+08
+used = 0.29536
+r = 2.8414
+z = -2.2508
+
+[changed_fine.vessel.range.stop.salt_ends]
+range = 9.9964e+07
+used = 0.29211
+r = 2.8414
+z = 2.5737
+
+[changed_fine.vessel.range.stop.wall]
+range = 1.0025e+08
+used = 0.2929
+r = 2.8414
+z = -1.7861
+
+[changed_fine.vessel.range.all_pumps_fast_coast.flange]
+range = 5.4368e+07
+used = 0.14603
+r = 2.9014
+z = 8.8188
+
+[changed_fine.vessel.range.all_pumps_fast_coast.head]
+range = 1.8226e+08
+used = 0.53833
+r = 0.029367
+z = -4.5794
+
+[changed_fine.vessel.range.all_pumps_fast_coast.salt_ends]
+range = 2.1292e+08
+used = 0.63126
+r = 2.8414
+z = 2.8612
+
+[changed_fine.vessel.range.all_pumps_fast_coast.wall]
+range = 1.7964e+08
+used = 0.52963
+r = 2.8414
+z = 1.7678
+
+[changed_fine.vessel.range.steam_lost_rods_30_s.flange]
+range = 5.4368e+07
+used = 0.14603
+r = 2.9014
+z = 8.8188
+
+[changed_fine.vessel.range.steam_lost_rods_30_s.head]
+range = 1.9684e+08
+used = 0.68364
+r = 2.8414
+z = -2.2508
+
+[changed_fine.vessel.range.steam_lost_rods_30_s.salt_ends]
+range = 1.9174e+08
+used = 0.66603
+r = 2.8414
+z = 2.5237
+
+[changed_fine.vessel.range.steam_lost_rods_30_s.wall]
+range = 1.96e+08
+used = 0.68074
+r = 2.8414
+z = -1.7861
+
+[changed_fine.vessel.range.coolant_lost_rods_30_s.flange]
+range = 5.4368e+07
+used = 0.14603
+r = 2.9014
+z = 8.8188
+
+[changed_fine.vessel.range.coolant_lost_rods_30_s.head]
+range = 1.9796e+08
+used = 0.69453
+r = 2.8414
+z = -2.2508
+
+[changed_fine.vessel.range.coolant_lost_rods_30_s.salt_ends]
+range = 1.9537e+08
+used = 0.67557
+r = 2.8414
+z = 1.8087
+
+[changed_fine.vessel.range.coolant_lost_rods_30_s.wall]
+range = 1.9713e+08
+used = 0.69161
+r = 2.8414
+z = -1.7861
+
+[changed_fine.vessel.range.any_two.flange]
+range = 5.4368e+07
+used = 0.14603
+r = 2.9014
+z = 8.8188
+
+[changed_fine.vessel.range.any_two.head]
+range = 2.8087e+08
+used = 0.98569
+r = 0.029367
+z = -4.5794
+
+[changed_fine.vessel.range.any_two.salt_ends]
+range = 3.2523e+08
+used = 1.1513
+r = 2.8414
+z = 2.8738
+
+[changed_fine.vessel.range.any_two.wall]
+range = 2.7143e+08
+used = 0.96066
+r = 2.8414
+z = 1.7678
+
+[changed_fine.vessel.years.flange]
+creep_mean = 2.3531e-09
+creep_most = 2.4885e-08
+damage = 8.5498e-07
+r = 2.8414
+z = 6.8409
+steps = 21
+
+[changed_fine.vessel.years.head]
+creep_mean = 1.3916e-05
+creep_most = 0.0004743
+damage = 0.22556
+r = 2.8414
+z = -2.6008
+steps = 21
+
+[changed_fine.vessel.years.salt_ends]
+creep_mean = 4.4591e-05
+creep_most = 0.0004754
+damage = 0.26233
+r = 2.8414
+z = 2.7987
+steps = 21
+
+[changed_fine.vessel.years.wall]
+creep_mean = 1.4391e-05
+creep_most = 0.00046842
+damage = 0.22144
+r = 2.8414
+z = 1.6861
+steps = 21
+
+[changed_fine.vessel.hot_event.flange]
+creep_mean = 2.0419e-07
+creep_most = 2.0639e-06
+damage = 0.0013089
+r = 2.8414
+z = 6.8409
+steps = 150
+
+[changed_fine.vessel.hot_event.head]
+creep_mean = 8.1407e-05
+creep_most = 0.00085508
+damage = 3.0666
+r = 2.8414
+z = -2.3342
+steps = 150
+
+[changed_fine.vessel.hot_event.salt_ends]
+creep_mean = 9.6078e-05
+creep_most = 0.00089392
+damage = 3.3504
+r = 2.8414
+z = 1.8087
+steps = 150
+
+[changed_fine.vessel.hot_event.wall]
+creep_mean = 9.2267e-05
+creep_most = 0.00089348
+damage = 3.3493
+r = 2.8414
+z = 1.7678
+steps = 150
+
+[changed_fine.vessel.event_900_K.flange]
+creep_mean = 1.9907e-09
+creep_most = 1.7772e-08
+damage = 3.7616e-06
+r = 2.8414
+z = 6.8409
+steps = 21
+
+[changed_fine.vessel.event_900_K.head]
+creep_mean = 2.4407e-06
+creep_most = 4.9424e-05
+damage = 0.090425
+r = 2.8414
+z = -2.4675
+steps = 21
+
+[changed_fine.vessel.event_900_K.salt_ends]
+creep_mean = 2.9983e-06
+creep_most = 5.493e-05
+damage = 0.10599
+r = 2.8414
+z = 1.8087
+steps = 21
+
+[changed_fine.vessel.event_900_K.wall]
+creep_mean = 2.9669e-06
+creep_most = 5.4924e-05
+damage = 0.10597
+r = 2.8414
+z = 1.7678
+steps = 21
+
+[changed_fine.vessel.event_930_K.flange]
+creep_mean = 1.3255e-08
+creep_most = 1.2595e-07
+damage = 4.2174e-05
+r = 2.8414
+z = 6.8409
+steps = 47
+
+[changed_fine.vessel.event_930_K.head]
+creep_mean = 1.8138e-05
+creep_most = 0.00027388
+damage = 0.68402
+r = 2.8414
+z = -2.4175
+steps = 47
+
+[changed_fine.vessel.event_930_K.salt_ends]
+creep_mean = 2.1639e-05
+creep_most = 0.00029496
+damage = 0.77003
+r = 2.8414
+z = 1.8087
+steps = 47
+
+[changed_fine.vessel.event_930_K.wall]
+creep_mean = 2.1372e-05
+creep_most = 0.00029491
+damage = 0.76984
+r = 2.8414
+z = 1.7678
+steps = 47
+
+[changed_fine.opening.load.line]
+mean = 7.0388e+06
+mean_used = 0.22877
+with_bending = 7.7082e+06
+with_bending_used = 0.25053
+r = 0.0815
+z = -5.2751
+
+[changed_fine.opening.load.opening]
+mean = 1.4801e+07
+mean_used = 0.47833
+with_bending = 2.8358e+07
+with_bending_used = 0.91644
+r = 0.10062
+z = -5.1694
+
+[changed_fine.opening.faults.line]
+mean = 8.898e+06
+mean_used = 0.25368
+with_bending = 9.7444e+06
+with_bending_used = 0.27781
+r = 0.0815
+z = -5.2751
+
+[changed_fine.opening.faults.opening]
+mean = 1.8711e+07
+mean_used = 0.53042
+with_bending = 3.5849e+07
+with_bending_used = 1.0162
+r = 0.10062
+z = -5.1694
+
+[changed_fine.opening.faults_900_K.line]
+mean = 8.898e+06
+mean_used = 0.10889
+with_bending = 9.7444e+06
+with_bending_used = 0.11925
+r = 0.0815
+z = -5.2751
+
+[changed_fine.opening.faults_900_K.opening]
+mean = 1.8711e+07
+mean_used = 0.22763
+with_bending = 3.5849e+07
+with_bending_used = 0.43612
+r = 0.10062
+z = -5.1694
+
+[changed_fine.opening.range.stop.line]
+range = 1.0318e+07
+used = 0.030354
+r = 0.0815
+z = -5.2601
+
+[changed_fine.opening.range.stop.opening]
+range = 5.2778e+07
+used = 0.15493
+r = 0.31719
+z = -5.1406
+
+[changed_fine.opening.range.all_pumps_fast_coast.line]
+range = 8.3453e+07
+used = 0.24762
+r = 0.0815
+z = -5.2414
+
+[changed_fine.opening.range.all_pumps_fast_coast.opening]
+range = 1.9515e+08
+used = 0.57891
+r = 0.10062
+z = -5.1694
+
+[changed_fine.opening.range.steam_lost_rods_30_s.line]
+range = 5.0952e+07
+used = 0.19117
+r = 0.0815
+z = -5.2414
+
+[changed_fine.opening.range.steam_lost_rods_30_s.opening]
+range = 1.5995e+08
+used = 0.56513
+r = 0.31719
+z = -5.1406
+
+[changed_fine.opening.range.coolant_lost_rods_30_s.line]
+range = 6.5527e+07
+used = 0.27674
+r = 0.0815
+z = -5.2414
+
+[changed_fine.opening.range.coolant_lost_rods_30_s.opening]
+range = 1.5004e+08
+used = 0.52212
+r = 0.31719
+z = -5.1406
+
+[changed_fine.opening.range.any_two.line]
+range = 1.4183e+08
+used = 0.52763
+r = 0.0815
+z = -5.2414
+
+[changed_fine.opening.range.any_two.opening]
+range = 3.0173e+08
+used = 1.0811
+r = 0.10062
+z = -5.1694
+
+[changed_fine.opening.years.line]
+creep_mean = 6.3925e-09
+creep_most = 1.8723e-08
+damage = 3.5054e-06
+r = 0.0815
+z = -5.2564
+steps = 21
+
+[changed_fine.opening.years.opening]
+creep_mean = 4.6614e-06
+creep_most = 0.00031988
+damage = 0.19935
+r = 0.2725
+z = -5.1444
+steps = 21
+
+[changed_fine.opening.hot_event.line]
+creep_mean = 2.7478e-08
+creep_most = 2.0409e-07
+damage = 0.00035943
+r = 0.0815
+z = -5.2451
+steps = 143
+
+[changed_fine.opening.hot_event.opening]
+creep_mean = 1.9282e-05
+creep_most = 0.00069179
+damage = 2.6214
+r = 0.2725
+z = -5.1444
+steps = 143
+
+[changed_fine.opening.event_900_K.line]
+creep_mean = 1.8834e-10
+creep_most = 8.4554e-10
+damage = 5.129e-07
+r = 0.0815
+z = -5.2526
+steps = 19
+
+[changed_fine.opening.event_900_K.opening]
+creep_mean = 2.3849e-07
+creep_most = 1.8311e-05
+damage = 0.036269
+r = 0.2725
+z = -5.1444
+steps = 19
+
+[changed_fine.opening.event_930_K.line]
+creep_mean = 1.2586e-09
+creep_most = 7.0954e-09
+damage = 6.8485e-06
+r = 0.0815
+z = -5.2489
+steps = 35
+
+[changed_fine.opening.event_930_K.opening]
+creep_mean = 1.7146e-06
+creep_most = 0.00012273
+damage = 0.35726
+r = 0.2725
+z = -5.1444
+steps = 35
+
+[finer_cells_change]
+depth_25_vessel_flange = 0.035166
+depth_25_vessel_head = 0.02917
+depth_25_vessel_salt_ends = 3.7174e-05
+depth_25_vessel_wall = 0.013512
+depth_25_opening_line = 0.074207
+depth_25_opening_opening = 0.021557
+depth_30_vessel_flange = 0.035172
+depth_30_vessel_head = 0.0078884
+depth_30_vessel_salt_ends = 3.7171e-05
+depth_30_vessel_wall = 0.010739
+depth_30_opening_line = 0.072964
+depth_30_opening_opening = 0.021515
+depth_35_vessel_flange = 0.035177
+depth_35_vessel_head = 0.0069282
+depth_35_vessel_salt_ends = 3.7167e-05
+depth_35_vessel_wall = 0.0086597
+depth_35_opening_line = 0.028627
+depth_35_opening_opening = 0.021506
+depth_40_vessel_flange = 0.035183
+depth_40_vessel_head = 0.005742
+depth_40_vessel_salt_ends = 3.7163e-05
+depth_40_vessel_wall = 0.0070716
+depth_40_opening_line = 0.0010544
+depth_40_opening_opening = 0.021536
+depth_45_vessel_flange = 0.035189
+depth_45_vessel_head = 0.011036
+depth_45_vessel_salt_ends = 3.7159e-05
+depth_45_vessel_wall = 0.0058425
+depth_45_opening_line = 0.00070086
+depth_45_opening_opening = 0.021562
+depth_50_vessel_flange = 0.035195
+depth_50_vessel_head = 0.0012369
+depth_50_vessel_salt_ends = 3.7155e-05
+depth_50_vessel_wall = 0.0048811
+depth_50_opening_line = 0.0011874
+depth_50_opening_opening = 0.021593
+changed_vessel_flange = 0.010618
+changed_vessel_head = 0.0010751
+changed_vessel_salt_ends = 0.002628
+changed_vessel_wall = 0.0085537
+changed_opening_line = 0.0021962
+changed_opening_opening = 0.021727
+
+[cover]
+stress = 1.8665e+07
+limit = 1.8616e+08

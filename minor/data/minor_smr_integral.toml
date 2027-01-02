@@ -158,8 +158,20 @@ source = "decided_from_results"
 [coolant_radiator.area]  # m^2 of one
 value = 3.0
 source = "decided_from_results"
-[coolant_radiator.water]  # kg, for seven days
-value = 50e3
+[coolant_radiator.second_area]  # m^2 in each coolant loop, behind a flap that opens by itself when the coolant is hot; for a week without power with the fuel in the vessel
+value = 9.0
+source = "decided_from_results"
+[coolant_radiator.flap_shut]  # K of the coolant beside it
+value = 880.0
+source = "decided_from_results"
+[coolant_radiator.flap_open]
+value = 920.0
+source = "decided_from_results"
+[coolant_radiator.flap_leak]  # share of the heat that passes a shut flap
+value = 0.05
+source = "assumed"
+[coolant_radiator.water]  # kg, for seven days, both loops
+value = 90e3
 source = "decided_from_results"
 
 [ducts.riser]  # inside diameter, one on the axis
@@ -187,15 +199,36 @@ source = "assumed"
 [vessel.corrosion]
 value = 0.003
 source = "assumed"
-[vessel.least_wall]  # 2 in., the wall of that vessel; the pressure asks for more, and a thicker one has more thermal stress
-value = 0.0508
-source = "ORNL-4541, table 3.1"
-[vessel.head_depth_share]  # depth of the lower head over the radius of the vessel
-value = 0.25
-source = "assumed"
+[vessel.least_wall]  # the pressure at the foot of the upright wall asks for 56 mm, and for 59.4 in the worst draw of uncertain data; a thicker wall has more thermal stress. 2 in. in ORNL-4541, table 3.1
+value = 0.060
+source = "decided_from_results"
+[vessel.head_depth_share]  # depth of the lower head over the radius of the vessel; a flatter one bends too much at 978 K (vessel_joints.py)
+value = 0.55
+source = "decided_from_results"
+[vessel.lagging_head]  # share of the heat loss that the lagging under the lower head leaves
+value = 0.7
+source = "decided_from_results"
+[vessel.lagging_openings]  # the same round the drain openings
+value = 0.3
+source = "decided_from_results"
+[vessel.lagging_wall]  # the same on the wall round the end of the salt and over it
+value = 0.2
+source = "decided_from_results"
+[vessel.lagging_below]  # m under the top of the gap where that lagging begins
+value = 0.3
+source = "decided_from_results"
+[vessel.flange_fall]  # m under the flange over which the wall cools down to it
+value = 2.0
+source = "decided_from_results"
+[vessel.flange_height]  # with 0.28 several faults at once at 900 K go 3 % over the limit
+value = 0.32
+source = "decided_from_results"
+[vessel.rare_hot]  # K, for 100 h in a rare event: creep data with a tenth of the life, for metal that saw neutrons
+value = 900.0
+source = "decided_from_results"
 
-[vessel.head_wall]  # lower head, at least; flatter than a half sphere, has to hold at 978 K; 86.8 mm in the worst of 59 draws
-value = 0.088
+[vessel.head_wall]  # lower head, at least; the pressure alone asks for 49 mm at 978 K, and thicker metal creeps more from the heat through it
+value = 0.080
 source = "decided_from_results"
 
 [internals.stub]  # length of the pipe from a module to the gap

@@ -2,57 +2,57 @@
 
 [channels_240]
 plate_over_today = 1
-gas_with_3 = 334.14
-gas_with_2 = 371.63
+gas_with_3 = 333.37
+gas_with_2 = 369.62
 
 [channels_300]
 plate_over_today = 1.25
-gas_with_3 = 325.28
-gas_with_2 = 357.43
+gas_with_3 = 324.81
+gas_with_2 = 355.82
 
 [channels_360]
 plate_over_today = 1.5
-gas_with_3 = 320.23
-gas_with_2 = 347.27
+gas_with_3 = 319.93
+gas_with_2 = 345.95
 
 [channels_420]
 plate_over_today = 1.75
-gas_with_3 = 317.3
-gas_with_2 = 339.78
+gas_with_3 = 317.11
+gas_with_2 = 338.68
 
 [channels_480]
 plate_over_today = 2
-gas_with_3 = 315.59
-gas_with_2 = 334.13
+gas_with_3 = 315.47
+gas_with_2 = 333.21
 
 [channels_540]
 plate_over_today = 2.25
-gas_with_3 = 314.59
-gas_with_2 = 329.79
+gas_with_3 = 314.51
+gas_with_2 = 329.02
 
 [concrete_film]
-film = 5.7025
-gas_before = 334.14
-gas_after = 371.63
-hours_to_the_limit = 0.95979
-surface_after_1_h = 338.79
-surface_after_8_h = 345.2
-surface_after_24_h = 350.29
-surface_after_72_h = 355.93
-surface_after_168_h = 360.04
-surface_after_720_h = 365.96
+film = 5.6345
+gas_before = 333.37
+gas_after = 369.62
+hours_to_the_limit = 1.5048
+surface_after_1_h = 337.81
+surface_after_8_h = 343.97
+surface_after_24_h = 348.87
+surface_after_72_h = 354.33
+surface_after_168_h = 358.3
+surface_after_720_h = 364.07
 
 [concrete_twice_the_film]
-film = 11.405
-gas_before = 334.14
-gas_after = 371.63
-hours_to_the_limit = 0.23992
-surface_after_1_h = 342.57
-surface_after_8_h = 351.75
-surface_after_24_h = 357.38
-surface_after_72_h = 362.31
-surface_after_168_h = 365.22
-surface_after_720_h = 368.82
+film = 11.269
+gas_before = 333.37
+gas_after = 369.62
+hours_to_the_limit = 0.37618
+surface_after_1_h = 341.44
+surface_after_8_h = 350.28
+surface_after_24_h = 355.73
+surface_after_72_h = 360.52
+surface_after_168_h = 363.36
+surface_after_720_h = 366.87
 
 [inlet_of_the_vessel_alone]
-gas = 316.16
+gas = 315.97

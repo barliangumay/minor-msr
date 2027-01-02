@@ -3,23 +3,23 @@
 limit = 338.7
 
 [working_4]
-gas_before = 578.18
-flow = 15.63
-gas_design_day = 320.4
-gas_hot_day = 330.55
+gas_before = 570.93
+flow = 15.48
+gas_design_day = 320.11
+gas_hot_day = 330.25
 
 [working_3]
-gas_before = 581.98
-flow = 15.44
-gas_design_day = 334.14
-gas_hot_day = 344.42
+gas_before = 574.56
+flow = 15.29
+gas_design_day = 333.37
+gas_hot_day = 343.63
 
 [working_2]
-gas_before = 594.64
-flow = 14.87
-gas_design_day = 368.91
-gas_hot_day = 379.05
+gas_before = 586.68
+flow = 14.75
+gas_design_day = 367.12
+gas_hot_day = 377.22
 
 [room]
-cooler = 55.07
+cooler = 55.06
 shaft = 30.43

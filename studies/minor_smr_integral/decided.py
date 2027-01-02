@@ -15,15 +15,16 @@ import containment
 import earthquake_study
 
 from minor.design import creep, vessel_ends
-from minor.design.integral import load_choices, work_out
+from minor.design.integral import load_choices, load_week, week_checks, work_out
 
 HERE = Path(__file__).parent
 HOT = 977.6  # K, as in vessel_ends.py
 
 
 def limits(choices: dict | None = None) -> dict[str, tuple[float, float]]:
-    """{name: (value, limit)}. `choices`: another layout than that of the design file."""
+    """{name: (value, limit)}. `choices`: another layout than that of the design file; its week without power then comes from the quick model."""
     warnings.simplefilter("ignore")
+    as_built = choices is None
     choices = choices or load_choices()
     built = work_out(choices)
     size, vessel = built["size"], choices["vessel"]
@@ -32,7 +33,10 @@ def limits(choices: dict | None = None) -> dict[str, tuple[float, float]]:
     less = copy.deepcopy(choices)
     less["air"]["stacks"] -= 1
     lost = work_out(less)["checks"]
-    out |= {f"{name}_one_cooler_lost": lost[name] for name in ("graphite_without_power", "concrete_warm", "tank_temperature")}
+    out |= {f"{name}_one_cooler_lost": lost[name] for name in ("graphite_without_power", "wall_without_power", "concrete_warm", "tank_temperature")}
+    if as_built:  # one of two coolant loops alive (week.py); with a gas cooler lost, 10 % more decay heat too
+        week = load_week()
+        out |= week_checks(week["plain"], built["checks"]) | {f"{name}_one_cooler_lost": pair for name, pair in week_checks(week["fault"], built["checks"]).items()}
 
     head = vessel_ends.dished_head(built["pressure"], size["inner"], size["head"], creep.allowable(HOT) * vessel["weld_efficiency"])
     out["lower_head"] = (head["needed"] + vessel["corrosion"], size["head_wall"])

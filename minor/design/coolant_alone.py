@@ -16,8 +16,15 @@ def radiated(temperature):
     return EMISSIVITY * STEFAN * (temperature**4 - WATER**4) + STILL_GAS * (temperature - WATER)
 
 
-def cool_down(loop: Network, heat, heated: str, cooled: str, area: float, start: float, end: float, longest: float = 20.0) -> dict[str, np.ndarray]:
-    """`heat(t)` W goes evenly into the pipe `heated`; `area` m^2 of cooler lies along `cooled`. All salt is at `start` K and at rest.
+def opened(temperature, flap: tuple[float, float, float]):
+    """Share of a cooler that radiates behind a flap: K where it is shut, K where it is open, share that is left when it is shut."""
+    shut, wide, leak = flap
+    return leak + (1 - leak) * np.clip((temperature - shut) / (wide - shut), 0, 1)
+
+
+def cool_down(loop: Network, heat, heated: str, cooled: str, area: float, start: float, end: float, longest: float = 20.0,
+              behind: float = 0.0, flap: tuple[float, float, float] = (0.0, 1.0, 1.0)) -> dict[str, np.ndarray]:
+    """`heat(t)` W goes evenly into the pipe `heated`; `area` m^2 of cooler lies along `cooled`, and `behind` m^2 more behind a flap. All salt is at `start` K and at rest.
 
     Second order in time for temperatures, flow implicit; pumps stand still. No latent heat: below the liquidus the numbers mean nothing.
     Rows of t, flow, hottest and coldest salt, salt that leaves the coils, heat taken so far.
@@ -31,7 +38,7 @@ def cool_down(loop: Network, heat, heated: str, cooled: str, area: float, start:
     def change(y, now, flows):
         rate = loop.transport(y, flows)
         rate[hot] += heat(now) / hot_count / capacity[hot]
-        away = radiated(y[cold]) * area / cold_count
+        away = radiated(y[cold]) * (area + behind * opened(y[cold], flap)) / cold_count
         rate[cold] -= away / capacity[cold]
         return rate, away.sum()
 

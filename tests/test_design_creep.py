@@ -78,11 +78,11 @@ def test_the_wall_holds_with_the_shutdown_that_the_design_asks_for():
     path = Path(__file__).parent.parent / "studies/minor_smr_integral/vessel_wall.toml"
     study = tomllib.loads(path.read_text(encoding="utf-8"))
     case = study[f"steam_lost_rods_{load_operation()['steam_loss_shutdown_delay']:g}_s"]
-    assert case["range_59_mm"] < case["limit"]
-    assert study["steam_lost"]["range_59_mm"] > study["steam_lost"]["limit"]  # without rods it does not
+    assert case["range_60_mm"] < case["limit"]
+    assert study["steam_lost"]["range_60_mm"] > study["steam_lost"]["limit"]  # without rods it does not
 
 
 def test_the_wall_holds_when_the_coolant_pumps_stop_and_the_rods_go_in():
     path = Path(__file__).parent.parent / "studies/minor_smr_integral/vessel_wall.toml"
     case = tomllib.loads(path.read_text(encoding="utf-8"))["coolant_lost_rods_30_s"]
-    assert case["range_59_mm"] < case["limit"]
+    assert case["range_60_mm"] < case["limit"]

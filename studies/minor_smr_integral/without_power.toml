@@ -103,36 +103,36 @@ heat_on_coils_after_an_hour = 4.462e+05
 
 [coolers_3_power_100]
 tank_wall = 900.06
-gas_in = 578.23
-gas_outlet = 334.92
-watts = 3.9591e+06
+gas_in = 570.99
+gas_outlet = 334.09
+watts = 3.817e+06
 
 [coolers_2_power_100]
 tank_wall = 900.44
-gas_in = 578.5
-gas_outlet = 372.51
-watts = 3.3527e+06
+gas_in = 571.26
+gas_outlet = 370.44
+watts = 3.2366e+06
 
 [coolers_2_power_75]
 tank_wall = 866.32
-gas_in = 561.89
-gas_outlet = 360.99
-watts = 2.9877e+06
+gas_in = 553.78
+gas_outlet = 359.08
+watts = 2.8647e+06
 
 [coolers_2_power_50]
 tank_wall = 826.73
-gas_in = 543.32
-gas_outlet = 349.73
-watts = 2.5942e+06
+gas_in = 534.08
+gas_outlet = 348.02
+watts = 2.4638e+06
 
 [coolers_2_power_25]
-tank_wall = 736.8
-gas_in = 518.28
-gas_outlet = 339.9
-watts = 2.1481e+06
+tank_wall = 776.87
+gas_in = 511.92
+gas_outlet = 338.1
+watts = 2.048e+06
 
 [coolers_2_power_0]
 tank_wall = 400
-gas_in = 490.55
-gas_outlet = 331.31
-watts = 1.6968e+06
+gas_in = 478.1
+gas_outlet = 330.1
+watts = 1.5536e+06

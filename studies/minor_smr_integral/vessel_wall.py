@@ -58,7 +58,7 @@ def main():
     size, cold = module["size"], limits["inlet_temperature"]
     law, seconds = creep.creep_law(), YEARS * load_limits()["capacity_factor"] * 365.25 * 86400
     layer = next(c for c in tomllib.loads((HERE / "boron_layer.toml").read_text(encoding="utf-8"))["case"] if c["layer"] == size["layer"])
-    flux = module["air"]["heat"] / (2 * math.pi * size["outer"] * 2 * size["end"] + math.pi * size["outer"] ** 2)
+    flux = module["air"]["flux"]
     expansion = (metal_growth(cold + 1) - metal_growth(cold - 1)) / 2
     # of the metal at one temperature, not the mean from room temperature on: the slope of twice the mean used there
     low, high = 5.7e-6 * 1.8, 9.5e-6 * 1.8
@@ -73,7 +73,7 @@ def main():
     weak = replace(law, rupture=(law.rupture[0] - 2 * law.rupture_scatter * cold, *law.rupture[1:]))
     worst = {}
     for wall in (size["wall"], 0.0508, 0.040):
-        load = (module["pressure"] * size["inner"] / wall, module["checks"]["wall_stress"][0] * size["wall"] / wall)
+        load = (module["foot_pressure"] * size["inner"] / wall, module["checks"]["wall_stress"][0] * size["wall"] / wall)
         grid = creep.profile(cold, wall, flux, 1e6 * layer["vessel_heat_mean_W_cm3"], conductivity)
         first = float(creep.equivalent(*map(np.array, load)))
         for name, which, runs, faster in (("mean", law, STOPS, 1.0), ("weak", weak, STOPS, math.exp(2 * law.scatter)), ("no_stops", law, 1, 1.0)):
@@ -82,7 +82,7 @@ def main():
             lines += ["[[life]]", f'alloy = "{name}"', *(f"{k} = {v:.4g}" for k, v in row.items())]
             if wall == size["wall"] and name == "weak":
                 worst = row
-    load = (module["pressure"] * size["inner"] / size["wall"], module["checks"]["wall_stress"][0])
+    load = (module["foot_pressure"] * size["inner"] / size["wall"], module["checks"]["wall_stress"][0])
     ring = module["flow"] / math.pi / (size["inner"] ** 2 - size["reflector"] ** 2)
     salt, wide = load_salt("msre_fuel"), 2 * (size["inner"] - size["reflector"])
     viscosity, conducts = salt.viscosity(cold), salt.conductivity(cold)

@@ -47,7 +47,7 @@ def main():
     size, metal = module["size"], tomllib.loads((HERE / "vessel_wall.toml").read_text(encoding="utf-8"))["metal"]
     layer = next(c for c in tomllib.loads((HERE / "boron_layer.toml").read_text(encoding="utf-8"))["case"] if c["layer"] == size["layer"])
     wall, salt, wide = size["wall"], load_salt("msre_fuel"), 2 * (size["inner"] - size["reflector"])
-    load = (module["pressure"] * size["inner"] / wall, module["checks"]["wall_stress"][0])
+    load = (module["foot_pressure"] * size["inner"] / wall, module["checks"]["wall_stress"][0])
     ring = module["flow"] / math.pi / (size["inner"] ** 2 - size["reflector"] ** 2)
     viscosity, conducts = salt.viscosity(cold), salt.conductivity(cold)
     film = tube_nusselt(ring * wide / viscosity, viscosity * salt.heat_capacity(cold) / conducts) * conducts / wide

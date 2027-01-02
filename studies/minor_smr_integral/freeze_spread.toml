@@ -72,64 +72,76 @@ moved_by = "fuel_density"
 by = 0.00868
 
 [limit.wall_needed]
-value = 0.058379
-limit = 0.059
-used = 0.9895
-median = 0.9872
-worst = 1.047
-worst_value = 0.061784
-missed_in = 22
-met = false
+value = 0.056173
+limit = 0.06
+used = 0.9362
+median = 0.9342
+worst = 0.9908
+worst_value = 0.059448
+missed_in = 0
+met = true
 moved_by = "strength"
-by = 0.0475
+by = 0.0448
 
 [limit.wall_stress]
-value = 1.5081e+07
+value = 1.4693e+07
 limit = 2.413e+07
-used = 0.625
-median = 0.6222
-worst = 0.6605
-worst_value = 1.5205e+07
+used = 0.6089
+median = 0.6064
+worst = 0.6434
+worst_value = 1.4813e+07
 missed_in = 0
 met = true
 moved_by = "strength"
-by = 0.0312
+by = 0.0304
 
 [limit.graphite_without_power]
-value = 1004.1
+value = 966.56
 limit = 1023.1
-used = 0.9814
-median = 0.9849
-worst = 1.008
-worst_value = 1031.8
-missed_in = 3
-met = false
-moved_by = "decay_heat"
-by = 0.0245
-
-[limit.concrete_warm]
-value = 313.76
-limit = 338.7
-used = 0.9264
-median = 0.9265
-worst = 0.9274
-worst_value = 314.1
+used = 0.9447
+median = 0.9448
+worst = 0.9588
+worst_value = 980.98
 missed_in = 0
 met = true
-moved_by = "heat_transfer"
-by = 0.000666
+moved_by = "decay_heat"
+by = 0.0116
 
-[limit.concrete_wall]
-value = 2.0793
-limit = 2.2
-used = 0.9451
-median = 0.9451
-worst = 0.9451
-worst_value = 2.0793
+[limit.wall_without_power]
+value = 875.57
+limit = 900
+used = 0.9729
+median = 0.971
+worst = 0.9938
+worst_value = 894.43
 missed_in = 0
 met = true
 moved_by = "fuel_conductivity"
-by = 8.09e-17
+by = 0.0179
+
+[limit.concrete_warm]
+value = 313.72
+limit = 338.7
+used = 0.9262
+median = 0.9264
+worst = 0.9272
+worst_value = 314.04
+missed_in = 0
+met = true
+moved_by = "heat_transfer"
+by = 0.000614
+
+[limit.concrete_wall]
+value = 2.0774
+limit = 2.2
+used = 0.9443
+median = 0.9443
+worst = 0.9443
+worst_value = 2.0774
+missed_in = 0
+met = true
+moved_by = "fuel_conductivity"
+by = 1.14e-17
 
 [limit.concrete_deck]
 value = 1.7659
@@ -141,14 +153,14 @@ worst_value = 1.7659
 missed_in = 0
 met = true
 moved_by = "fuel_conductivity"
-by = 1.45e-16
+by = 2.04e-16
 
 [limit.tank_fits]
 value = 2.4969
-limit = 3.3439
-used = 0.7467
-median = 0.7467
-worst = 0.7468
+limit = 3.3449
+used = 0.7465
+median = 0.7465
+worst = 0.7466
 worst_value = 2.4972
 missed_in = 0
 met = true
@@ -156,40 +168,40 @@ moved_by = "fuel_density"
 by = 7.67e-05
 
 [limit.tank_temperature]
-value = 973.54
+value = 973.1
 limit = 1033
-used = 0.9424
-median = 0.948
-worst = 0.9802
-worst_value = 1012.6
+used = 0.942
+median = 0.947
+worst = 0.9797
+worst_value = 1012
 missed_in = 0
 met = true
 moved_by = "heat_transfer"
-by = 0.023
+by = 0.0234
 
 [limit.air_passage]
-value = 2.8452
+value = 2.8462
 limit = 7.04
-used = 0.4042
-median = 0.4042
-worst = 0.4042
-worst_value = 2.8452
+used = 0.4043
+median = 0.4043
+worst = 0.4043
+worst_value = 2.8462
 missed_in = 0
 met = true
 moved_by = "fuel_conductivity"
-by = 5.48e-17
+by = 9.31e-17
 
 [limit.drain_time]
-value = 275.07
+value = 269.24
 limit = 600
-used = 0.4585
-median = 0.4584
-worst = 0.4589
-worst_value = 275.36
+used = 0.4487
+median = 0.4487
+worst = 0.4492
+worst_value = 269.51
 missed_in = 0
 met = true
 moved_by = "fuel_viscosity"
-by = 0.000361
+by = 0.000352
 
 [limit.gap_speed]
 value = 1.9615
@@ -204,76 +216,88 @@ moved_by = "fuel_density"
 by = 0.00756
 
 [limit.plate_needed]
-value = 0.038787
+value = 0.03907
 limit = 0.05
-used = 0.7757
-median = 0.7754
-worst = 0.8036
-worst_value = 0.040178
+used = 0.7814
+median = 0.7808
+worst = 0.8095
+worst_value = 0.040475
 missed_in = 0
 met = true
 moved_by = "strength"
-by = 0.0194
+by = 0.0195
 
 [limit.support_stress]
-value = 1.6566e+07
+value = 1.6808e+07
 limit = 2.413e+07
-used = 0.6865
-median = 0.6859
-worst = 0.7366
-worst_value = 1.7019e+07
+used = 0.6966
+median = 0.6955
+worst = 0.7476
+worst_value = 1.7278e+07
 missed_in = 0
 met = true
 moved_by = "strength"
-by = 0.0344
+by = 0.0349
 
 [limit.graphite_without_power_one_cooler_lost]
-value = 1004.7
+value = 978.72
 limit = 1023.1
-used = 0.982
-median = 0.9855
-worst = 1.009
-worst_value = 1032.6
-missed_in = 8
-met = false
+used = 0.9566
+median = 0.9566
+worst = 0.972
+worst_value = 994.47
+missed_in = 0
+met = true
 moved_by = "decay_heat"
-by = 0.0247
+by = 0.0128
+
+[limit.wall_without_power_one_cooler_lost]
+value = 886.33
+limit = 900
+used = 0.9848
+median = 0.9811
+worst = 1.006
+worst_value = 905.2
+missed_in = 4
+met = false
+moved_by = "fuel_conductivity"
+by = 0.0181
 
 [limit.concrete_warm_one_cooler_lost]
-value = 316.16
+value = 315.97
 limit = 338.7
-used = 0.9334
-median = 0.9337
-worst = 0.9365
-worst_value = 317.2
+used = 0.9329
+median = 0.9331
+worst = 0.9358
+worst_value = 316.96
 missed_in = 0
 met = true
 moved_by = "heat_transfer"
-by = 0.00205
+by = 0.00189
 
 [limit.tank_temperature_one_cooler_lost]
-value = 973.73
+value = 973.29
 limit = 1033
-used = 0.9426
-median = 0.9486
-worst = 0.9805
-worst_value = 1012.8
+used = 0.9422
+median = 0.9476
+worst = 0.9799
+worst_value = 1012.2
 missed_in = 0
 met = true
 moved_by = "heat_transfer"
-by = 0.0228
+by = 0.0231
 
 [limit.lower_head]
-value = 0.082024
-limit = 0.088
-used = 0.9321
-median = 0.9299
-worst = 0.9867
-worst_value = 0.086831
+value = 0.04912
+limit = 0.08
+used = 0.614
+median = 0.6126
+worst = 0.649
+worst_value = 0.051918
 missed_in = 0
 met = true
 moved_by = "strength"
-by = 0.045
+by = 0.0289
 
 [limit.wave_in_the_tank]
 value = 0.40502
@@ -288,40 +312,40 @@ moved_by = "fuel_density"
 by = 6.49e-05
 
 [limit.held_graphite_in_the_earthquake]
-value = 2.1535e+07
+value = 2.1851e+07
 limit = 2.413e+07
-used = 0.8925
-median = 0.8917
-worst = 0.9576
-worst_value = 2.2125e+07
+used = 0.9055
+median = 0.9042
+worst = 0.9718
+worst_value = 2.2462e+07
 missed_in = 0
 met = true
 moved_by = "strength"
-by = 0.0447
+by = 0.0454
 
 [limit.vessel_in_the_earthquake]
-value = 2.3468e+07
+value = 2.6336e+07
 limit = 1.4559e+08
-used = 0.1612
-median = 0.1611
-worst = 0.1693
-worst_value = 2.371e+07
+used = 0.1809
+median = 0.1807
+worst = 0.19
+worst_value = 2.6624e+07
 missed_in = 0
 met = true
 moved_by = "strength"
-by = 0.00804
+by = 0.00902
 
 [limit.way_of_the_foot]
-value = 0.0019491
+value = 0.0024751
 limit = 0.05
-used = 0.03898
-median = 0.03895
-worst = 0.03942
-worst_value = 0.001971
+used = 0.0495
+median = 0.04946
+worst = 0.05009
+worst_value = 0.0025045
 missed_in = 0
 met = true
 moved_by = "graphite_density"
-by = 0.000457
+by = 0.000612
 
 [limit.module_in_the_earthquake]
 value = 6.6652e+07
@@ -337,12 +361,12 @@ by = 0.0228
 
 [limit.core_covered_after_a_vessel_leak]
 value = 2.2925
-limit = 2.4005
-used = 0.955
-median = 0.955
-worst = 0.9553
+limit = 2.3194
+used = 0.9884
+median = 0.9884
+worst = 0.9888
 worst_value = 2.2925
 missed_in = 0
 met = true
 moved_by = "fuel_density"
-by = 0.000333
+by = 0.000356

@@ -88,13 +88,13 @@ def heights(choices: dict, coil: Coil, core: dict, limits: dict) -> dict[str, fl
 
 
 def hot_wall(choices: dict, place: dict, salt, limits: dict, circuit_drop: float) -> dict[str, float]:
-    """Thickness against pressure, m: the static head, the gas and the drop from the lower plenum on."""
+    """Pressure at the lowest point, and thickness of the upright wall, m, against that at its own foot: static head, gas and the drop from the lower plenum on."""
     vessel = choices["vessel"]
-    static = salt.density(limits["inlet_temperature"]) * GRAVITY * (place["surface"] + place["end"] + place["head"])
-    pressure = vessel["gas_pressure"] + static + circuit_drop
+    each = salt.density(limits["inlet_temperature"]) * GRAVITY
+    foot = vessel["gas_pressure"] + each * (place["surface"] + place["end"]) + circuit_drop
     strength = vessel["allowable_stress"] * vessel["weld_efficiency"]
-    needed = pressure * place["inner"] / (strength - 0.6 * pressure) + vessel["corrosion"]
-    return {"pressure": pressure, "needed": needed, "wall": max(vessel["least_wall"], math.ceil(needed * 1e3) / 1e3)}
+    needed = foot * place["inner"] / (strength - 0.6 * foot) + vessel["corrosion"]
+    return {"pressure": foot + each * place["head"], "foot": foot, "needed": needed, "wall": max(vessel["least_wall"], math.ceil(needed * 1e3) / 1e3)}
 
 
 def _exponential_integral_2(x: float) -> float:
@@ -195,8 +195,11 @@ class GasCooling:
         self.guard = outer + guard["gap"] + guard["wall"]
         # only the part beside the core and the lower head carries the heat
         self.height = 2 * place["end"]
-        self.vessel_area = 2 * math.pi * outer * self.height + math.pi * outer**2
-        self.area = 2 * math.pi * self.guard * self.height + math.pi * self.guard**2
+        # lagging leaves only a share of the loss of the head and of the uppermost strip of the wall
+        vessel = choices["vessel"]
+        head, side = vessel["lagging_head"], self.height - (1 - vessel["lagging_wall"]) * vessel["lagging_below"]
+        self.vessel_area = 2 * math.pi * outer * side + head * math.pi * outer**2
+        self.area = 2 * math.pi * self.guard * side + head * math.pi * self.guard**2
         self.flow_area = math.pi * ((self.guard + air["gap"]) ** 2 - self.guard**2)
         self.draft = ground + choices["cooler"]["height"]  # from the middle of the core to that of the coolers
         self.exchange = 1 / (2 / air["emissivity"] - 1)
@@ -331,8 +334,20 @@ def salt_volumes(choices: dict, coil: Coil, place: dict, natural: "Natural", lim
 
 @lru_cache
 def build() -> dict:
-    """The module with the choices of the data file."""
-    return work_out(load_choices())
+    """The module with the choices of the data file. The week without power comes from the model in cells, `week_alone`, and not from the quick one."""
+    built = work_out(load_choices())
+    week = load_week()["plain"]
+    return built | {"loss": built["loss"] | week, "checks": built["checks"] | week_checks(week, built["checks"])}
+
+
+def load_week() -> dict[str, dict[str, float]]:
+    """Results of `week_alone` for the design as built: `plain`, and `fault` with several things lost at once. Peaks in K, time in s."""
+    return tomllib.loads((files("minor.data") / "minor_smr_week.toml").read_text(encoding="utf-8"))
+
+
+def week_checks(week: dict[str, float], checks: dict) -> dict[str, tuple[float, float]]:
+    """The two checks of the week without power with the peaks of `week` and the limits that `checks` has."""
+    return {f"{part}_without_power": (week[key], checks[f"{part}_without_power"][1]) for part, key in (("graphite", "peak"), ("wall", "wall_peak"))}
 
 
 def work_out(choices: dict) -> dict:
@@ -377,7 +392,7 @@ def work_out(choices: dict) -> dict:
     weight = sum(masses.values()) * GRAVITY
     bore = 2 * place["inner"]
     stresses = {"weight": weight / (math.pi * (bore + wall) * wall),
-                "pressure_axial": vessel["pressure"] * bore / 4 / wall}
+                "pressure_axial": vessel["foot"] * bore / 4 / wall}
 
     # shield: half of the core density at its edge; the upper deck sees the salt over the core
     density = limits["thermal_power"] / (math.pi * r**2 * 2 * r) / 1e6 / 2  # W/cm^3
@@ -393,6 +408,7 @@ def work_out(choices: dict) -> dict:
     ground = place["cover"] + choices["concrete"]["pipe_space"] + choices["concrete"]["deck"]
     air = GasCooling(choices, place, wall, ground)
     cooling = air.remove(cold)
+    cooling["flux"] = cooling["heat"] / air.vessel_area  # W/m^2 out of the bare wall
     loss = without_power(air, place, masses, limits)
     circulation = []
     for minutes in (10, 60, 1440):
@@ -415,7 +431,7 @@ def work_out(choices: dict) -> dict:
     drained["cooling"] = tubes.remove(salt, 1000.0)
     drained["area"] = tubes.area
     size = place | {
-        "wall": wall, "head_wall": head_wall, "outer": outer, "guard": guard, "guard_wall": choices["guard"]["wall"], "pit": pit,
+        "wall": wall, "head_wall": head_wall, "flange_height": choices["vessel"]["flange_height"], "lagging_below": choices["vessel"]["lagging_below"], "outer": outer, "guard": guard, "guard_wall": choices["guard"]["wall"], "pit": pit,
         "air_gap": choices["air"]["gap"], "silo": pit + concrete["wall"], "deck": concrete["deck"], "ground": ground,
         "pipe_space": concrete["pipe_space"], "stack": choices["air"]["stack"], "stacks": int(choices["air"]["stacks"]),
         "stack_inside": choices["air"]["stack_inside"],
@@ -447,6 +463,7 @@ def work_out(choices: dict) -> dict:
         "wall_needed": (vessel["needed"], wall),
         "wall_stress": (stresses["weight"] + stresses["pressure_axial"], choices["vessel"]["allowable_stress"]),
         "graphite_without_power": (loss["peak"], limits["graphite_temperature_limit"]),
+        "wall_without_power": (loss["wall_peak"], choices["vessel"]["rare_hot"]),
         # the cold gas of normal operation runs along the concrete
         "concrete_warm": (cooling["inlet"], concrete["temperature_limit"]),
         "concrete_wall": (max(side.values()), concrete["wall"]),
@@ -463,7 +480,7 @@ def work_out(choices: dict) -> dict:
                    "plate_needed": (held["plate_needed"], choices["internals"]["plate"]),
                    "support_stress": (max(held["skirt_stress"], held["web_stress"], held["rib_stress"]), min(choices["vessel"]["allowable_stress"], held["skirt_buckling"] / 2))}
     return {"held": held, "cooler_area": air.cooler.area, "size": size, "coil": coil, "duty": duty, "drops": drops, "volumes": volumes, "outside": outside,
-            "fuel_volume": fuel_volume, "pressure": vessel["pressure"], "wall_needed": vessel["needed"], "masses": masses,
+            "fuel_volume": fuel_volume, "pressure": vessel["pressure"], "foot_pressure": vessel["foot"], "wall_needed": vessel["needed"], "masses": masses,
             "stresses": stresses, "side": side, "top": top, "above": above, "air": cooling, "loss": loss, "drained": drained,
             "circulation": circulation, "checks": checks, "pump_head": total / rho / GRAVITY, "flow": whole,
             "pump_power": whole / rho * total / limits["pump_efficiency"] / pumps}
