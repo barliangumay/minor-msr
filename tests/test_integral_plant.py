@@ -1,10 +1,12 @@
 """The plant of the single vessel against its design, and what it does without pumps."""
 
 import math
+import tomllib
+from pathlib import Path
 
 import pytest
 
-from minor.design.integral import build, load_operation
+from minor.design.integral import build, load_choices, load_operation
 from minor.design.integral_plant import block, integral_plant, integral_thermal
 
 
@@ -88,3 +90,15 @@ def test_modules_shown_apart_change_nothing_until_one_is_blocked(steady):
 def test_kinetics_of_another_salt_reach_the_plant():
     plant = integral_plant(integral_thermal(), {"salt_coefficient": -1e-5})
     assert plant.modules["neutronics"].coefficients[0] == -1e-5
+
+
+def test_the_plant_runs_on_the_salt_of_its_own_burnup(steady):
+    studies = Path(__file__).parents[1] / "studies"
+    read = lambda path: tomllib.loads((studies / path).read_text(encoding="utf-8"))["case"]  # noqa: E731
+    salt = next(c for c in read("minor_smr_burnup/coefficients.toml") if c["core"] == "long_life_purge5_vessel3" and c["year"] == 16.5)
+    born = next(c for c in read("minor_smr_plant/kinetics_long_life_purge5_vessel3.toml") if c["year"] == 16.5)
+    neutronics = steady.modules["neutronics"]
+    assert neutronics.coefficients[0] == pytest.approx(salt["salt_coefficient"][0])
+    assert sum(neutronics.coefficients) == pytest.approx(salt["total_coefficient"][0])
+    assert load_choices()["kinetics"]["generation_time"] == born["generation_time"]
+    assert list(load_choices()["kinetics"]["delayed_fractions"]) == born["beta_born"]

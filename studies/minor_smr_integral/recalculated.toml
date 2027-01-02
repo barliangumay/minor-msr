@@ -162,27 +162,41 @@ one_rod_year_30 = 860.27
 [second_shutdown.now]
 rest_0_kg_0 = [1.06594, 0.00067]
 rest_15_kg_0 = [0.90335, 0.00057]
+rest_20_kg_0 = [0.86068, 0.00056]
+rest_25_kg_0 = [0.81996, 0.00056]
+rest_30_kg_0 = [0.78342, 0.00051]
 rest_0_kg_1 = [1.05989, 0.00061]
 rest_15_kg_1 = [0.92184, 0.00053]
+rest_20_kg_1 = [0.88294, 0.00061]
+rest_25_kg_1 = [0.84787, 0.00052]
+rest_30_kg_1 = [0.81607, 0.00052]
 rest_0_kg_30 = [1.04805, 0.00058]
 rest_15_kg_30 = [0.98621, 0.00071]
+rest_20_kg_30 = [0.9697, 0.00063]
+rest_25_kg_30 = [0.95113, 0.00072]
+rest_30_kg_30 = [0.93438, 0.00056]
+rest_0_kg_30_seed1 = [1.05249, 0.00064]
+rest_15_kg_30_seed1 = [0.99251, 0.00072]
+rest_20_kg_30_seed1 = [0.97538, 0.00074]
+rest_25_kg_30_seed1 = [0.9578, 0.0006]
+rest_30_kg_30_seed1 = [0.94056, 0.00065]
 lithium_before_0 = [0.99958, 0.00053]
 lithium_a_fifth_0 = [1.05785, 0.00065]
 
 [transients.now]
 runs = 60
 ran_away = 0
-fuel_high = 1003.5
-graphite_high = 972.12
-wall_high = 913.27
+fuel_high = 1002.9
+graphite_high = 971.84
+wall_high = 913.17
 fuel_low = 746.88
 coolant_low = 675.69
 
 [uncertain.now]
-fuel_high = 1012.4
-graphite_high = 980.39
-wall_high = 928.39
-fuel_low = 737.69
+fuel_high = 1011.5
+graphite_high = 980.02
+wall_high = 928.24
+fuel_low = 737.67
 coolant_low = 668.1
 
 [tank.now]

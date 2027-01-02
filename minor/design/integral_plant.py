@@ -170,5 +170,5 @@ def integral_thermal(coast_time: float | None = None, check_valves: bool | None 
 def integral_plant(thermal: PlantLoops | None = None, kinetics: dict | None = None, **disturbances) -> Plant:
     """MINOR-SMR in one vessel in steady state at full power, ready to be disturbed. `kinetics` replace values of the design file."""
     thermal = thermal or integral_thermal()
-    modules = {"neutronics": smr_kinetics(thermal, **(kinetics or {})), "decay_heat": DecayHeat(mesh=thermal.core_mesh), "thermal": thermal}
+    modules = {"neutronics": smr_kinetics(thermal, **load_choices()["kinetics"] | (kinetics or {})), "decay_heat": DecayHeat(mesh=thermal.core_mesh), "thermal": thermal}
     return Plant(modules, first_guess(thermal, load_limits()["thermal_power"]), **disturbances)

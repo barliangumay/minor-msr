@@ -104,15 +104,18 @@ def reactivity(value: list[float]) -> tuple[float, float]:
     return 1e5 * (1 - 1 / k), 1e5 * error / k**2
 
 
-def coefficients(year: float, weak: bool = False) -> dict[str, float]:
-    """Of the salt alone and of the graphite; the finer runs where there are any. `weak`: both sums two standard errors up."""
+def coefficients(year: float, weak: bool = False) -> dict:
+    """Of the salt alone and of the graphite, and the delayed neutrons of this salt; the finer runs where there are any. `weak`: both sums two standard errors up."""
     study = HERE.parent / "minor_smr_burnup"
     row = next(s for s in tomllib.loads((study / f"{BURNUP}.toml").read_text(encoding="utf-8"))["step"] if s["year"] == year)
     salt, total = (row[k] + 2 * weak * row[f"{k}_sigma"] for k in ("salt_coefficient", "total_coefficient"))
     for case in tomllib.loads((study / "coefficients.toml").read_text(encoding="utf-8"))["case"]:
         if case["core"] == BURNUP and case["year"] == year:
             salt, total = (case[k][0] + 2 * weak * case[k][1] for k in ("salt_coefficient", "total_coefficient"))
-    return {"salt_coefficient": salt, "graphite_coefficient": total - salt}
+    found = tomllib.loads((HERE.parent / "minor_smr_plant" / f"kinetics_{BURNUP}.toml").read_text(encoding="utf-8"))["case"]
+    delayed = next(c for c in found if c["year"] == year)
+    return {"salt_coefficient": salt, "graphite_coefficient": total - salt, "generation_time": delayed["generation_time"],
+            "delayed_fractions": tuple(delayed["beta_born"]), "decay_constants": tuple(delayed["decay_constants"])}
 
 
 def plant_of(values: dict):

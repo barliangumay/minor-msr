@@ -3,10 +3,10 @@
 [fuel_pumps_stop_rods."0"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 976.01, middle = 975.05, bound = 991.94 }
-graphite_high = { nominal = 959.58, middle = 958.32, bound = 974.3 }
+fuel_high = { nominal = 976.05, middle = 975.08, bound = 991.99 }
+graphite_high = { nominal = 959.62, middle = 958.35, bound = 974.34 }
 wall_high = { nominal = 848.55, middle = 848.78, bound = 875.41 }
-fuel_low = { nominal = 746.88, middle = 746.7, bound = 737.23 }
+fuel_low = { nominal = 746.88, middle = 746.71, bound = 737.23 }
 coolant_low = { nominal = 708.45, middle = 708.37, bound = 705.12 }
 fit_fuel_high = 0.994
 shares_fuel_high = { heat_transfer = -0.83, fuel_losses = 0.4, fuel_conductivity = -0.3, fuel_heat_capacity = -0.25, coolant_losses = 0.23 }
@@ -29,9 +29,9 @@ shares_coolant_low = { coolant_losses = -0.92, coolant_heat_capacity = 0.3, fuel
 [feed_of_a_quarter_day."0"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 957.15, middle = 955.8, bound = 973.43 }
+fuel_high = { nominal = 957.16, middle = 955.8, bound = 973.43 }
 graphite_high = { nominal = 951.71, middle = 950.87, bound = 969.24 }
-wall_high = { nominal = 848.81, middle = 847.49, bound = 868.88 }
+wall_high = { nominal = 848.81, middle = 847.5, bound = 868.89 }
 fuel_low = { nominal = 839.43, middle = 838.11, bound = 823.08 }
 coolant_low = { nominal = 708.47, middle = 708.49, bound = 705.15 }
 fit_fuel_high = 0.994
@@ -44,7 +44,7 @@ runs = 59
 ran_away = 0
 fuel_high = { nominal = 939.77, middle = 938.7, bound = 956.66 }
 graphite_high = { nominal = 943.78, middle = 942.78, bound = 960.74 }
-wall_high = { nominal = 910.47, middle = 908.44, bound = 926.16 }
+wall_high = { nominal = 910.52, middle = 908.49, bound = 926.21 }
 fuel_low = { nominal = 839.44, middle = 838.12, bound = 823.09 }
 coolant_low = { nominal = 675.69, middle = 676.48, bound = 668.1 }
 fit_fuel_high = 0.994
@@ -55,7 +55,7 @@ shares_coolant_low = { coast_time = 0.86, coolant_losses = -0.2, coolant_density
 [steam_half_more."0"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 946.72, middle = 946, bound = 963.39 }
+fuel_high = { nominal = 946.74, middle = 946.01, bound = 963.39 }
 graphite_high = { nominal = 951.37, middle = 950.53, bound = 968.09 }
 wall_high = { nominal = 839.49, middle = 838.16, bound = 859.47 }
 fuel_low = { nominal = 827.21, middle = 825.66, bound = 809.18 }
@@ -70,7 +70,7 @@ runs = 59
 ran_away = 0
 fuel_high = { nominal = 939.77, middle = 938.7, bound = 956.66 }
 graphite_high = { nominal = 943.78, middle = 942.78, bound = 960.74 }
-wall_high = { nominal = 903.61, middle = 902.65, bound = 918.35 }
+wall_high = { nominal = 903.63, middle = 902.68, bound = 918.37 }
 fuel_low = { nominal = 839.43, middle = 838.11, bound = 823.08 }
 coolant_low = { nominal = 708.47, middle = 708.49, bound = 705.15 }
 fit_fuel_high = 0.994
@@ -81,11 +81,11 @@ shares_coolant_low = { coolant_losses = -0.94, coolant_heat_capacity = 0.3, dela
 [module_blocked_fuel."0"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 944.92, middle = 943.98, bound = 961.55 }
-graphite_high = { nominal = 944.82, middle = 943.91, bound = 961.71 }
-wall_high = { nominal = 845.81, middle = 844.29, bound = 866.33 }
+fuel_high = { nominal = 944.94, middle = 944, bound = 961.57 }
+graphite_high = { nominal = 944.83, middle = 943.91, bound = 961.71 }
+wall_high = { nominal = 845.82, middle = 844.3, bound = 866.34 }
 fuel_low = { nominal = 839.62, middle = 838.28, bound = 823.29 }
-coolant_low = { nominal = 700.89, middle = 700.94, bound = 697.81 }
+coolant_low = { nominal = 700.88, middle = 700.94, bound = 697.81 }
 fit_fuel_high = 0.994
 shares_fuel_high = { heat_transfer = -0.87, fuel_losses = 0.34, fuel_conductivity = -0.3, coolant_losses = 0.24, coolant_conductivity = -0.2 }
 fit_coolant_low = 0.999
@@ -107,21 +107,21 @@ shares_coolant_low = { coolant_losses = -0.93, coolant_heat_capacity = 0.29, fue
 [fuel_pumps_stop_rods."1"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 977.44, middle = 975.95, bound = 993.42 }
-graphite_high = { nominal = 961.02, middle = 959.49, bound = 975.41 }
+fuel_high = { nominal = 977.78, middle = 976.29, bound = 993.86 }
+graphite_high = { nominal = 961.42, middle = 959.87, bound = 975.8 }
 wall_high = { nominal = 848.56, middle = 848.79, bound = 875.43 }
-fuel_low = { nominal = 747.03, middle = 746.99, bound = 737.32 }
+fuel_low = { nominal = 747.07, middle = 747.07, bound = 737.34 }
 coolant_low = { nominal = 708.45, middle = 708.37, bound = 705.12 }
-fit_fuel_high = 0.993
-shares_fuel_high = { heat_transfer = -0.83, fuel_losses = 0.37, fuel_conductivity = -0.3, fuel_heat_capacity = -0.25, coolant_losses = 0.23 }
+fit_fuel_high = 0.992
+shares_fuel_high = { heat_transfer = -0.84, fuel_losses = 0.36, fuel_conductivity = -0.29, fuel_heat_capacity = -0.25, coolant_losses = 0.23 }
 fit_coolant_low = 0.982
 shares_coolant_low = { coolant_losses = -0.91, coolant_heat_capacity = 0.3, coast_time = 0.058, coolant_density = 0.043, feed_worth = -0.035 }
 
 [one_fuel_pump_stops."1"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 949.9, middle = 948.3, bound = 967.03 }
-graphite_high = { nominal = 952.96, middle = 951.45, bound = 970.18 }
+fuel_high = { nominal = 950.01, middle = 948.4, bound = 967.17 }
+graphite_high = { nominal = 953.06, middle = 951.54, bound = 970.32 }
 wall_high = { nominal = 839.47, middle = 838.15, bound = 859.44 }
 fuel_low = { nominal = 831.2, middle = 831.21, bound = 815.05 }
 coolant_low = { nominal = 706.63, middle = 706.53, bound = 703.34 }
@@ -133,13 +133,13 @@ shares_coolant_low = { coolant_losses = -0.92, coolant_heat_capacity = 0.3, fuel
 [feed_of_a_quarter_day."1"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 961.9, middle = 960.95, bound = 977.42 }
-graphite_high = { nominal = 961.08, middle = 959.48, bound = 981.74 }
-wall_high = { nominal = 852.9, middle = 851.97, bound = 873.01 }
+fuel_high = { nominal = 961.75, middle = 960.76, bound = 977.35 }
+graphite_high = { nominal = 961.08, middle = 959.47, bound = 981.74 }
+wall_high = { nominal = 852.96, middle = 852.03, bound = 873 }
 fuel_low = { nominal = 839.43, middle = 838.11, bound = 823.08 }
 coolant_low = { nominal = 708.47, middle = 708.49, bound = 705.15 }
 fit_fuel_high = 0.993
-shares_fuel_high = { heat_transfer = -0.88, fuel_losses = 0.36, fuel_conductivity = -0.31, coolant_losses = 0.25, coolant_conductivity = -0.2 }
+shares_fuel_high = { heat_transfer = -0.87, fuel_losses = 0.36, fuel_conductivity = -0.31, coolant_losses = 0.25, coolant_conductivity = -0.2 }
 fit_coolant_low = 1
 shares_coolant_low = { coolant_losses = -0.94, coolant_heat_capacity = 0.3, delayed_neutrons = -0.0065, heat_transfer = -0.0064, fuel_conductivity = 0.006 }
 
@@ -148,7 +148,7 @@ runs = 59
 ran_away = 0
 fuel_high = { nominal = 939.77, middle = 938.7, bound = 956.66 }
 graphite_high = { nominal = 943.78, middle = 942.78, bound = 960.74 }
-wall_high = { nominal = 910.81, middle = 908.81, bound = 926.55 }
+wall_high = { nominal = 911.03, middle = 909.04, bound = 926.79 }
 fuel_low = { nominal = 839.44, middle = 838.12, bound = 823.09 }
 coolant_low = { nominal = 675.69, middle = 676.48, bound = 668.1 }
 fit_fuel_high = 0.994
@@ -174,7 +174,7 @@ runs = 59
 ran_away = 0
 fuel_high = { nominal = 939.77, middle = 938.7, bound = 956.66 }
 graphite_high = { nominal = 943.78, middle = 942.78, bound = 960.74 }
-wall_high = { nominal = 903.19, middle = 902.24, bound = 917.92 }
+wall_high = { nominal = 903.3, middle = 902.35, bound = 918.02 }
 fuel_low = { nominal = 839.43, middle = 838.11, bound = 823.08 }
 coolant_low = { nominal = 708.47, middle = 708.49, bound = 705.15 }
 fit_fuel_high = 0.994
@@ -185,15 +185,15 @@ shares_coolant_low = { coolant_losses = -0.94, coolant_heat_capacity = 0.3, dela
 [module_blocked_fuel."1"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 945.71, middle = 944.66, bound = 962.16 }
-graphite_high = { nominal = 945.36, middle = 944.42, bound = 962.16 }
-wall_high = { nominal = 846.09, middle = 844.59, bound = 866.61 }
+fuel_high = { nominal = 945.88, middle = 944.84, bound = 962.33 }
+graphite_high = { nominal = 945.47, middle = 944.51, bound = 962.27 }
+wall_high = { nominal = 846.15, middle = 844.66, bound = 866.69 }
 fuel_low = { nominal = 839.62, middle = 838.28, bound = 823.29 }
-coolant_low = { nominal = 701.1, middle = 701.13, bound = 698 }
+coolant_low = { nominal = 701.12, middle = 701.14, bound = 698.01 }
 fit_fuel_high = 0.994
 shares_fuel_high = { heat_transfer = -0.87, fuel_losses = 0.35, fuel_conductivity = -0.3, coolant_losses = 0.24, coolant_conductivity = -0.2 }
 fit_coolant_low = 0.999
-shares_coolant_low = { coolant_losses = -0.95, coolant_heat_capacity = 0.31, heat_transfer = 0.042, total_coefficient = 0.021, salt_coefficient = 0.017 }
+shares_coolant_low = { coolant_losses = -0.95, coolant_heat_capacity = 0.31, heat_transfer = 0.042, total_coefficient = 0.023, salt_coefficient = 0.017 }
 
 [module_blocked_coolant."1"]
 runs = 59
@@ -211,23 +211,23 @@ shares_coolant_low = { coolant_losses = -0.92, coolant_heat_capacity = 0.29, fue
 [fuel_pumps_stop_rods."5.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 981.32, middle = 981.89, bound = 999.1 }
-graphite_high = { nominal = 964.68, middle = 963.48, bound = 978.28 }
-wall_high = { nominal = 848.57, middle = 848.79, bound = 875.47 }
-fuel_low = { nominal = 747.4, middle = 747.7, bound = 737.53 }
+fuel_high = { nominal = 981.26, middle = 981.79, bound = 999 }
+graphite_high = { nominal = 964.65, middle = 963.46, bound = 978.25 }
+wall_high = { nominal = 848.57, middle = 848.79, bound = 875.46 }
+fuel_low = { nominal = 747.39, middle = 747.69, bound = 737.53 }
 coolant_low = { nominal = 708.45, middle = 708.37, bound = 705.12 }
 fit_fuel_high = 0.973
-shares_fuel_high = { heat_transfer = -0.82, salt_coefficient = 0.33, fuel_conductivity = -0.27, coolant_losses = 0.22, fuel_heat_capacity = -0.21 }
+shares_fuel_high = { heat_transfer = -0.82, salt_coefficient = 0.32, fuel_conductivity = -0.27, coolant_losses = 0.22, fuel_heat_capacity = -0.21 }
 fit_coolant_low = 0.982
 shares_coolant_low = { coolant_losses = -0.91, coolant_heat_capacity = 0.3, coast_time = 0.058, coolant_density = 0.043, feed_worth = -0.035 }
 
 [one_fuel_pump_stops."5.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 950.79, middle = 949.97, bound = 967.65 }
-graphite_high = { nominal = 953.27, middle = 951.63, bound = 970.81 }
+fuel_high = { nominal = 950.76, middle = 949.94, bound = 967.62 }
+graphite_high = { nominal = 953.25, middle = 951.62, bound = 970.78 }
 wall_high = { nominal = 839.47, middle = 838.15, bound = 859.44 }
-fuel_low = { nominal = 831.23, middle = 831.24, bound = 815.08 }
+fuel_low = { nominal = 831.23, middle = 831.24, bound = 815.07 }
 coolant_low = { nominal = 706.65, middle = 706.56, bound = 703.37 }
 fit_fuel_high = 0.993
 shares_fuel_high = { heat_transfer = -0.87, fuel_conductivity = -0.3, coolant_losses = 0.25, fuel_losses = 0.24, coolant_conductivity = -0.2 }
@@ -237,9 +237,9 @@ shares_coolant_low = { coolant_losses = -0.92, coolant_heat_capacity = 0.3, fuel
 [feed_of_a_quarter_day."5.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 960.69, middle = 960.33, bound = 975.77 }
+fuel_high = { nominal = 960.73, middle = 960.36, bound = 975.79 }
 graphite_high = { nominal = 956.94, middle = 955.23, bound = 977.46 }
-wall_high = { nominal = 852.66, middle = 851.91, bound = 872.25 }
+wall_high = { nominal = 852.67, middle = 851.92, bound = 872.28 }
 fuel_low = { nominal = 839.43, middle = 838.11, bound = 823.08 }
 coolant_low = { nominal = 708.47, middle = 708.49, bound = 705.15 }
 fit_fuel_high = 0.993
@@ -252,7 +252,7 @@ runs = 59
 ran_away = 0
 fuel_high = { nominal = 939.77, middle = 938.7, bound = 956.66 }
 graphite_high = { nominal = 943.78, middle = 942.78, bound = 960.74 }
-wall_high = { nominal = 911.84, middle = 909.92, bound = 927.66 }
+wall_high = { nominal = 911.86, middle = 909.95, bound = 927.69 }
 fuel_low = { nominal = 839.44, middle = 838.12, bound = 823.09 }
 coolant_low = { nominal = 675.69, middle = 676.48, bound = 668.1 }
 fit_fuel_high = 0.994
@@ -263,10 +263,10 @@ shares_coolant_low = { coast_time = 0.86, coolant_losses = -0.2, coolant_density
 [steam_half_more."5.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 947.14, middle = 946.32, bound = 963.94 }
+fuel_high = { nominal = 947.14, middle = 946.33, bound = 963.94 }
 graphite_high = { nominal = 951.52, middle = 950.44, bound = 968.66 }
 wall_high = { nominal = 839.49, middle = 838.16, bound = 859.47 }
-fuel_low = { nominal = 826.99, middle = 825.62, bound = 809.02 }
+fuel_low = { nominal = 826.98, middle = 825.62, bound = 809.01 }
 coolant_low = { nominal = 677.23, middle = 677.27, bound = 674.31 }
 fit_fuel_high = 0.993
 shares_fuel_high = { heat_transfer = -0.86, fuel_losses = 0.37, fuel_conductivity = -0.3, coolant_losses = 0.23, fuel_heat_capacity = -0.21 }
@@ -278,7 +278,7 @@ runs = 59
 ran_away = 0
 fuel_high = { nominal = 939.77, middle = 938.7, bound = 956.66 }
 graphite_high = { nominal = 943.78, middle = 942.78, bound = 960.74 }
-wall_high = { nominal = 903.2, middle = 902.24, bound = 917.92 }
+wall_high = { nominal = 903.2, middle = 902.25, bound = 917.92 }
 fuel_low = { nominal = 839.43, middle = 838.11, bound = 823.08 }
 coolant_low = { nominal = 708.47, middle = 708.49, bound = 705.15 }
 fit_fuel_high = 0.994
@@ -289,9 +289,9 @@ shares_coolant_low = { coolant_losses = -0.94, coolant_heat_capacity = 0.3, dela
 [module_blocked_fuel."5.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 947.47, middle = 946.23, bound = 963.65 }
-graphite_high = { nominal = 946.61, middle = 945.34, bound = 963.24 }
-wall_high = { nominal = 846.75, middle = 845.32, bound = 867.27 }
+fuel_high = { nominal = 947.46, middle = 946.22, bound = 963.64 }
+graphite_high = { nominal = 946.6, middle = 945.33, bound = 963.22 }
+wall_high = { nominal = 846.75, middle = 845.32, bound = 867.26 }
 fuel_low = { nominal = 839.62, middle = 838.28, bound = 823.29 }
 coolant_low = { nominal = 701.19, middle = 701.2, bound = 698.1 }
 fit_fuel_high = 0.994
@@ -302,7 +302,7 @@ shares_coolant_low = { coolant_losses = -0.96, coolant_heat_capacity = 0.31, tot
 [module_blocked_coolant."5.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 940.11, middle = 938.98, bound = 956.66 }
+fuel_high = { nominal = 940.12, middle = 938.98, bound = 956.66 }
 graphite_high = { nominal = 943.78, middle = 942.78, bound = 960.74 }
 wall_high = { nominal = 849.58, middle = 849.18, bound = 868.95 }
 fuel_low = { nominal = 826.47, middle = 824.77, bound = 808.95 }
@@ -315,39 +315,39 @@ shares_coolant_low = { coolant_losses = -0.92, coolant_heat_capacity = 0.29, fue
 [fuel_pumps_stop_rods."16.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 990.54, middle = 989.43, bound = 1010.6 }
-graphite_high = { nominal = 967.8, middle = 966.57, bound = 981.26 }
+fuel_high = { nominal = 989.9, middle = 988.85, bound = 1009.8 }
+graphite_high = { nominal = 967.54, middle = 966.3, bound = 981 }
 wall_high = { nominal = 848.58, middle = 848.8, bound = 875.5 }
-fuel_low = { nominal = 747.7, middle = 748.24, bound = 737.7 }
+fuel_low = { nominal = 747.68, middle = 748.2, bound = 737.68 }
 coolant_low = { nominal = 708.45, middle = 708.37, bound = 705.12 }
-fit_fuel_high = 0.99
-shares_fuel_high = { heat_transfer = -0.76, salt_coefficient = 0.44, fuel_conductivity = -0.27, coolant_losses = 0.23, coast_time = -0.21 }
+fit_fuel_high = 0.989
+shares_fuel_high = { heat_transfer = -0.76, salt_coefficient = 0.43, fuel_conductivity = -0.27, coolant_losses = 0.23, coast_time = -0.2 }
 fit_coolant_low = 0.982
 shares_coolant_low = { coolant_losses = -0.91, coolant_heat_capacity = 0.3, coast_time = 0.058, coolant_density = 0.043, feed_worth = -0.035 }
 
 [one_fuel_pump_stops."16.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 952.31, middle = 951.47, bound = 968.49 }
-graphite_high = { nominal = 952.97, middle = 951.55, bound = 970.1 }
+fuel_high = { nominal = 952.2, middle = 951.37, bound = 968.38 }
+graphite_high = { nominal = 952.89, middle = 951.49, bound = 970.01 }
 wall_high = { nominal = 839.47, middle = 838.15, bound = 859.44 }
 fuel_low = { nominal = 831.24, middle = 831.26, bound = 815.09 }
 coolant_low = { nominal = 706.66, middle = 706.57, bound = 703.38 }
 fit_fuel_high = 0.994
-shares_fuel_high = { heat_transfer = -0.88, fuel_conductivity = -0.3, coolant_losses = 0.25, fuel_losses = 0.23, fuel_heat_capacity = -0.2 }
+shares_fuel_high = { heat_transfer = -0.88, fuel_conductivity = -0.3, coolant_losses = 0.25, fuel_losses = 0.23, coolant_conductivity = -0.2 }
 fit_coolant_low = 0.999
 shares_coolant_low = { coolant_losses = -0.92, coolant_heat_capacity = 0.3, fuel_viscosity = -0.075, fuel_conductivity = 0.04, fuel_heat_capacity = 0.029 }
 
 [feed_of_a_quarter_day."16.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 955.54, middle = 954.44, bound = 971.24 }
-graphite_high = { nominal = 952.55, middle = 951.45, bound = 969.65 }
+fuel_high = { nominal = 955.72, middle = 954.68, bound = 971.41 }
+graphite_high = { nominal = 952.5, middle = 951.4, bound = 969.61 }
 wall_high = { nominal = 849.37, middle = 848.42, bound = 868.88 }
 fuel_low = { nominal = 839.43, middle = 838.11, bound = 823.08 }
 coolant_low = { nominal = 708.47, middle = 708.49, bound = 705.15 }
-fit_fuel_high = 0.993
-shares_fuel_high = { heat_transfer = -0.87, fuel_losses = 0.35, fuel_conductivity = -0.3, coolant_losses = 0.25, coolant_conductivity = -0.2 }
+fit_fuel_high = 0.994
+shares_fuel_high = { heat_transfer = -0.87, fuel_losses = 0.35, fuel_conductivity = -0.31, coolant_losses = 0.25, coolant_conductivity = -0.2 }
 fit_coolant_low = 1
 shares_coolant_low = { coolant_losses = -0.94, coolant_heat_capacity = 0.3, delayed_neutrons = -0.0065, heat_transfer = -0.0064, fuel_conductivity = 0.006 }
 
@@ -356,7 +356,7 @@ runs = 59
 ran_away = 0
 fuel_high = { nominal = 939.77, middle = 938.7, bound = 956.66 }
 graphite_high = { nominal = 943.78, middle = 942.78, bound = 960.74 }
-wall_high = { nominal = 912.57, middle = 910.81, bound = 928.67 }
+wall_high = { nominal = 912.49, middle = 910.71, bound = 928.56 }
 fuel_low = { nominal = 839.44, middle = 838.12, bound = 823.09 }
 coolant_low = { nominal = 675.69, middle = 676.48, bound = 668.1 }
 fit_fuel_high = 0.994
@@ -367,11 +367,11 @@ shares_coolant_low = { coast_time = 0.86, coolant_losses = -0.2, coolant_density
 [steam_half_more."16.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 947.55, middle = 946.8, bound = 963.89 }
+fuel_high = { nominal = 947.5, middle = 946.75, bound = 963.85 }
 graphite_high = { nominal = 950.82, middle = 949.86, bound = 967.65 }
 wall_high = { nominal = 839.49, middle = 838.16, bound = 859.47 }
-fuel_low = { nominal = 826.23, middle = 824.91, bound = 808.29 }
-coolant_low = { nominal = 677.08, middle = 677.19, bound = 674.16 }
+fuel_low = { nominal = 826.29, middle = 824.97, bound = 808.35 }
+coolant_low = { nominal = 677.09, middle = 677.21, bound = 674.17 }
 fit_fuel_high = 0.994
 shares_fuel_high = { heat_transfer = -0.87, fuel_losses = 0.37, fuel_conductivity = -0.3, coolant_losses = 0.23, fuel_heat_capacity = -0.21 }
 fit_coolant_low = 0.999
@@ -382,7 +382,7 @@ runs = 59
 ran_away = 0
 fuel_high = { nominal = 939.77, middle = 938.7, bound = 956.66 }
 graphite_high = { nominal = 943.78, middle = 942.78, bound = 960.74 }
-wall_high = { nominal = 903.21, middle = 902.25, bound = 917.92 }
+wall_high = { nominal = 903.14, middle = 902.19, bound = 917.86 }
 fuel_low = { nominal = 839.43, middle = 838.11, bound = 823.08 }
 coolant_low = { nominal = 708.47, middle = 708.49, bound = 705.15 }
 fit_fuel_high = 0.994
@@ -393,24 +393,24 @@ shares_coolant_low = { coolant_losses = -0.94, coolant_heat_capacity = 0.3, dela
 [module_blocked_fuel."16.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 948.93, middle = 947.72, bound = 965.17 }
-graphite_high = { nominal = 947.5, middle = 946.21, bound = 964.13 }
-wall_high = { nominal = 847.31, middle = 845.9, bound = 867.92 }
+fuel_high = { nominal = 948.83, middle = 947.62, bound = 965.07 }
+graphite_high = { nominal = 947.38, middle = 946.1, bound = 964.01 }
+wall_high = { nominal = 847.28, middle = 845.87, bound = 867.87 }
 fuel_low = { nominal = 839.62, middle = 838.28, bound = 823.29 }
-coolant_low = { nominal = 700.96, middle = 701.06, bound = 697.86 }
+coolant_low = { nominal = 700.96, middle = 701.05, bound = 697.86 }
 fit_fuel_high = 0.994
 shares_fuel_high = { heat_transfer = -0.87, fuel_losses = 0.36, fuel_conductivity = -0.3, coolant_losses = 0.24, coolant_conductivity = -0.19 }
 fit_coolant_low = 0.999
-shares_coolant_low = { coolant_losses = -0.96, coolant_heat_capacity = 0.31, salt_coefficient = -0.07, heat_transfer = 0.046, total_coefficient = 0.034 }
+shares_coolant_low = { coolant_losses = -0.96, coolant_heat_capacity = 0.31, salt_coefficient = -0.068, heat_transfer = 0.046, total_coefficient = 0.033 }
 
 [module_blocked_coolant."16.5"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 941.24, middle = 939.9, bound = 957.57 }
+fuel_high = { nominal = 941.16, middle = 939.81, bound = 957.48 }
 graphite_high = { nominal = 943.78, middle = 942.78, bound = 960.74 }
 wall_high = { nominal = 849.58, middle = 849.18, bound = 868.95 }
-fuel_low = { nominal = 826.31, middle = 824.73, bound = 808.84 }
-coolant_low = { nominal = 700.01, middle = 700.04, bound = 696.74 }
+fuel_low = { nominal = 826.33, middle = 824.74, bound = 808.86 }
+coolant_low = { nominal = 700.02, middle = 700.05, bound = 696.74 }
 fit_fuel_high = 0.994
 shares_fuel_high = { heat_transfer = -0.88, fuel_losses = 0.32, fuel_conductivity = -0.3, coolant_losses = 0.24, coolant_conductivity = -0.2 }
 fit_coolant_low = 0.999
@@ -419,25 +419,25 @@ shares_coolant_low = { coolant_losses = -0.93, coolant_heat_capacity = 0.29, fue
 [module_blocked_fuel."30"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 948.77, middle = 947.55, bound = 964.74 }
-graphite_high = { nominal = 947.4, middle = 946.02, bound = 963.89 }
-wall_high = { nominal = 847.25, middle = 845.88, bound = 867.74 }
+fuel_high = { nominal = 948.64, middle = 947.33, bound = 964.59 }
+graphite_high = { nominal = 947.25, middle = 945.88, bound = 963.74 }
+wall_high = { nominal = 847.2, middle = 845.84, bound = 867.68 }
 fuel_low = { nominal = 839.62, middle = 838.28, bound = 823.29 }
-coolant_low = { nominal = 701, middle = 701.04, bound = 697.83 }
+coolant_low = { nominal = 700.99, middle = 701.03, bound = 697.82 }
 fit_fuel_high = 0.994
 shares_fuel_high = { heat_transfer = -0.86, fuel_losses = 0.35, fuel_conductivity = -0.3, coolant_losses = 0.24, coolant_conductivity = -0.19 }
 fit_coolant_low = 0.999
-shares_coolant_low = { coolant_losses = -0.96, coolant_heat_capacity = 0.31, salt_coefficient = -0.093, heat_transfer = 0.048, total_coefficient = 0.047 }
+shares_coolant_low = { coolant_losses = -0.96, coolant_heat_capacity = 0.31, salt_coefficient = -0.09, heat_transfer = 0.047, total_coefficient = 0.045 }
 
 [module_blocked_coolant."30"]
 runs = 59
 ran_away = 0
-fuel_high = { nominal = 941.12, middle = 939.71, bound = 957.22 }
-graphite_high = { nominal = 943.78, middle = 942.84, bound = 960.74 }
+fuel_high = { nominal = 940.99, middle = 939.58, bound = 957.08 }
+graphite_high = { nominal = 943.78, middle = 942.82, bound = 960.74 }
 wall_high = { nominal = 849.58, middle = 849.18, bound = 868.95 }
-fuel_low = { nominal = 826.34, middle = 824.76, bound = 808.86 }
-coolant_low = { nominal = 700.02, middle = 700.06, bound = 696.71 }
+fuel_low = { nominal = 826.37, middle = 824.79, bound = 808.89 }
+coolant_low = { nominal = 700.03, middle = 700.07, bound = 696.72 }
 fit_fuel_high = 0.994
-shares_fuel_high = { heat_transfer = -0.87, fuel_losses = 0.32, fuel_conductivity = -0.3, coolant_losses = 0.24, coolant_conductivity = -0.2 }
+shares_fuel_high = { heat_transfer = -0.87, fuel_losses = 0.31, fuel_conductivity = -0.3, coolant_losses = 0.24, coolant_conductivity = -0.2 }
 fit_coolant_low = 0.999
 shares_coolant_low = { coolant_losses = -0.93, coolant_heat_capacity = 0.29, fuel_losses = -0.12, fuel_heat_capacity = 0.062, fuel_viscosity = -0.055 }

@@ -66,14 +66,16 @@ def main():
     ruled = [with_rules(f["run"]) for f in both("old_salt")]
     spread = [{k: (max if k.endswith("high") else min)(row[k]["bound"] for row in u.values()) for k in ("fuel_high", "graphite_high", "wall_high", "fuel_low", "coolant_low")} for u in uncertain]
     in_tank = [max(r[k] + 3 * r[f"{k}_sigma"] for r in t["year"] for k in ("keff", "keff_cold")) for t in tank]
-    shut = [{y: s["keff"][f"rest_15_kg_{y}"] for y in (0, 1, 30)} for s in second]
+    mass = 15.0 if GROOVE else read(HERE.parents[1] / "minor" / "data" / "minor_smr_integral.toml")["second_shutdown"]["salt"]["value"]
+    shut = [v for k, v in second[1]["keff"].items() if k.startswith(f"rest_{mass:g}_kg_")]  # every age, and the second burnup
+    run_in = second[1]["line"].get(f"kg_{mass:g}", second[1]["line"])  # one mass only before round 39
     steam = {float(k.removeprefix("year_")): v["steam_ratio_400"] for k, v in flat(tritium[1]["purer"]).items()}
     hole = [r["hole"]["all"] for r in rods]
     met = {
         "Z1": burnt[NOW]["last_year"] == 30 and burnt[NOW]["fed"] <= 1.03 * burnt[LITHIUM]["fed"],
         "Z2": all(c["finer"] and sum(c["total_coefficient"]) + c["total_coefficient"][1] < 0 for c in slopes[NOW].values()),
         "Z3_L1": hole[1]["least_below_critical"] >= 1000, "Z3_L2": hole[1]["guides_cost_mean"] <= 500, "Z3_L3": hole[1]["fall_s"] <= 20, "Z3_L4": hole[1]["L4"], "Z3_L5": hole[1]["L5"],
-        "Z4": all(k + 3 * s <= 0.995 for k, s in shut[1].values()) and second[1]["line"]["seconds"] <= 60 and second[1]["line"]["bf3_pressure"] <= 40e3,
+        "Z4": all(k + 3 * s <= 0.995 for k, s in shut) and run_in["seconds"] <= 60 and run_in["bf3_pressure"] <= 40e3,
         "Z5_ages": not ruled[1]["ran_away"] and within(ruled[1]), "Z5_uncertain": within(spread[1]), "Z5_wall": ruled[1]["wall_high"] <= 900 and spread[1]["wall_high"] <= 900, "Z6": in_tank[1] < 0.95, "Z7": max(v for y, v in steam.items() if y > 0.25) <= 10}
     if not GROOVE:
         met |= purge_targets(met, in_tank[1])

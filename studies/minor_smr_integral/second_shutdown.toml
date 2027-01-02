@@ -2,18 +2,53 @@
 [keff]
 rest_0_kg_0 = [1.06594, 0.00067]
 rest_15_kg_0 = [0.90335, 0.00057]
+rest_20_kg_0 = [0.86068, 0.00056]
+rest_25_kg_0 = [0.81996, 0.00056]
+rest_30_kg_0 = [0.78342, 0.00051]
 rest_0_kg_1 = [1.05989, 0.00061]
 rest_15_kg_1 = [0.92184, 0.00053]
+rest_20_kg_1 = [0.88294, 0.00061]
+rest_25_kg_1 = [0.84787, 0.00052]
+rest_30_kg_1 = [0.81607, 0.00052]
 rest_0_kg_30 = [1.04805, 0.00058]
 rest_15_kg_30 = [0.98621, 0.00071]
+rest_20_kg_30 = [0.9697, 0.00063]
+rest_25_kg_30 = [0.95113, 0.00072]
+rest_30_kg_30 = [0.93438, 0.00056]
+rest_0_kg_30_seed1 = [1.05249, 0.00064]
+rest_15_kg_30_seed1 = [0.99251, 0.00072]
+rest_20_kg_30_seed1 = [0.97538, 0.00074]
+rest_25_kg_30_seed1 = [0.9578, 0.0006]
+rest_30_kg_30_seed1 = [0.94056, 0.00065]
 lithium_before_0 = [0.99958, 0.00053]
 lithium_a_fifth_0 = [1.05785, 0.00065]
 
-[line]
+[line.kg_15]
 excess = 6.0782e+05
 flow = 3.0488
 seconds = 4.92
 bf3_pressure = 7666.9
+purge_days = 1.4757
+
+[line.kg_20]
+excess = 6.0782e+05
+flow = 3.0488
+seconds = 6.56
+bf3_pressure = 10222
+purge_days = 1.4757
+
+[line.kg_25]
+excess = 6.0782e+05
+flow = 3.0488
+seconds = 8.2001
+bf3_pressure = 12778
+purge_days = 1.4757
+
+[line.kg_30]
+excess = 6.0782e+05
+flow = 3.0488
+seconds = 9.8401
+bf3_pressure = 15334
 purge_days = 1.4757
 
 [lithium_a_fifth]

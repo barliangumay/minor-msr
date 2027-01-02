@@ -1,0 +1,57 @@
+# Written by kinetics.py: long_life_purge5_vessel3, seed 401, {'particles': 12000, 'batches': 130, 'inactive': 30}. Seconds and shares; _sigma: one
+# standard error; beta_born: share of all neutrons, without weighting by their worth.
+
+[[case]]
+year = 0
+keff = 1.05037
+keff_sigma = 0.000834749
+generation_time = 0.00168098
+generation_time_sigma = 6.15056e-06
+beta_effective = [0.0002321, 0.001306, 0.001352, 0.00271, 0.001143, 0.0005539]
+beta_effective_sigma = [5.036e-05, 0.0001176, 0.0001246, 0.0001526, 0.0001233, 8.644e-05]
+beta_born = [0.0002277, 0.001176, 0.001123, 0.002519, 0.001034, 0.0004333]
+decay_constants = [0.01334, 0.03274, 0.1208, 0.3028, 0.8497, 2.854]
+
+[[case]]
+year = 1
+keff = 1.05
+keff_sigma = 0.0008153
+generation_time = 0.00141099
+generation_time_sigma = 4.47944e-06
+beta_effective = [0.0002259, 0.0009174, 0.0008037, 0.002062, 0.0008188, 0.0003427]
+beta_effective_sigma = [5.175e-05, 9.562e-05, 9.336e-05, 0.0001646, 9.265e-05, 6.072e-05]
+beta_born = [0.0001898, 0.001026, 0.0009443, 0.002083, 0.000883, 0.0003572]
+decay_constants = [0.01333, 0.03242, 0.1199, 0.3021, 0.8513, 2.849]
+
+[[case]]
+year = 5.5
+keff = 1.04538
+keff_sigma = 0.000851617
+generation_time = 0.00102877
+generation_time_sigma = 4.19105e-06
+beta_effective = [0.0001655, 0.001022, 0.0009035, 0.001895, 0.0009916, 0.0003235]
+beta_effective_sigma = [5.172e-05, 0.0001023, 9.8e-05, 0.0001217, 0.0001036, 5.272e-05]
+beta_born = [0.0001766, 0.001008, 0.0008986, 0.001986, 0.0008659, 0.0003433]
+decay_constants = [0.01334, 0.03216, 0.1196, 0.3022, 0.8532, 2.858]
+
+[[case]]
+year = 16.5
+keff = 1.05176
+keff_sigma = 0.000917699
+generation_time = 0.00070374
+generation_time_sigma = 2.55571e-06
+beta_effective = [0.0001093, 0.0007968, 0.0008926, 0.001737, 0.0007458, 0.0004164]
+beta_effective_sigma = [2.571e-05, 8.448e-05, 9.166e-05, 0.0001313, 7.194e-05, 6.9e-05]
+beta_born = [0.0001717, 0.0009933, 0.000878, 0.001939, 0.000852, 0.0003356]
+decay_constants = [0.01334, 0.03209, 0.1194, 0.3022, 0.8537, 2.859]
+
+[[case]]
+year = 30
+keff = 1.04504
+keff_sigma = 0.000771699
+generation_time = 0.00059241
+generation_time_sigma = 2.23749e-06
+beta_effective = [0.0001471, 0.0009484, 0.0009033, 0.002072, 0.0008463, 0.0002881]
+beta_effective_sigma = [4.024e-05, 9.586e-05, 9.392e-05, 0.0001495, 8.793e-05, 4.681e-05]
+beta_born = [0.0001683, 0.0009827, 0.0008636, 0.001906, 0.0008421, 0.0003301]
+decay_constants = [0.01334, 0.03204, 0.1193, 0.3021, 0.854, 2.86]

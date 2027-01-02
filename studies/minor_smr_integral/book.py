@@ -61,6 +61,7 @@ def book() -> str:
     first, last = burnup["step"][0], burnup["step"][-1]
     rods, now, after = read("rods"), recalculated["rods"]["now"], read("without_power")["cooler_12_m2"]
     generator, second = read("coolant_side")["tubes_600_spacing_152_cm"], read("second_shutdown")
+    run_in = second["line"][f"kg_{c['second_shutdown']['salt']:g}"]
     salt = load_salt("msre_fuel")
     middle = (op["inlet_temperature"] + op["outlet_temperature"]) / 2
     core_salt = core["salt_fraction"] * math.pi / 4 * (core["diameter"] / 100) ** 3
@@ -71,7 +72,7 @@ def book() -> str:
         return words, row["value"] * scale, row["limit"] * scale, unit, "`decided.py`"
 
     out = ["# Design book of MINOR-SMR", "",
-           "Written by `studies/minor_smr_integral/book.py`; do not edit it by hand. It describes the layout in one vessel at the end of the thirty-sixth round of the [design review](design-review.md). "
+           "Written by `studies/minor_smr_integral/book.py`; do not edit it by hand. It describes the layout in one vessel at the end of the thirty-ninth round of the [design review](design-review.md). "
            "This is a conceptual design: sizes that fit together, with the calculation behind them. It holds no manufacturing drawing, no code stress report and nothing for a licence.", "",
            "Results have their explanation in research papers 7, 8 and 9. Q and U numbers are those of [open-questions.md](open-questions.md).", "",
            "## 1. Plant", "", "| Quantity | Value |", "|---|---|"]
@@ -110,8 +111,8 @@ def book() -> str:
                  [("Outlet after one rod is pulled with these drives", max(v["outlet"] for k, v in flat(rods["hole"]).items() if k.startswith("by_the_rules")), 977.6, "K", "`rods.py`")],
                  "`rods.py`, `start_up.py`; paper 8", "holes that bow with the graphite; a sensor and a release that work without power (Q6, Q12)")
     out += sheet("Second shutdown", "Stops the core when the rods do not.", "Coolant salt in a vessel of its own runs into the fuel. Its boron takes the neutrons.", "NaBF4 with 8 mol % NaF",
-                 [("Salt", c["second_shutdown"]["salt"], "kg", F), ("Line", 1e3 * c["second_shutdown"]["line"], "mm", F), ("Time to run in", second["line"]["seconds"], "s", "`second_shutdown.py`"), ("Time to take the boron out again, factor e", second["line"]["purge_days"], "days", "`second_shutdown.py`")],
-                 [("keff without any rod, worst age, three errors up", max(v[0] + 3 * v[1] for k, v in second["keff"].items() if k.startswith("rest_15")), 0.995, "", "`second_shutdown.py`"), ("Pressure of its BF3", second["line"]["bf3_pressure"] / 1e3, 40.0, "kPa", "`second_shutdown.py`")],
+                 [("Salt", c["second_shutdown"]["salt"], "kg", F), ("Line", 1e3 * c["second_shutdown"]["line"], "mm", F), ("Time to run in", run_in["seconds"], "s", "`second_shutdown.py`"), ("Time to take the boron out again, factor e", run_in["purge_days"], "days", "`second_shutdown.py`")],
+                 [("keff without any rod, worst age, three errors up", max(v[0] + 3 * v[1] for k, v in second["keff"].items() if k.startswith(f"rest_{c['second_shutdown']['salt']:g}_kg_")), 0.995, "", "`second_shutdown.py`"), ("Pressure of its BF3", run_in["bf3_pressure"] / 1e3, 40.0, "kPa", "`second_shutdown.py`")],
                  "`second_shutdown.py`, `leak_keff.py`; paper 8", "a valve that works in salt without power (Q18)")
     out += sheet("Vessel", "Holds the fuel salt and everything in it. It hangs from its flange.", "One upright cylinder with a dished lower head. No pipe goes through it under the salt except the two drain lines.", "Hastelloy N",
                  [("Inside diameter", 2 * size["inner"], "m", B), ("Height from the lower head to the cover", size["cover"] - size["bottom"], "m", B), ("Wall", 1e3 * size["wall"], "mm", B), ("Lower head", 1e3 * size["head_wall"], "mm", B), ("Cover needed", 1e3 * ends["cover"]["needed"], "mm", "`vessel_ends.py`"),

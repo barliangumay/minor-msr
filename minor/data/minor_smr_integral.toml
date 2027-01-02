@@ -38,7 +38,7 @@ source = "decided_from_results"
 value = 20.0
 source = "decided_from_results"
 [second_shutdown.salt]  # kg of coolant salt let into the fuel when the rods are not enough
-value = 15.0
+value = 25.0
 source = "decided_from_results"
 [second_shutdown.line]  # m, inside diameter
 value = 0.015
@@ -71,6 +71,23 @@ value = 1e-5
 source = "decided"
 [fuel.purge]  # share of the salt that is replaced in a year
 value = 0.05
+source = "decided_from_results"
+
+# of the plant when no age of the salt is named: year 16.5 of long_life_purge5_vessel3, see studies/minor_smr_integral/old_salt.py
+[kinetics.salt_coefficient]  # 1/K
+value = -1.058e-05
+source = "decided_from_results"
+[kinetics.graphite_coefficient]  # 1/K, total less that of the salt
+value = -2.853e-05
+source = "decided_from_results"
+[kinetics.generation_time]  # s
+value = 0.00070374
+source = "decided_from_results"
+[kinetics.delayed_fractions]  # shares as born
+value = [0.0001717, 0.0009933, 0.000878, 0.001939, 0.000852, 0.0003356]
+source = "decided_from_results"
+[kinetics.decay_constants]  # 1/s
+value = [0.01334, 0.03209, 0.1194, 0.3022, 0.8537, 2.859]
 source = "decided_from_results"
 
 [exchanger.modules]

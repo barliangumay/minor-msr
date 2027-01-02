@@ -75,7 +75,7 @@ def salt_of(year: float, weak: bool, coarse: bool = COARSE) -> dict:
         if case["core"] == BURNUP and case["year"] == year and (year == 1 or not coarse):
             found = {k: tuple(case[k]) for k in found}
     salt, total = (mean + 2 * error * weak for mean, error in found.values())
-    delayed = {c["year"]: c for c in read(HERE.parent / "minor_smr_plant" / "kinetics.toml")["case"]}[year if year in (0, 30) else 16.5]
+    delayed = {c["year"]: c for c in read(HERE.parent / "minor_smr_plant" / f"kinetics_{BURNUP}.toml")["case"]}[year]
     return {"salt_coefficient": salt, "graphite_coefficient": total - salt, "generation_time": delayed["generation_time"],
             "delayed_fractions": tuple(delayed["beta_born"]), "decay_constants": tuple(delayed["decay_constants"])}
 

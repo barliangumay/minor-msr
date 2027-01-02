@@ -34,15 +34,15 @@ HELD = 60.0  # pcm
 
 def core_of(year: float, weak: bool) -> Point:
     limits, design, built, salt = load_limits(), load_design(), build(), load_salt("msre_fuel")
-    kinetics, core = design["kinetics"], design["core"]
-    values, lost = coefficients(year, weak), tomllib.loads((HERE / "rods.toml").read_text(encoding="utf-8"))["count"]["lost_precursors"] * 1e-5
+    kinetics, core = coefficients(year, weak), design["core"]
+    lost = tomllib.loads((HERE / "rods.toml").read_text(encoding="utf-8"))["count"]["lost_precursors"] * 1e-5
     left = 1 - lost / sum(kinetics["delayed_fractions"])
     height = core["diameter"] / 100
     volume = math.pi / 4 * height**3 * core["salt_fraction"]
     channel = 2 * core["pitch"] / 100 * math.sqrt(core["salt_fraction"] / math.pi)
     speed = built["flow"] / (volume / height)
     film = float(tube_nusselt(speed * channel / salt.viscosity(889), salt.viscosity(889) * salt.heat_capacity(889) / salt.conductivity(889))) * salt.conductivity(889) / channel
-    return Point(tuple(left * f for f in kinetics["delayed_fractions"]), tuple(kinetics["decay_constants"]), kinetics["generation_time"], values["salt_coefficient"], values["graphite_coefficient"],
+    return Point(tuple(left * f for f in kinetics["delayed_fractions"]), tuple(kinetics["decay_constants"]), kinetics["generation_time"], kinetics["salt_coefficient"], kinetics["graphite_coefficient"],
                  volume * salt.density(889) * salt.heat_capacity(889), built["masses"]["graphite"] * 1760.0 * 0.7, limits["graphite_heat_fraction"], film * 4 * volume / channel)
 
 
