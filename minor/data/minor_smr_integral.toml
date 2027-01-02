@@ -59,6 +59,12 @@ source = "decided_from_results"
 [openings.pipe_insulation]  # m, round the coolant pipes where they go through the wall of the silo
 value = 0.03
 source = "decided_from_results"
+[openings.pipe_insulates]  # W/(m K) of it: microporous, not fibre (pipe_heat.py)
+value = 0.03
+source = "assumed, near what data sheets give for 600 to 670 K"
+[openings.pipe_tubes]  # with water, in the concrete round each of these pipes, 60 mm outside the hole; two circuits, every second tube each
+value = 8
+source = "decided_from_results"
 
 [operation.load_change]  # share of the full power a minute, at most, between 50 and 100 %
 value = 0.05

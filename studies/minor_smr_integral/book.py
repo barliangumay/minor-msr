@@ -161,8 +161,9 @@ def book() -> str:
                  [("Silo, outside diameter", 2 * size["silo"], "m", B), ("Depth under the ground", size["ground"] - size["base"], "m", B), ("Side wall", size["silo"] - size["pit"], "m", F), ("Deck", size["deck"], "m", F), ("Hall, inside radius and height", f"{size['hall']:.1f} and {size['hall_height'] + size['hall_dome']:.1f} m", "", F),
                   ("Leak of the hall", 100 * c["containment"]["leak"], "% a day at most", F)],
                  [held("concrete_wall", "Wall needed against built", "m"), held("concrete_deck", "Deck needed against built", "m"), held("concrete_warm", "Gas along the concrete", "K"),
-                  ("Dose over a rod drive, running", 1e6 * read("other_openings")["straight"]["rod_closed"]["running"], 25, "µSv/h", "`other_openings.py`"), ("Dose over a pump, running", 1e6 * read("other_openings")["pump_collar_covered"]["running"], 25, "µSv/h", "`other_openings.py`")],
-                 "`integral.py`, `containment.py`, `above_core.py`, `other_openings.py`; paper 9", "radiation from the gas shafts (Q19); rod drives under a closed block and warm concrete round the pipes (Q26); a jet of coolant salt (Q17)")
+                  ("Dose over a rod drive, running", 1e6 * read("other_openings")["straight"]["rod_closed"]["running"], 25, "µSv/h", "`other_openings.py`"), ("Dose over a pump, running", 1e6 * read("other_openings")["pump_collar_covered"]["running"], 25, "µSv/h", "`other_openings.py`"),
+                  ("Concrete at a hot coolant pipe, half the water tubes dry, poor insulation and concrete", read("pipe_heat")[f"microporous_{c['openings']['pipe_tubes']}_tubes"]["both_and_poor_concrete"]["hole"], 366.5, "K", "`pipe_heat.py`")],
+                 "`integral.py`, `containment.py`, `above_core.py`, `other_openings.py`, `pipe_heat.py`; paper 9", "radiation from the gas shafts (Q19); rod drives under a closed block (Q26); a jet of coolant salt (Q17)")
     out += ["", "## 3. Rules of operation", "", "| Rule | Value | Why |", "|---|---|---|"]
     out += [f"| {q} | {v} | {w} |" for q, v, w in (
         ("steam cut after a stop of the fuel pumps", f"within {op['steam_cutback_delay']:.0f} s", "fuel freezes in the coils"), ("steam cut after a stop of the coolant pumps", f"within {op['coolant_stop_cutback_delay']:.0f} s", "coolant freezes in the steam generator"),

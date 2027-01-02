@@ -1,0 +1,327 @@
+# Written by pipe_heat.py. K; W for each hole; kg/s. hole: hottest concrete at the hole; far: hottest 0.3 m and more from it.
+
+[limits]
+hole = 366.5
+far = 338.7
+short = 450
+pipe = 866.5
+gas = 316.16
+
+[fibre_0_tubes.all]
+hole = 495.52
+far = 417.52
+heat = 2924.7
+to_water = 0
+
+[fibre_0_tubes.insulation_30_percent_worse]
+hole = 529.2
+far = 436.9
+heat = 3488.4
+to_water = 0
+
+[fibre_4_tubes.all]
+hole = 395.16
+far = 337.31
+heat = 3695.9
+to_water = 3002.2
+
+[fibre_4_tubes.insulation_30_percent_worse]
+hole = 416.82
+far = 343.95
+heat = 4631.1
+to_water = 3734.1
+
+[fibre_4_tubes.every_second_tube]
+hole = 463.74
+far = 365.13
+heat = 3423.5
+to_water = 1935.4
+
+[fibre_4_tubes.both]
+hole = 498.61
+far = 377.29
+heat = 4214.2
+to_water = 2364.5
+
+[fibre_4_tubes.both_and_poor_concrete]
+hole = 530.96
+far = 386.69
+heat = 4007.2
+to_water = 2194.8
+
+[fibre_8_tubes.all]
+hole = 358.11
+far = 319.45
+heat = 3876.4
+to_water = 3717.2
+
+[fibre_8_tubes.insulation_30_percent_worse]
+hole = 371.43
+far = 321.84
+heat = 4915.9
+to_water = 4679
+
+[fibre_8_tubes.every_second_tube]
+hole = 395.16
+far = 337.31
+heat = 3695.9
+to_water = 3002.2
+
+[fibre_8_tubes.both]
+hole = 416.82
+far = 343.95
+heat = 4631.1
+to_water = 3734.1
+
+[fibre_8_tubes.both_and_poor_concrete]
+hole = 437.8
+far = 349.45
+heat = 4467
+to_water = 3555
+
+[fibre_12_tubes.all]
+hole = 348.5
+far = 315.54
+heat = 3932.5
+to_water = 3941.5
+
+[fibre_12_tubes.insulation_30_percent_worse]
+hole = 359.49
+far = 315.69
+heat = 5005.8
+to_water = 4979.9
+
+[fibre_12_tubes.every_second_tube]
+hole = 369.74
+far = 325.36
+heat = 3815.9
+to_water = 3476.4
+
+[fibre_12_tubes.both]
+hole = 385.78
+far = 329.22
+heat = 4819.7
+to_water = 4358.4
+
+[fibre_12_tubes.both_and_poor_concrete]
+hole = 401.61
+far = 332.47
+heat = 4682.1
+to_water = 4197.2
+
+[fibre_16_tubes.all]
+hole = 344.83
+far = 315.18
+heat = 3956.7
+to_water = 4038.8
+
+[fibre_16_tubes.insulation_30_percent_worse]
+hole = 354.93
+far = 315.24
+heat = 5044.7
+to_water = 5110.9
+
+[fibre_16_tubes.every_second_tube]
+hole = 358.11
+far = 319.45
+heat = 3876.4
+to_water = 3717.2
+
+[fibre_16_tubes.both]
+hole = 371.43
+far = 321.84
+heat = 4915.9
+to_water = 4679
+
+[fibre_16_tubes.both_and_poor_concrete]
+hole = 384.7
+far = 323.83
+heat = 4793.6
+to_water = 4532.3
+
+[microporous_0_tubes.all]
+hole = 384.43
+far = 354.11
+heat = 1111.3
+to_water = 0
+
+[microporous_0_tubes.insulation_30_percent_worse]
+hole = 402.17
+far = 364.19
+heat = 1396.7
+to_water = 0
+
+[microporous_4_tubes.all]
+hole = 337.54
+far = 319.71
+heat = 1215
+to_water = 1060.3
+
+[microporous_4_tubes.insulation_30_percent_worse]
+hole = 345.57
+far = 322.14
+heat = 1560.3
+to_water = 1330.6
+
+[microporous_4_tubes.every_second_tube]
+hole = 363.91
+far = 330.45
+heat = 1181.8
+to_water = 717.64
+
+[microporous_4_tubes.both]
+hole = 378.48
+far = 335.5
+heat = 1507.1
+to_water = 894.5
+
+[microporous_4_tubes.both_and_poor_concrete]
+hole = 392.96
+far = 339.84
+heat = 1479.6
+to_water = 850.54
+
+[microporous_8_tubes.all]
+hole = 324.39
+far = 315.43
+heat = 1235.3
+to_water = 1273.4
+
+[microporous_8_tubes.insulation_30_percent_worse]
+hole = 328.91
+far = 315.56
+heat = 1593.2
+to_water = 1604.5
+
+[microporous_8_tubes.every_second_tube]
+hole = 337.54
+far = 319.71
+heat = 1215
+to_water = 1060.3
+
+[microporous_8_tubes.both]
+hole = 345.57
+far = 322.14
+heat = 1560.3
+to_water = 1330.6
+
+[microporous_8_tubes.both_and_poor_concrete]
+hole = 353.75
+far = 324.36
+heat = 1541.1
+to_water = 1286.6
+
+[microporous_12_tubes.all]
+hole = 321.05
+far = 315.15
+heat = 1241.4
+to_water = 1337.9
+
+[microporous_12_tubes.insulation_30_percent_worse]
+hole = 324.7
+far = 315.2
+heat = 1603
+to_water = 1687.8
+
+[microporous_12_tubes.every_second_tube]
+hole = 328.4
+far = 315.82
+heat = 1228.7
+to_water = 1202.9
+
+[microporous_12_tubes.both]
+hole = 334.02
+far = 316.86
+heat = 1582.3
+to_water = 1513.7
+
+[microporous_12_tubes.both_and_poor_concrete]
+hole = 339.83
+far = 318.06
+heat = 1567.2
+to_water = 1474
+
+[microporous_16_tubes.all]
+hole = 319.74
+far = 315.03
+heat = 1244
+to_water = 1365.7
+
+[microporous_16_tubes.insulation_30_percent_worse]
+hole = 323.04
+far = 315.05
+heat = 1607.2
+to_water = 1723.6
+
+[microporous_16_tubes.every_second_tube]
+hole = 324.39
+far = 315.43
+heat = 1235.3
+to_water = 1273.4
+
+[microporous_16_tubes.both]
+hole = 328.91
+far = 315.56
+heat = 1593.2
+to_water = 1604.5
+
+[microporous_16_tubes.both_and_poor_concrete]
+hole = 333.62
+far = 315.74
+heat = 1580.1
+to_water = 1567.8
+
+[rule]
+insulation = "microporous"
+tubes = 8
+
+[checked.fibre_16_tubes]
+finer_cells_change = -1.074
+balance = 9.4552e-14
+heat_of_four_pipes = 15827
+water_of_four_pipes_for_5_K = 0.77298
+no_water_hours_to_limit_near_pipes = 3
+no_water_hours_to_short_limit = 74
+no_water_after_1_h = 352.69
+no_water_after_8_h = 388.53
+no_water_after_24_h = 417.84
+no_water_after_72_h = 449.42
+no_water_after_168_h = 470.39
+no_water_after_720_h = 491.69
+no_water_at_the_end = 495.52
+no_water_worse_insulation_hours_to_limit_near_pipes = 1.5
+no_water_worse_insulation_at_the_end = 529.2
+
+[checked.microporous_4_tubes]
+finer_cells_change = -0.32867
+balance = 3.6924e-13
+heat_of_four_pipes = 4860.1
+water_of_four_pipes_for_5_K = 0.20292
+no_water_hours_to_limit_near_pipes = 76
+no_water_hours_to_short_limit = inf
+no_water_after_1_h = 334.92
+no_water_after_8_h = 345.44
+no_water_after_24_h = 354.92
+no_water_after_72_h = 365.99
+no_water_after_168_h = 373.96
+no_water_after_720_h = 382.7
+no_water_at_the_end = 384.43
+no_water_worse_insulation_hours_to_limit_near_pipes = 23.5
+no_water_worse_insulation_at_the_end = 402.17
+
+[checked.microporous_8_tubes]
+finer_cells_change = -0.34224
+balance = 4.2664e-13
+heat_of_four_pipes = 4941.3
+water_of_four_pipes_for_5_K = 0.24371
+no_water_hours_to_limit_near_pipes = 101.5
+no_water_hours_to_short_limit = inf
+no_water_after_1_h = 326.19
+no_water_after_8_h = 338.59
+no_water_after_24_h = 349.56
+no_water_after_72_h = 362.47
+no_water_after_168_h = 371.94
+no_water_after_720_h = 382.37
+no_water_at_the_end = 384.43
+no_water_worse_insulation_hours_to_limit_near_pipes = 38
+no_water_worse_insulation_at_the_end = 402.17
