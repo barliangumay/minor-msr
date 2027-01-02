@@ -50,3 +50,21 @@ def test_the_file_of_the_design_is_that_of_the_study():
     for name, case in (("plain", "one_loop_fine_cells"), ("fault", "fault_fine_cells")):
         assert kept[name]["peak"] == study[case]["graphite"] <= 1023.15
         assert kept[name]["wall_peak"] == study[case]["wall"] <= 900.0
+
+
+def test_the_drain_before_day_2_holds_in_every_case():
+    import tomllib
+
+    study = tomllib.loads((week.HERE / "drain_day.toml").read_text(encoding="utf-8"))
+    older = tomllib.loads((week.HERE / "week.toml").read_text(encoding="utf-8"))
+    for loop in ("one_loop", "two_loops"):
+        assert study[loop]["expected"] == pytest.approx(older[loop]["fuel_freezes_d"], abs=2e-3)
+        assert study[loop]["draws"]["earliest"] == min(study[loop]["draws"]["days"]) >= 3
+        assert 2 < study[loop]["all_at_once"] < 3  # the target of 3 days is missed with all doubts at once
+        assert study[loop]["draws_films_twice_as_good"]["earliest"] > 2
+
+
+def test_a_run_can_end_at_the_first_frozen_fuel(plant):
+    power = load_limits()["thermal_power"]
+    found = week_alone.week(plant, power, 15.0, 0.5, days=1.0, longest=60.0, heat=lambda t: 0.0, until_frozen=True)
+    assert found["time"][-1] < 86400 and found["coldest"][-1] < plant.fuel.salt.liquidus <= found["coldest"][-2]

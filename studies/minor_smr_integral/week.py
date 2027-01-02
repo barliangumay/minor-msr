@@ -79,7 +79,7 @@ def run(job: dict) -> dict:
         later = (day * 86400, table)
     found = week_alone.week(built, power, loops * area * by.get("emissivity", 1.0), loops / 2, heat=lambda t: more * integral.afterheat(t, power), films=by.get("heat_transfer", 1.0) * job.get("films", 1.0),
                             finer=job.get("finer", 1.0), lumped=job.get("lumped", False), hurry=job.get("hurry", False),
-                            behind=loops * job.get("behind", SECOND) * by.get("emissivity", 1.0), flap=job.get("flap", FLAP), clogs=job.get("clogs", False), later=later)
+                            days=job.get("days", 7.0), until_frozen=job.get("until_frozen", False), behind=loops * job.get("behind", SECOND) * by.get("emissivity", 1.0), flap=job.get("flap", FLAP), clogs=job.get("clogs", False), later=later)
     cold = lambda values, least: float(np.append(found["time"][values < least], 604800.0)[0] / 86400)  # noqa: E731
     day = found["time"] <= 86400
     heat = {f"{k}_GJ_first_day": float((found[k] * np.diff(found["time"], prepend=0.0))[day].sum() / 1e9) for k in ("made", "to_gas", "to_water")}

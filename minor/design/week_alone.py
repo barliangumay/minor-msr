@@ -66,14 +66,14 @@ def gas_table(choices: dict, built: dict) -> tuple[np.ndarray, float]:
 def week(plant: Plant, power: float, radiators: float = 0.0, loops: float = 0.0, days: float = 7.0, heat=None, longest: float = 30.0, finer: float = 1.0,
          lumped: bool = False, hurry: bool = False, films: float = 1.0,
          behind: float = 0.0, flap: tuple[float, float, float] = (0.0, 1.0, 1.0), clogs: bool = False,
-         later: tuple[float, np.ndarray] | None = None) -> dict:
+         later: tuple[float, np.ndarray] | None = None, until_frozen: bool = False) -> dict:
     """`loops`: share of the coolant loops that work, with `radiators` m^2 of cooler in them. `heat(t)` W, the plant model if not given.
 
     `films`: factor on every film of salt. `lumped`: as the older model `integral.without_power` sees it, with the fuel at rest, all heat and nearly
     all mass in the core at one temperature, and nothing between reflector and outside.
     `behind`: m^2 more, behind a flap as in `coolant_alone.opened`. `clogs`: salt that freezes in the gap stops the fuel for good.
     `later`: time in s from which the gas takes another table of heat, because some of its coolers are shut by then.
-    `hurry` stops when the graphite has passed its peak.
+    `hurry` stops when the graphite has passed its peak, `until_frozen` when the first fuel is under its liquidus.
     """
     heat = heat or (lambda t: afterheat(t, power))
     fuel, salt = plant.fuel, plant.fuel.salt
@@ -182,6 +182,8 @@ def week(plant: Plant, power: float, radiators: float = 0.0, loops: float = 0.0,
         rows_out.append((t, blocks.max(), x[core].max() if lumped else x.max(), x.min(), wall, y.max() if coolant else 0.0, y.min() if coolant else 0.0, flows[0], flows2[0] if coolant else 0.0, one[1], one[2], one[0]))
         peak = max(peak, blocks.max())
         if hurry and t > 86400 and blocks.max() < peak - 5:
+            break
+        if until_frozen and x.min() < salt.liquidus:
             break
     names = ("time", "graphite", "hottest", "coldest", "wall", "coolant_hottest", "coolant_coldest", "flow", "coolant_flow", "to_gas", "to_water", "made")
     found = dict(zip(names, np.array(rows_out).T, strict=True))
