@@ -1,0 +1,409 @@
+# Written by other_openings.py. Particles per s; Sv/h. Targets Y1 to Y5 in docs/design/design-review.md, fortieth round.
+
+[deck]
+running = 1.374e-06
+running_error = 4.7e-07
+running_neutron = 0
+running_photon = 1.374e-06
+after_a_day = 0
+after_a_day_error = 0
+after_a_day_neutron = 0
+after_a_day_photon = 0
+
+[rod_open]
+running = 1.076
+running_error = 0.033
+running_neutron = 0.05269
+running_photon = 1.024
+after_a_day = 0.0435
+after_a_day_error = 0.0012
+after_a_day_neutron = 0
+after_a_day_photon = 0.0435
+
+[rod_stepped]
+running = 7.438e-05
+running_error = 7.3e-05
+running_neutron = 0
+running_photon = 7.438e-05
+after_a_day = 0
+after_a_day_error = 0
+after_a_day_neutron = 0
+after_a_day_photon = 0
+
+[pump_open]
+running = 0.2624
+running_error = 0.027
+running_neutron = 0.001667
+running_photon = 0.2607
+after_a_day = 0.002718
+after_a_day_error = 0.00061
+after_a_day_neutron = 0
+after_a_day_photon = 0.002718
+
+[pump_stepped]
+running = 3.548e-05
+running_error = 6.5e-06
+running_neutron = 1.956e-06
+running_photon = 3.352e-05
+after_a_day = 9.831e-09
+after_a_day_error = 5.6e-09
+after_a_day_neutron = 0
+after_a_day_photon = 9.831e-09
+
+[pipe]
+running = 0.3895
+running_error = 0.051
+running_neutron = 0.3465
+running_photon = 0.04304
+after_a_day = 0.0005179
+after_a_day_error = 0.00052
+after_a_day_neutron = 0
+after_a_day_photon = 0.0005179
+
+[rod_closed]
+running = 5.315e-11
+running_error = 5.3e-11
+running_neutron = 0
+running_photon = 5.315e-11
+after_a_day = 0
+after_a_day_error = 0
+after_a_day_neutron = 0
+after_a_day_photon = 0
+
+[pump_collar]
+running = 4.289e-05
+running_error = 8.7e-06
+running_neutron = 3.252e-07
+running_photon = 4.256e-05
+after_a_day = 6.198e-09
+after_a_day_error = 4.6e-09
+after_a_day_neutron = 0
+after_a_day_photon = 6.198e-09
+
+[pipe_narrow]
+running = 0.003871
+running_error = 0.0023
+running_neutron = 0.001649
+running_photon = 0.002222
+after_a_day = 0
+after_a_day_error = 0
+after_a_day_neutron = 0
+after_a_day_photon = 0
+
+[pump_collar_covered]
+running = 1.784e-07
+running_error = 7.5e-08
+running_neutron = 0
+running_photon = 1.784e-07
+after_a_day = 0
+after_a_day_error = 0
+after_a_day_neutron = 0
+after_a_day_photon = 0
+
+[straight.rod_open]  # up the gap without a collision; not in the values above unless OpenMC found it
+running = 1.06
+after_a_day = 0.0479
+core = 0.1925
+delayed = 0.06178
+gamma_running = 0.8062
+gamma_after_a_day = 0.0479
+
+[straight.rod_stepped]  # up the gap without a collision; not in the values above unless OpenMC found it
+running = 0.0001539
+after_a_day = 6.953e-06
+core = 2.795e-05
+delayed = 8.967e-06
+gamma_running = 0.000117
+gamma_after_a_day = 6.953e-06
+
+[straight.rod_closed]  # up the gap without a collision; not in the values above unless OpenMC found it
+running = 1.459e-06
+after_a_day = 2.931e-09
+core = 8.796e-07
+delayed = 2.055e-07
+gamma_running = 3.743e-07
+gamma_after_a_day = 2.931e-09
+
+[straight.pump_stepped]  # up the gap without a collision; not in the values above unless OpenMC found it
+running = 0.000217
+after_a_day = 9.8e-06
+core = 3.94e-05
+delayed = 1.264e-05
+gamma_running = 0.0001649
+gamma_after_a_day = 9.8e-06
+
+[parts.below.core]
+strength = 2.037e+19
+histories = 2.2e+07
+stored = 6596
+stored_near = 693
+near_error = 0.037993
+per_s = 6.3892e+15
+near_per_s = 6.7066e+14
+
+[parts.below.delayed]
+strength = 1.2036e+16
+histories = 2e+06
+stored = 7.3484e+05
+stored_near = 1.4414e+05
+near_error = 0.002634
+per_s = 4.4223e+15
+near_per_s = 8.6742e+14
+
+[parts.below.gamma_running]
+strength = 7.086e+18
+histories = 1e+07
+stored = 2.2758e+05
+stored_near = 62128
+near_error = 0.004012
+per_s = 1.6126e+17
+near_per_s = 4.4024e+16
+
+[parts.below.gamma_after_a_day]
+strength = 5.9822e+17
+histories = 1e+07
+stored = 2.0891e+05
+stored_near = 57261
+near_error = 0.004179
+per_s = 1.2497e+16
+near_per_s = 3.4255e+15
+
+[parts.deck.core]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 2.3586e-07
+dose_photon_error = 1.4692e-07
+
+[parts.deck.delayed]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 1.1317e-06
+dose_photon_error = 4.4365e-07
+
+[parts.rod_open.core]
+dose_neutron = 0.00021134
+dose_neutron_error = 8.139e-05
+dose_photon = 0.33833
+dose_photon_error = 0.023793
+
+[parts.rod_open.delayed]
+dose_neutron = 0.05248
+dose_neutron_error = 0.0060815
+dose_photon = 0.0031743
+dose_photon_error = 0.00025502
+
+[parts.rod_open.gamma_running]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0.68212
+dose_photon_error = 0.01706
+
+[parts.rod_open.gamma_after_a_day]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0.043499
+dose_photon_error = 0.0011547
+
+[parts.rod_stepped.core]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 3.4369e-07
+dose_photon_error = 1.708e-07
+
+[parts.rod_stepped.delayed]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 7.404e-05
+dose_photon_error = 7.3213e-05
+
+[parts.rod_stepped.gamma_running]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0
+
+[parts.rod_stepped.gamma_after_a_day]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0
+
+[parts.pump_open.core]
+dose_neutron = 0.0010194
+dose_neutron_error = 0.00016793
+dose_photon = 0.038692
+dose_photon_error = 0.0030411
+
+[parts.pump_open.delayed]
+dose_neutron = 0.00064732
+dose_neutron_error = 0.00041775
+dose_photon = 0.0001995
+dose_photon_error = 0.0001132
+
+[parts.pump_open.gamma_running]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0.22183
+dose_photon_error = 0.026664
+
+[parts.pump_open.gamma_after_a_day]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0.002718
+dose_photon_error = 0.00060594
+
+[parts.pump_stepped.core]
+dose_neutron = 2.1657e-08
+dose_neutron_error = 1.6058e-08
+dose_photon = 2.6205e-05
+dose_photon_error = 5.8471e-06
+
+[parts.pump_stepped.delayed]
+dose_neutron = 1.9342e-06
+dose_neutron_error = 1.2279e-06
+dose_photon = 5.7777e-06
+dose_photon_error = 2.1457e-06
+
+[parts.pump_stepped.gamma_running]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 1.5403e-06
+dose_photon_error = 7.6554e-07
+
+[parts.pump_stepped.gamma_after_a_day]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 9.8314e-09
+dose_photon_error = 5.6248e-09
+
+[parts.pipe.core]
+dose_neutron = 0.047622
+dose_neutron_error = 0.031954
+dose_photon = 0.002854
+dose_photon_error = 0.0012981
+
+[parts.pipe.delayed]
+dose_neutron = 0.29887
+dose_neutron_error = 0.038961
+dose_photon = 0.036766
+dose_photon_error = 0.0079308
+
+[parts.pipe.gamma_running]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0.0034244
+dose_photon_error = 0.0034244
+
+[parts.pipe.gamma_after_a_day]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0.00051791
+dose_photon_error = 0.00051791
+
+[parts.deck.gamma_running]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 6.044e-09
+dose_photon_error = 4.5428e-09
+
+[parts.deck.gamma_after_a_day]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0
+
+[parts.rod_closed.core]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 5.3151e-11
+dose_photon_error = 5.3151e-11
+
+[parts.rod_closed.delayed]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0
+
+[parts.rod_closed.gamma_running]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0
+
+[parts.rod_closed.gamma_after_a_day]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0
+
+[parts.pump_collar.core]
+dose_neutron = 3.5434e-08
+dose_neutron_error = 1.436e-08
+dose_photon = 3.1199e-05
+dose_photon_error = 7.8556e-06
+
+[parts.pump_collar.delayed]
+dose_neutron = 2.8979e-07
+dose_neutron_error = 1.6525e-07
+dose_photon = 9.2465e-06
+dose_photon_error = 3.3666e-06
+
+[parts.pump_collar.gamma_running]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 2.1168e-06
+dose_photon_error = 1.0286e-06
+
+[parts.pump_collar.gamma_after_a_day]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 6.198e-09
+dose_photon_error = 4.6328e-09
+
+[parts.pipe_narrow.core]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0
+
+[parts.pipe_narrow.delayed]
+dose_neutron = 0.0016489
+dose_neutron_error = 0.00092795
+dose_photon = 0.0022221
+dose_photon_error = 0.002144
+
+[parts.pipe_narrow.gamma_running]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0
+
+[parts.pipe_narrow.gamma_after_a_day]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0
+
+[parts.pump_collar_covered.core]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 1.6081e-07
+dose_photon_error = 7.2201e-08
+
+[parts.pump_collar_covered.delayed]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 1.7603e-08
+dose_photon_error = 1.7603e-08
+
+[parts.pump_collar_covered.gamma_running]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0
+
+[parts.pump_collar_covered.gamma_after_a_day]
+dose_neutron = 0
+dose_neutron_error = 0
+dose_photon = 0
+dose_photon_error = 0

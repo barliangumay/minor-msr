@@ -37,3 +37,10 @@ def test_thin_pipe_is_a_line_source():
 def test_more_concrete_gives_less_dose():
     photon = [(1.0, 0.07, 0.09, 1.4e-11)]
     assert a.behind_wall(1e10, photon, 1.0) > 100 * a.behind_wall(1e10, photon, 2.0)
+
+
+def test_view_up_a_gap():
+    assert a.through_gap(0.0, 5.0, 300.0, 1000) == pytest.approx((math.pi * 25 / 300) ** 2)
+    # a flat slit that is bent round the rod: far fewer pairs see each other, and fewer still in a thinner one
+    wide, thin = a.through_gap(5.0, 0.4, 300.0, 400_000), a.through_gap(5.0, 0.2, 300.0, 400_000)
+    assert wide / thin == pytest.approx(2**2.5, rel=0.05)

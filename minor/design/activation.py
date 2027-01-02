@@ -5,6 +5,8 @@ Units: m, s, Bq, except photon attenuation in 1/cm and dose per fluence in Sv cm
 
 import math
 
+import numpy as np
+
 from minor.design.integral import _exponential_integral_2
 
 DELAYED_PER_FISSION = 0.0162  # uranium-235, thermal: Keepin's 0.0158 to ENDF/B's 0.0167
@@ -61,3 +63,18 @@ def beside_pipe(activity: float, photons: list[tuple[float, ...]], inside: float
                     paths = salt * 100 * chord * way / flat
                     dose += 2 * activity * volume * w * number * (1 + paths) * math.exp(-paths) / (4 * math.pi * (way * 100) ** 2) * per_fluence * 3600
     return dose
+
+
+def through_gap(rod: float, gap: float, length: float, pairs: int = 2_000_000, seed: int = 1) -> float:
+    """Area times solid angle that see each other up a straight gap round a rod, in the square of the unit used.
+
+    Pairs of points, one at each end: the line between them must pass the rod. For gaps much shorter than `length`."""
+    rng = np.random.default_rng(seed)
+    points = []
+    for _ in range(2):
+        radius, angle = np.sqrt(rod**2 + ((rod + gap) ** 2 - rod**2) * rng.random(pairs)), 2 * math.pi * rng.random(pairs)
+        points.append(np.array([radius * np.cos(angle), radius * np.sin(angle)]))
+    way = points[1] - points[0]
+    along = np.clip(-(points[0] * way).sum(0) / (way**2).sum(0), 0, 1)
+    seen = float((np.hypot(*(points[0] + along * way)) >= rod).mean())
+    return (math.pi * ((rod + gap) ** 2 - rod**2) / length) ** 2 * seen
